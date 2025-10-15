@@ -487,5 +487,6 @@ public class SeuLobatosModEntityRenderers {
 		event.registerEntityRenderer(SeuLobatosModEntities.FRANJINHA_ATTACKER_ROBOT.get(), FranjinhaAttackerRobotRenderer::new);
 		event.registerEntityRenderer(SeuLobatosModEntities.BLACK_HOLE_PROJ.get(), ThrownItemRenderer::new);
 		event.registerEntityRenderer(SeuLobatosModEntities.SIRENHEAD.get(), SirenheadRenderer::new);
+		event.registerEntityRenderer(SeuLobatosModEntities.TRUE_LOBATAL_SHOTGUN_PROJECTILE.get(), ThrownItemRenderer::new);
 	}
 }

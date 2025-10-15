@@ -5,6 +5,7 @@
     "renderType": 1,
     "texture": "shotgunactual",
     "customModelName": "finaltrueshotguneuacho:default",
+    "guiTexture": "",
     "customProperties": {},
     "states": [],
     "name": "§4§lTrue Shotgun Lobatal",
@@ -36,11 +37,14 @@
     },
     "inventorySize": 9,
     "inventoryStackSize": 64,
+    "onRightClickedInAir": {
+      "name": "TrueShotgunLobatalRightclicked"
+    },
     "enableRanged": false,
-    "shootConstantly": false,
+    "shootConstantly": true,
     "rangedItemChargesPower": false,
     "projectile": {
-      "value": "CUSTOM:Lazer"
+      "value": "CUSTOM:TrueLobatalShotgunProjectile"
     },
     "projectileDisableAmmoCheck": false,
     "isFood": false,

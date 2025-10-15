@@ -59576,6 +59576,90 @@
           "src/main/resources/data/seu_lobatos/advancement/estalinho_gigante_adv.json"
         ]
       }
+    },
+    {
+      "name": "TrueLobatalShotgunProjectileProjectileHitsLivingEntity",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "true_lobatal_shotgun_projectile_projectile_hits_living_entity",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/seulobatos/procedures/TrueLobatalShotgunProjectileProjectileHitsLivingEntityProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "TrueLobatalShotgunProjectile",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "true_lobatal_shotgun_projectile",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/seulobatos/entity/TrueLobatalShotgunProjectileEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "TrueShotgunLobatalRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "true_shotgun_lobatal_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/seulobatos/procedures/TrueShotgunLobatalRightclickedProcedure.java"
+        ]
+      }
     }
   ],
   "variable_elements": [

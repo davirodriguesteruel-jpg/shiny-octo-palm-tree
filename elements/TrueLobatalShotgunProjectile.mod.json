@@ -1,0 +1,28 @@
+{
+  "_fv": 79,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": {
+      "value": "CUSTOM:ShotgunShell"
+    },
+    "showParticles": false,
+    "actionSound": {
+      "value": "entity.generic.explode"
+    },
+    "igniteFire": true,
+    "disableGravity": true,
+    "power": 100.0,
+    "damage": 9999.0,
+    "knockback": 500,
+    "entityModel": "Default",
+    "customModelTexture": "",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5,
+    "onHitsBlock": {
+      "name": "TrueLobatalShotgunProjectileProjectileHitsLivingEntity"
+    },
+    "onHitsEntity": {
+      "name": "TrueLobatalShotgunProjectileProjectileHitsLivingEntity"
+    }
+  }
+}

@@ -38,6 +38,7 @@ import net.mcreator.seulobatos.entity.UltraAlienXVideosEntity;
 import net.mcreator.seulobatos.entity.TurrettamedEntity;
 import net.mcreator.seulobatos.entity.TurretEntity;
 import net.mcreator.seulobatos.entity.TungTungSahurEntity;
+import net.mcreator.seulobatos.entity.TrueLobatalShotgunProjectileEntity;
 import net.mcreator.seulobatos.entity.TristezaEntity;
 import net.mcreator.seulobatos.entity.TratorEntity;
 import net.mcreator.seulobatos.entity.ToxicBGPlayerEntity;
@@ -1120,6 +1121,8 @@ public class SeuLobatosModEntities {
 			EntityType.Builder.<SirenheadEntity>of(SirenheadEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
 					.sized(0.6f, 1.8f));
+	public static final DeferredHolder<EntityType<?>, EntityType<TrueLobatalShotgunProjectileEntity>> TRUE_LOBATAL_SHOTGUN_PROJECTILE = register("true_lobatal_shotgun_projectile",
+			EntityType.Builder.<TrueLobatalShotgunProjectileEntity>of(TrueLobatalShotgunProjectileEntity::new, MobCategory.MISC).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(1).sized(0.5f, 0.5f));
 
 	// Start of user code block custom entities
 	// End of user code block custom entities
