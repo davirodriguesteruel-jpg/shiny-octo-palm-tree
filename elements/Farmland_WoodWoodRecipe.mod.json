@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "bark",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Farmland_WoodLog"
+      },
+      {
+        "value": "CUSTOM:Farmland_WoodLog"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Farmland_WoodLog"
+      },
+      {
+        "value": "CUSTOM:Farmland_WoodLog"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Farmland_WoodWood"
+    },
+    "name": "farmland_wood_wood_recipe",
+    "namespace": "mod"
+  }
+}

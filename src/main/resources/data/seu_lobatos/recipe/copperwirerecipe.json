@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": "seu_lobatos:coppernugget"
+  },
+  "result": {
+    "id": "seu_lobatos:copperwire",
+    "count": 1
+  }
+}

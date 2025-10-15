@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Dente"
+      },
+      {
+        "value": "CUSTOM:Dente"
+      },
+      {
+        "value": "CUSTOM:Dente"
+      },
+      {
+        "value": "CUSTOM:Dente"
+      },
+      {
+        "value": "CUSTOM:Dente"
+      },
+      {
+        "value": "CUSTOM:Dente"
+      },
+      {
+        "value": "CUSTOM:Dente"
+      },
+      {
+        "value": "CUSTOM:Dente"
+      },
+      {
+        "value": "CUSTOM:Dente"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:BlocoDeDente"
+    },
+    "name": "bloco_de_dente_recipe",
+    "namespace": "mod"
+  }
+}

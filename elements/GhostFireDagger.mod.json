@@ -1,0 +1,40 @@
+{
+  "_fv": 79,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Sword",
+    "renderType": 1,
+    "blockingRenderType": 0,
+    "texture": "combat_knife",
+    "customModelName": "ghostfiredagger:default",
+    "blockingModelName": "Normal blocking",
+    "name": "GhostFire Dagger",
+    "specialInformation": {
+      "fixedValue": [
+        " §c+ Lifesteal"
+      ]
+    },
+    "creativeTabs": [
+      {
+        "value": "CUSTOM:WeaponsSeuLobatos"
+      }
+    ],
+    "efficiency": 4.0,
+    "attackSpeed": 1.9,
+    "enchantability": 1,
+    "damageVsEntity": 30.0,
+    "usageCount": 0,
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "repairItems": [],
+    "immuneToFire": true,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onEntityHitWith": {
+      "name": "GhostFireDaggerLivingEntityIsHitWithTool"
+    }
+  }
+}

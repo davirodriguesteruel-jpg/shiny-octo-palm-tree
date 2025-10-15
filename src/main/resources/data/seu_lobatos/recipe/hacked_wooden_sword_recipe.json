@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:krissword",
+    "seu_lobatos:bugglitch"
+  ],
+  "result": {
+    "id": "seu_lobatos:krisswordhacked",
+    "count": 1
+  }
+}

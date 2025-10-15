@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/mesa_do_franja",
+  "textures": {
+    "all": "minecraft:block/iron_block",
+    "particle": "seu_lobatos:block/block_of_iron",
+    "5": "seu_lobatos:block/mesa_do_franjas"
+  },
+  "render_type": "solid"
+}

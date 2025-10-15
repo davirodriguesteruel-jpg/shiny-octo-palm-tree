@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:blue_ice",
+    "b": "seu_lobatos:flordoleonardo"
+  },
+  "result": {
+    "id": "seu_lobatos:flordoleoblock",
+    "count": 1
+  }
+}

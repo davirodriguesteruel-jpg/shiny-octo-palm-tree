@@ -1,0 +1,118 @@
+{
+  "_fv": 79,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 226,
+    "height": 230,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "label",
+        "data": {
+          "name": "label_samskibidi",
+          "text": {
+            "fixedValue": "SamSkibidi"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 186,
+          "y": 6,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_logo_shopee_app",
+          "image": "logo_shopee_app.png",
+          "hoveredImage": "",
+          "onClick": {
+            "name": "Shopeeappopened"
+          },
+          "x": 307,
+          "y": 21,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_whatsapp_app_logo",
+          "image": "whatsapp_app_logo.png",
+          "hoveredImage": "",
+          "onClick": {
+            "name": "Whatsappopened"
+          },
+          "x": 284,
+          "y": 21,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "skibidi_toilet_wallpaper.png",
+          "use1Xscale": false,
+          "x": 101,
+          "y": 4,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_lobatos_airlines",
+          "image": "lobatos_airlines.png",
+          "hoveredImage": "",
+          "onClick": {
+            "name": "Lobatosairlinesappopened"
+          },
+          "x": 263,
+          "y": 21,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_bolso_do_tio_patinhas",
+          "image": "bolso_do_tio_patinhas.png",
+          "hoveredImage": "",
+          "onClick": {
+            "name": "Procuraempregoappopened"
+          },
+          "x": 242,
+          "y": 22,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_brawl_starts",
+          "image": "brawl_starts.png",
+          "hoveredImage": "",
+          "onClick": {
+            "name": "Brawlstarsbuttonclicked"
+          },
+          "x": 225,
+          "y": 21,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "_fv": 79,
+  "_type": "enchantment",
+  "definition": {
+    "name": "Curse of the Ads",
+    "supportedSlots": "mainhand",
+    "weight": 1,
+    "anvilCost": 8,
+    "maxLevel": 5,
+    "damageModifier": 0,
+    "incompatibleEnchantments": [],
+    "supportedItems": [
+      {
+        "value": "CUSTOM:SkibidiumPickaxe"
+      },
+      {
+        "value": "CUSTOM:FarmlandPickaxe"
+      },
+      {
+        "value": "CUSTOM:EstoniatePickaxe"
+      },
+      {
+        "value": "CUSTOM:Eatablediamondpickaxe"
+      },
+      {
+        "value": "CUSTOM:Lobatalpickaxe"
+      },
+      {
+        "value": "CUSTOM:Netheriteskibidiumpickaxe"
+      },
+      {
+        "value": "CUSTOM:ObamiumPickaxe"
+      },
+      {
+        "value": "Items.WOODEN_PICKAXE"
+      },
+      {
+        "value": "Items.STONE_PICKAXE"
+      },
+      {
+        "value": "Items.IRON_PICKAXE"
+      },
+      {
+        "value": "Items.GOLDEN_PICKAXE"
+      },
+      {
+        "value": "Items.DIAMOND_PICKAXE"
+      },
+      {
+        "value": "Items.NETHERITE_PICKAXE"
+      },
+      {
+        "value": "CUSTOM:SkibidiumAxe"
+      },
+      {
+        "value": "CUSTOM:FarmlandAxe"
+      },
+      {
+        "value": "CUSTOM:EstoniateAxe"
+      },
+      {
+        "value": "CUSTOM:Lobatalaxe"
+      },
+      {
+        "value": "CUSTOM:Netheriteskibidiumaxe"
+      },
+      {
+        "value": "CUSTOM:ObamiumAxe"
+      },
+      {
+        "value": "Items.STONE_AXE"
+      },
+      {
+        "value": "Items.IRON_AXE"
+      },
+      {
+        "value": "Items.GOLDEN_AXE"
+      },
+      {
+        "value": "Items.DIAMOND_AXE"
+      },
+      {
+        "value": "Items.NETHERITE_AXE"
+      },
+      {
+        "value": "CUSTOM:SkibidiumShovel"
+      },
+      {
+        "value": "CUSTOM:FarmlandShovel"
+      },
+      {
+        "value": "CUSTOM:EstoniateShovel"
+      },
+      {
+        "value": "CUSTOM:Lobatalshovel"
+      },
+      {
+        "value": "CUSTOM:Netheriteskibidiumshovel"
+      },
+      {
+        "value": "CUSTOM:ObamiumShovel"
+      },
+      {
+        "value": "Items.WOODEN_SHOVEL"
+      },
+      {
+        "value": "Items.STONE_SHOVEL"
+      },
+      {
+        "value": "Items.IRON_SHOVEL"
+      },
+      {
+        "value": "Items.GOLDEN_SHOVEL"
+      },
+      {
+        "value": "Items.DIAMOND_SHOVEL"
+      },
+      {
+        "value": "Items.NETHERITE_SHOVEL"
+      },
+      {
+        "value": "CUSTOM:SkibidiumHoe"
+      },
+      {
+        "value": "CUSTOM:FarmlandHoe"
+      },
+      {
+        "value": "CUSTOM:EstoniateHoe"
+      },
+      {
+        "value": "CUSTOM:Netheriteskibidiumhoe"
+      },
+      {
+        "value": "CUSTOM:ObamiumHoe"
+      },
+      {
+        "value": "Items.WOODEN_HOE"
+      },
+      {
+        "value": "Items.STONE_HOE"
+      },
+      {
+        "value": "Items.IRON_HOE"
+      },
+      {
+        "value": "Items.GOLDEN_HOE"
+      },
+      {
+        "value": "Items.DIAMOND_HOE"
+      },
+      {
+        "value": "Items.NETHERITE_HOE"
+      }
+    ],
+    "isTreasureEnchantment": false,
+    "isCurse": true,
+    "canGenerateInLootTables": true,
+    "canVillagerTrade": true
+  }
+}

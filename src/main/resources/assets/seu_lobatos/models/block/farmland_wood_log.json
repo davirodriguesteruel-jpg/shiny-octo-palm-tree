@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/farmland_wood_log_top",
+    "up": "seu_lobatos:block/farmland_wood_log_top",
+    "north": "seu_lobatos:block/farmland_wood_log_side",
+    "east": "seu_lobatos:block/farmland_wood_log_side",
+    "south": "seu_lobatos:block/farmland_wood_log_side",
+    "west": "seu_lobatos:block/farmland_wood_log_side",
+    "particle": "seu_lobatos:block/farmland_wood_log_top"
+  },
+  "render_type": "solid"
+}

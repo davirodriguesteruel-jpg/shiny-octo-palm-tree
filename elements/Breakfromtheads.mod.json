@@ -1,0 +1,64 @@
+{
+  "_fv": 79,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 176,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "captura_de_tela_2024-07-12_124630_1.png",
+          "use1Xscale": false,
+          "x": 125,
+          "y": 39,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_wanna_a_break_from_the_ads",
+          "text": {
+            "fixedValue": "Wanna a break from the ads?"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 144,
+          "y": 69,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_yes",
+          "text": "Yes",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Breakfromtheadsprocedure"
+          },
+          "width": 40,
+          "height": 20,
+          "x": 190,
+          "y": 150,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "_fv": 79,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Hoe",
+    "renderType": 0,
+    "blockingRenderType": 0,
+    "texture": "shv2",
+    "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
+    "name": "Skibidium Hoe",
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "creativeTabs": [
+      {
+        "value": "CUSTOM:ToolsSeuLobatos"
+      }
+    ],
+    "efficiency": 16.0,
+    "attackSpeed": 4.0,
+    "enchantability": 70,
+    "damageVsEntity": 5.0,
+    "usageCount": 3064,
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "repairItems": [
+      {
+        "value": "CUSTOM:SkibidiumIngot"
+      }
+    ],
+    "immuneToFire": true,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false
+  }
+}

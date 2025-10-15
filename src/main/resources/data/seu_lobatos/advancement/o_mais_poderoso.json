@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:essensia_lobatal"
+    },
+    "title": {
+      "translate": "advancements.o_mais_poderoso.title"
+    },
+    "description": {
+      "translate": "advancements.o_mais_poderoso.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "o_mais_poderoso_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:essensia_lobatal"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:deletar_o_indeletavel"
+}

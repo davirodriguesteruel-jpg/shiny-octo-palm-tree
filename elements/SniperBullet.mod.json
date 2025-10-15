@@ -1,0 +1,22 @@
+{
+  "_fv": 79,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": {
+      "value": "CUSTOM:Sniperround"
+    },
+    "showParticles": false,
+    "actionSound": {
+      "value": "CUSTOM:sniper200"
+    },
+    "igniteFire": false,
+    "disableGravity": false,
+    "power": 10.0,
+    "damage": 25.0,
+    "knockback": 3,
+    "entityModel": "Default",
+    "customModelTexture": "",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5
+  }
+}

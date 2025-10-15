@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "1": "texture_a_cobble"
+      },
+      "name": "default"
+    }
+  }
+}

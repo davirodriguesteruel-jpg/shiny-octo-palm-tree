@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    " a "
+  ],
+  "key": {
+    "a": "minecraft:string",
+    "b": "seu_lobatos:dynamite_stick",
+    "c": "seu_lobatos:c_4item"
+  },
+  "result": {
+    "id": "seu_lobatos:tntarmor_chestplate",
+    "count": 1
+  }
+}

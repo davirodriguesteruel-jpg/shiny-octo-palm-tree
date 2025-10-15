@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/trueorgangelogtop",
+    "up": "seu_lobatos:block/trueorgangelogtop",
+    "north": "seu_lobatos:block/orange_log",
+    "east": "seu_lobatos:block/orange_log",
+    "south": "seu_lobatos:block/orange_log",
+    "west": "seu_lobatos:block/orange_log",
+    "particle": "seu_lobatos:block/trueorgangelogtop"
+  },
+  "render_type": "solid"
+}

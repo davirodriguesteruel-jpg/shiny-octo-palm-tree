@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:a_profecia_item"
+    },
+    "title": {
+      "translate": "advancements.a_profecia_adv.title"
+    },
+    "description": {
+      "translate": "advancements.a_profecia_adv.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "a_profecia_adv_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:a_profecia_item"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:selaradv"
+}

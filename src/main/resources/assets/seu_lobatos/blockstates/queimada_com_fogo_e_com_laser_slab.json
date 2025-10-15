@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "seu_lobatos:block/queimada_com_fogo_e_com_laser_slab"
+    },
+    "type=top": {
+      "model": "seu_lobatos:block/queimada_com_fogo_e_com_laser_slab_top"
+    },
+    "type=double": {
+      "model": "seu_lobatos:block/queimada_com_fogo_e_com_laser_slab_full"
+    }
+  }
+}

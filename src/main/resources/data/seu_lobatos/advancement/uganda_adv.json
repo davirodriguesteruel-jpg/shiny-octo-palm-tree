@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:porta_uganda"
+    },
+    "title": {
+      "translate": "advancements.uganda_adv.title"
+    },
+    "description": {
+      "translate": "advancements.uganda_adv.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "uganda_adv_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:uganda"
+      }
+    }
+  },
+  "parent": "seu_lobatos:vamosqueimaracasadoeduardo"
+}

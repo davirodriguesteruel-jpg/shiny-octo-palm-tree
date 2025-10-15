@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:frangusswordliquido"
+    },
+    "title": {
+      "translate": "advancements.copiatoxica.title"
+    },
+    "description": {
+      "translate": "advancements.copiatoxica.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "copiatoxica_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:frangusswordliquido"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:entoxicoaespada"
+}

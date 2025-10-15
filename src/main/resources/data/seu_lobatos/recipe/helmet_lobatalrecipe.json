@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "seu_lobatos:templatelobatal",
+  "base": "seu_lobatos:netheriteskibidiumarmor_helmet",
+  "addition": "seu_lobatos:lobatalingot",
+  "result": {
+    "id": "seu_lobatos:lobatalarmor_helmet"
+  }
+}

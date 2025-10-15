@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:billion_dollars",
+    "seu_lobatos:miliondollars"
+  ],
+  "result": {
+    "id": "seu_lobatos:expancaodomionpatinha",
+    "count": 1
+  }
+}

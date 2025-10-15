@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:broken_arrow_liquido"
+    },
+    "title": {
+      "translate": "advancements.afiado_e_carregado.title"
+    },
+    "description": {
+      "translate": "advancements.afiado_e_carregado.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "afiado_e_carregado_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:broken_arrow_liquido"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:eduardo_nao_aprova"
+}

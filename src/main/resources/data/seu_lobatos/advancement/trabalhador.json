@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:carteira_clt"
+    },
+    "title": {
+      "translate": "advancements.trabalhador.title"
+    },
+    "description": {
+      "translate": "advancements.trabalhador.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "trabalhador_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:qcc"
+            ],
+            "count": {
+              "min": 8,
+              "max": 72
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:vaitrabalha"
+}

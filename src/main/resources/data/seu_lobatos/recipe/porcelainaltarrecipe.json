@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    " b ",
+    "bbb"
+  ],
+  "key": {
+    "a": "seu_lobatos:porcelain_block",
+    "b": "seu_lobatos:porcelain"
+  },
+  "result": {
+    "id": "seu_lobatos:skibidialtar",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "shotgun_lobatal"
+      },
+      "name": "default"
+    },
+    "trueshotgun": {
+      "map": {
+        "0": "true_shotgun_lobatal"
+      },
+      "name": "trueshotgun"
+    }
+  }
+}

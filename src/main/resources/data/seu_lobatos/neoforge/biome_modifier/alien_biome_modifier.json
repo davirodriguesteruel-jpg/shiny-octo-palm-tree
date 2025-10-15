@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "seu_lobatos:moonbiome",
+    "seu_lobatos:biomafranjas"
+  ],
+  "spawners": {
+    "type": "seu_lobatos:alien",
+    "weight": 20,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}

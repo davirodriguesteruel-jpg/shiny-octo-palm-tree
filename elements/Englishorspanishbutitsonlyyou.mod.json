@@ -1,0 +1,58 @@
+{
+  "_fv": 79,
+  "_type": "enchantment",
+  "definition": {
+    "name": "English or Spanish but its only you",
+    "supportedSlots": "mainhand",
+    "weight": 1,
+    "anvilCost": 8,
+    "maxLevel": 5,
+    "damageModifier": 0,
+    "incompatibleEnchantments": [],
+    "supportedItems": [
+      {
+        "value": "CUSTOM:SkibidiumSword"
+      },
+      {
+        "value": "CUSTOM:NuclearChargedSkibidiumSword"
+      },
+      {
+        "value": "CUSTOM:FarmlandSword"
+      },
+      {
+        "value": "CUSTOM:EstoniateSword"
+      },
+      {
+        "value": "CUSTOM:Frangusswordliquido"
+      },
+      {
+        "value": "CUSTOM:Netheriteskibidiumsword"
+      },
+      {
+        "value": "CUSTOM:ObamiumSword"
+      },
+      {
+        "value": "Items.WOODEN_SWORD"
+      },
+      {
+        "value": "Items.STONE_SWORD"
+      },
+      {
+        "value": "Items.IRON_SWORD"
+      },
+      {
+        "value": "Items.GOLDEN_SWORD"
+      },
+      {
+        "value": "Items.DIAMOND_SWORD"
+      },
+      {
+        "value": "Items.NETHERITE_SWORD"
+      }
+    ],
+    "isTreasureEnchantment": false,
+    "isCurse": false,
+    "canGenerateInLootTables": true,
+    "canVillagerTrade": true
+  }
+}

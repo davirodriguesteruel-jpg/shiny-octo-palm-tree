@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:command_block",
+    "minecraft:chain_command_block",
+    "minecraft:obsidian",
+    "seu_lobatos:nullblock",
+    "seu_lobatos:trueformsummoner",
+    "seu_lobatos:lobataldebris_2",
+    "seu_lobatos:seu_lobatos_summoner",
+    "seu_lobatos:lobataldebris_1",
+    "seu_lobatos:lobataldebris_4",
+    "seu_lobatos:lobataldebris_3",
+    "minecraft:bedrock",
+    "seu_lobatos:lobataldebris",
+    "minecraft:repeating_command_block",
+    "seu_lobatos:activenethercore",
+    "minecraft:crying_obsidian",
+    "seu_lobatos:glitchedgrass",
+    "seu_lobatos:blocolobatal"
+  ]
+}

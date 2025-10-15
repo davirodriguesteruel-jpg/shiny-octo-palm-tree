@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "seu_lobatos:block/skibidi_wood_planks",
+    "bottom": "seu_lobatos:block/skibidi_wood_planks",
+    "top": "seu_lobatos:block/skibidi_wood_planks",
+    "side": "seu_lobatos:block/skibidi_wood_planks"
+  },
+  "render_type": "solid"
+}

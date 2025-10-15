@@ -1,0 +1,10 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "particle": "seu_lobatos:block/oak_planks_burnt",
+    "bottom": "seu_lobatos:block/oak_planks_burnt",
+    "top": "seu_lobatos:block/oak_planks_burnt",
+    "side": "seu_lobatos:block/oak_planks_burnt"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab",
+    " c"
+  ],
+  "key": {
+    "a": "minecraft:iron_nugget",
+    "b": "minecraft:iron_ingot",
+    "c": "minecraft:stick"
+  },
+  "result": {
+    "id": "seu_lobatos:combatknife",
+    "count": 1
+  }
+}

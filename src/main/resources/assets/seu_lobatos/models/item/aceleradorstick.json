@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/acelerador_stick",
+  "textures": {
+    "4": "seu_lobatos:block/acelerador_stick_texture",
+    "particle": "seu_lobatos:item/oip_5"
+  }
+}

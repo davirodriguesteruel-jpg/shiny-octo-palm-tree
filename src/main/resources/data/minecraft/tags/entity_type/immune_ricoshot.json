@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "item_frame",
+    "seu_lobatos:dark_fountain_main",
+    "glow_item_frame",
+    "seu_lobatos:black_hole_entity",
+    "item_display",
+    "seu_lobatos:coin_marksman_entity",
+    "item",
+    "seu_lobatos:porta_uganda_entity"
+  ]
+}

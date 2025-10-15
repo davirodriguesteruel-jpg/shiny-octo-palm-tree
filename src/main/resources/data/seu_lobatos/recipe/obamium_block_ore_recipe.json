@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:obamium_block"
+  ],
+  "result": {
+    "id": "seu_lobatos:obamium_ingot",
+    "count": 9
+  }
+}

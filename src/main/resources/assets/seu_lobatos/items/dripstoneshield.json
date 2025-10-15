@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "seu_lobatos:item/dripstoneshield"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "seu_lobatos:item/dripstoneshield_blocking"
+    },
+    "property": "minecraft:using_item"
+  }
+}

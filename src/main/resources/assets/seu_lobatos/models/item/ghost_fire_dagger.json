@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/ghostfiredagger",
+  "textures": {
+    "0": "seu_lobatos:block/ghostfiredagger",
+    "particle": "seu_lobatos:item/combat_knife"
+  }
+}

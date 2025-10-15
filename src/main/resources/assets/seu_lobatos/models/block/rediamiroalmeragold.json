@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minecraft:block/redstone_ore",
+    "up": "minecraft:block/emerald_ore",
+    "north": "minecraft:block/diamond_ore",
+    "east": "minecraft:block/iron_ore",
+    "south": "minecraft:block/coal_ore",
+    "west": "minecraft:block/gold_ore",
+    "particle": "minecraft:block/redstone_ore"
+  },
+  "render_type": "solid"
+}

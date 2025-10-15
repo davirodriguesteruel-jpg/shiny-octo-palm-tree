@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "seu_lobatos:meteorodofranjas",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 10,
+    "separation": 7,
+    "salt": 2013959160
+  }
+}

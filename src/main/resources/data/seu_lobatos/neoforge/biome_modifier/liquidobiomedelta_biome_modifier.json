@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "seu_lobatos:liquidobiome",
+  "features": "seu_lobatos:liquidobiomedelta",
+  "step": "surface_structures"
+}

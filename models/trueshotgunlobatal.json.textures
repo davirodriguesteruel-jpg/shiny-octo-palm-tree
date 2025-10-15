@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "1": "shotgunlobatal3"
+      },
+      "name": "default"
+    },
+    "version2": {
+      "map": {
+        "1": ""
+      },
+      "name": "version2"
+    }
+  }
+}

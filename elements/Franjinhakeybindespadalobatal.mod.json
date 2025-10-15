@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "M",
+    "keyBindingName": "Franjinha keybind true espada lobatal",
+    "keyBindingCategoryKey": "misc",
+    "onKeyPressed": {
+      "name": "Franjinhacoisaespadatruelobatal"
+    }
+  }
+}

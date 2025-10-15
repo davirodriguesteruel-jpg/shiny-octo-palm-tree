@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "seu_lobatos:block/estanteeduardo"
+    },
+    "facing=east": {
+      "model": "seu_lobatos:block/estanteeduardo",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "seu_lobatos:block/estanteeduardo",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "seu_lobatos:block/estanteeduardo",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "seu_lobatos:block/estanteeduardo",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "seu_lobatos:block/estanteeduardo",
+      "x": 90
+    }
+  }
+}

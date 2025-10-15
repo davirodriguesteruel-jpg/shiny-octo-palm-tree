@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/kinder_bazuka",
+  "textures": {
+    "0": "seu_lobatos:block/kinder_bazuka_texture",
+    "particle": "seu_lobatos:item/kinder_ovo"
+  }
+}

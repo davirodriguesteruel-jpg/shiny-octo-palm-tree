@@ -1,0 +1,112 @@
+{
+  "_fv": 79,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 176,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "label",
+        "data": {
+          "name": "label_what_color_is_this",
+          "text": {
+            "fixedValue": "what color is this?"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 164,
+          "y": 68,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "red.png",
+          "use1Xscale": false,
+          "x": 201,
+          "y": 82,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_red",
+          "text": "Red",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Captchacorrect"
+          },
+          "width": 40,
+          "height": 20,
+          "x": 192,
+          "y": 128,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_yellow",
+          "text": "Yellow",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Captchamiss"
+          },
+          "width": 56,
+          "height": 20,
+          "x": 131,
+          "y": 129,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_blue",
+          "text": "Blue",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Captchamiss"
+          },
+          "width": 46,
+          "height": 20,
+          "x": 242,
+          "y": 129,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_captcha",
+          "text": {
+            "fixedValue": "Captcha"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 132,
+          "y": 43,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

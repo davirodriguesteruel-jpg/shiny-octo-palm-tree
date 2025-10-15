@@ -1,0 +1,11 @@
+{
+  "parent": "seu_lobatos:custom/thruster",
+  "textures": {
+    "all": "seu_lobatos:block/thruster",
+    "particle": "seu_lobatos:block/thruster",
+    "0": "seu_lobatos:block/anvil",
+    "1": "seu_lobatos:block/fire_animation",
+    "missing": "seu_lobatos:block/"
+  },
+  "render_type": "solid"
+}

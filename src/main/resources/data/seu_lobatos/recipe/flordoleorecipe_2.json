@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:blue_ice",
+    "b": "seu_lobatos:packedblueice",
+    "c": "minecraft:poppy"
+  },
+  "result": {
+    "id": "seu_lobatos:flordoleonardo",
+    "count": 1
+  }
+}

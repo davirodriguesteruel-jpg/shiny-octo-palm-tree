@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "seu_lobatos:temploskibiral",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 50,
+    "separation": 37,
+    "salt": 982153034
+  }
+}

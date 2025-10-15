@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/magaizine",
+  "textures": {
+    "0": "seu_lobatos:block/maganizetexture",
+    "particle": "seu_lobatos:item/mag"
+  }
+}

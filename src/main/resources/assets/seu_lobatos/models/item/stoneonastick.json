@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/stone_on_a_stick",
+  "textures": {
+    "2": "seu_lobatos:block/stone_on_a_stick",
+    "particle": "minecraft:item/crossbow_firework"
+  }
+}

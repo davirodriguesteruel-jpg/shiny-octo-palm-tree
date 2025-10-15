@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "seu_lobatos:block/dimensao_lobatal_portal_ew"
+    },
+    "axis=x": {
+      "model": "seu_lobatos:block/dimensao_lobatal_portal_ns"
+    }
+  }
+}

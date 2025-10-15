@@ -1,0 +1,12 @@
+{
+  "feature": "seu_lobatos:deltas_da_fazenda",
+  "placement": [
+    {
+      "type": "minecraft:count_on_every_layer",
+      "count": 40
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

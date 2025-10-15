@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:moonrock"
+    },
+    "title": {
+      "translate": "advancements.outro_planeta.title"
+    },
+    "description": {
+      "translate": "advancements.outro_planeta.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "outro_planeta_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:moon"
+      }
+    }
+  },
+  "parent": "seu_lobatos:enxada_lobatal_advancement"
+}

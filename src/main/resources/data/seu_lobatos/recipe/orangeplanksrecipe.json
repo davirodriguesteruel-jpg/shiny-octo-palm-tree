@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": "seu_lobatos:orangelog"
+  },
+  "result": {
+    "id": "seu_lobatos:orange_planks",
+    "count": 4
+  }
+}

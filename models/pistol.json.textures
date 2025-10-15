@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "pistol_texture",
+        "missing": ""
+      },
+      "name": "default"
+    }
+  }
+}

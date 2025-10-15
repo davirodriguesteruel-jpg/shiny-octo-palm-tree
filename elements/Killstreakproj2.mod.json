@@ -1,0 +1,22 @@
+{
+  "_fv": 79,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": {
+      "value": "CUSTOM:Killstreaksword"
+    },
+    "showParticles": false,
+    "actionSound": {
+      "value": "CUSTOM:undertale_slash"
+    },
+    "igniteFire": false,
+    "disableGravity": false,
+    "power": 1.0,
+    "damage": 5.0,
+    "knockback": 5,
+    "entityModel": "Modelslash",
+    "customModelTexture": "slash.png",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5
+  }
+}

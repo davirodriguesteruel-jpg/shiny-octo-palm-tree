@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Antimatteria"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:LiquidoRadiotivoEIrradiado.bucket"
+      },
+      {
+        "value": "CUSTOM:TNTLobatal"
+      },
+      {
+        "value": "CUSTOM:PacotedeToxicodango"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Uranium"
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:TNTLobatalNuclear"
+    },
+    "name": "nuclear_tnt_recipe",
+    "namespace": "mod"
+  }
+}

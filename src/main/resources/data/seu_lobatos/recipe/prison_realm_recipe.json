@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:rotten_flesh",
+    "b": "seu_lobatos:inverted_spear_of_heaven",
+    "c": "seu_lobatos:sealing_prison"
+  },
+  "result": {
+    "id": "seu_lobatos:prison_realm_empty",
+    "count": 1
+  }
+}

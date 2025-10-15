@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "seu_lobatos:block/farmland_wood_slab"
+    },
+    "type=top": {
+      "model": "seu_lobatos:block/farmland_wood_slab_top"
+    },
+    "type=double": {
+      "model": "seu_lobatos:block/farmland_wood_slab_full"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/skibidizilla_pack_top",
+    "up": "seu_lobatos:block/skibidizilla_pack_top",
+    "north": "seu_lobatos:block/loot_box_side",
+    "east": "seu_lobatos:block/loot_box_side",
+    "south": "seu_lobatos:block/loot_box_side",
+    "west": "seu_lobatos:block/loot_box_side",
+    "particle": "seu_lobatos:block/skibidizilla_pack_top"
+  },
+  "render_type": "solid"
+}

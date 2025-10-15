@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:universe",
+    "seu_lobatos:lobatalingot",
+    "seu_lobatos:void_essence",
+    "seu_lobatos:lobatalingot",
+    "seu_lobatos:sealing_prison",
+    "seu_lobatos:lobatalingot",
+    "seu_lobatos:universe",
+    "seu_lobatos:lobatalingot",
+    "seu_lobatos:universe"
+  ],
+  "result": {
+    "id": "seu_lobatos:void_prison",
+    "count": 1
+  }
+}

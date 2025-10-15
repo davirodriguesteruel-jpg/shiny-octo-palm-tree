@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "seu_lobatos:block/petrifiedacaciaslab"
+    },
+    "type=top": {
+      "model": "seu_lobatos:block/petrifiedacaciaslab_top"
+    },
+    "type=double": {
+      "model": "seu_lobatos:block/petrifiedacaciaslab_full"
+    }
+  }
+}

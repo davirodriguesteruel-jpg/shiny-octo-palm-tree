@@ -1,0 +1,52 @@
+{
+  "_fv": 79,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Sword",
+    "renderType": 0,
+    "blockingRenderType": 0,
+    "texture": "subspace_sword_the_eternal_divine_power",
+    "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
+    "name": "§e§lSubspace Sword, the Eternal Divine Power",
+    "specialInformation": {
+      "fixedValue": [
+        "Right-Click - Projeteis Subspace Lobatais",
+        "Shift-Right-Click - Mecha com o Tempo",
+        "Left-Click - Teleporte",
+        "Shift-Left-Click - Mude de Tamanho"
+      ]
+    },
+    "creativeTabs": [
+      {
+        "value": "CUSTOM:WeaponsSeuLobatos"
+      }
+    ],
+    "efficiency": 9999.0,
+    "attackSpeed": 90.0,
+    "enchantability": 9999,
+    "damageVsEntity": 11000.0,
+    "usageCount": 0,
+    "glowCondition": {
+      "fixedValue": true
+    },
+    "repairItems": [],
+    "immuneToFire": true,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onRightClickedInAir": {
+      "name": "SubspaceSwordRightclicked"
+    },
+    "onEntityHitWith": {
+      "name": "SubspaceSwordLivingEntityIsHitWithTool"
+    },
+    "onItemInInventoryTick": {
+      "name": "EspadaLobatalToolInInventoryTick"
+    },
+    "onEntitySwing": {
+      "name": "SubspaceSwordEntitySwingsItem"
+    }
+  }
+}

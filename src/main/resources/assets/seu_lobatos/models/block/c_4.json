@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/c4",
+  "textures": {
+    "all": "seu_lobatos:block/c4_texture",
+    "particle": "seu_lobatos:block/c4_texture",
+    "2": "seu_lobatos:block/c4_texture"
+  },
+  "render_type": "solid"
+}

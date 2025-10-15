@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "seu_lobatos:item/po_altar_in_hand"
+  },
+  "render_type": "translucent"
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:trueespadalobatal"
+    },
+    "title": {
+      "translate": "advancements.strongest_today_vs_strongest_history.title"
+    },
+    "description": {
+      "translate": "advancements.strongest_today_vs_strongest_history.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "strongest_today_vs_strongest_history_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:o_terceiro_apocalipse_lobatal"
+}

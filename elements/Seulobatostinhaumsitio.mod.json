@@ -1,0 +1,64 @@
+{
+  "_fv": 79,
+  "_type": "item",
+  "definition": {
+    "renderType": 0,
+    "texture": "tinha_um_sitio",
+    "customModelName": "Normal",
+    "customProperties": {},
+    "states": [],
+    "name": "Seu lobatos tinha um sitio",
+    "rarity": "RARE",
+    "creativeTabs": [
+      {
+        "value": "CUSTOM:MusicDiscsSeuLobatos"
+      }
+    ],
+    "stackSize": 1,
+    "enchantability": 0,
+    "useDuration": 0,
+    "toolType": 1.0,
+    "damageCount": 0,
+    "recipeRemainder": {
+      "value": ""
+    },
+    "destroyAnyBlock": false,
+    "immuneToFire": false,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "enableMeleeDamage": false,
+    "damageVsEntity": 0.0,
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "inventorySize": 9,
+    "inventoryStackSize": 64,
+    "enableRanged": false,
+    "shootConstantly": false,
+    "rangedItemChargesPower": false,
+    "projectile": {
+      "value": "CUSTOM:Lazer"
+    },
+    "projectileDisableAmmoCheck": false,
+    "isFood": false,
+    "nutritionalValue": 0,
+    "saturation": 0.30000001192092896,
+    "eatResultItem": {
+      "value": ""
+    },
+    "isMeat": false,
+    "isAlwaysEdible": false,
+    "animation": "none",
+    "isMusicDisc": true,
+    "musicDiscMusic": {
+      "value": "CUSTOM:sitio_do_seu_lobatos_musica"
+    },
+    "musicDiscDescription": "ItzDave - Seu_lobatos_tinha_um_sitio",
+    "musicDiscLengthInTicks": 4000,
+    "musicDiscAnalogOutput": 0,
+    "providedBannerPatterns": []
+  }
+}

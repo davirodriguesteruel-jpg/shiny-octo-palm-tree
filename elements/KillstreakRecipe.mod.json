@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Totemofdying"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Soulinabottle"
+      },
+      {
+        "value": "Items.DIAMOND_SWORD"
+      },
+      {
+        "value": "CUSTOM:Soulinabottle"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Totemofdying"
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Killstreaksword"
+    },
+    "name": "killstreak_recipe",
+    "namespace": "mod"
+  }
+}

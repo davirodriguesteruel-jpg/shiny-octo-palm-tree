@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "seu_lobatos:uranium",
+    "b": "minecraft:arrow"
+  },
+  "result": {
+    "id": "seu_lobatos:uraniumarrow",
+    "count": 1
+  }
+}

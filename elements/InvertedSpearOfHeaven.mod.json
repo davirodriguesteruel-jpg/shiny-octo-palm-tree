@@ -1,0 +1,37 @@
+{
+  "_fv": 79,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Sword",
+    "renderType": 0,
+    "blockingRenderType": 0,
+    "texture": "invertedspearofheaven",
+    "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
+    "name": "§eInverted Spear Of Heaven",
+    "specialInformation": {
+      "fixedValue": [
+        "§9Bypasses Infinity"
+      ]
+    },
+    "creativeTabs": [
+      {
+        "value": "CUSTOM:WeaponsSeuLobatos"
+      }
+    ],
+    "efficiency": 4.0,
+    "attackSpeed": 1.9,
+    "enchantability": 1,
+    "damageVsEntity": 17.0,
+    "usageCount": 100,
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "repairItems": [],
+    "immuneToFire": true,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false
+  }
+}

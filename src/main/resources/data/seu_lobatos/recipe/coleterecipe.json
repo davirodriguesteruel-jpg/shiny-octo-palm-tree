@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcb",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:leather",
+    "b": "minecraft:iron_ingot",
+    "c": "seu_lobatos:bullet"
+  },
+  "result": {
+    "id": "seu_lobatos:colete_chestplate",
+    "count": 1
+  }
+}

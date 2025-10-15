@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "planks",
+  "category": "building",
+  "ingredients": [
+    "seu_lobatos:queimada_com_fogo_e_com_laser_log"
+  ],
+  "result": {
+    "id": "seu_lobatos:po",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/chocolate_altar",
+  "textures": {
+    "all": "seu_lobatos:block/estoniate_altar",
+    "particle": "seu_lobatos:block/estoniate_ore_block",
+    "3": "seu_lobatos:block/estoniate_altar"
+  },
+  "render_type": "solid"
+}

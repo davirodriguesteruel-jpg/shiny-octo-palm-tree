@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    "ddd"
+  ],
+  "key": {
+    "a": "minecraft:flint_and_steel",
+    "b": "minecraft:redstone_torch",
+    "c": "minecraft:netherrack",
+    "d": "minecraft:gold_block"
+  },
+  "result": {
+    "id": "seu_lobatos:herobrinesummoner",
+    "count": 1
+  }
+}

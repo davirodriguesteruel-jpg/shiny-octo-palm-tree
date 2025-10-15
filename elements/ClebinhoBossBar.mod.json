@@ -1,0 +1,88 @@
+{
+  "_fv": 79,
+  "_type": "overlay",
+  "definition": {
+    "priority": "NORMAL",
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "clebinhobossbar.png",
+          "use1Xscale": false,
+          "anchorPoint": "CENTER",
+          "x": 80,
+          "y": 15,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_ss5sslclebinho",
+          "text": {
+            "fixedValue": "§5§lClebinho"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "anchorPoint": "CENTER",
+          "x": 191,
+          "y": 60,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_health",
+          "text": {
+            "fixedValue": "42000000000000 / 42 Trillion",
+            "name": "ClebinhoEHHD"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "ExtraHClebinhoDisplayCondition"
+          },
+          "anchorPoint": "CENTER",
+          "x": 116,
+          "y": 70,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_fillbossbar",
+          "text": {
+            "fixedValue": "FillBossbar",
+            "name": "ClebinhiFBBP"
+          },
+          "color": {
+            "value": -6750004,
+            "falpha": 0.0
+          },
+          "anchorPoint": "CENTER",
+          "x": 84,
+          "y": 50,
+          "locked": false
+        }
+      }
+    ],
+    "baseTexture": "",
+    "overlayTarget": "Ingame",
+    "displayCondition": {
+      "name": "ClebinhoBossBarDisplayOverlayIngame"
+    },
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

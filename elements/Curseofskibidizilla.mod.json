@@ -1,0 +1,136 @@
+{
+  "_fv": 79,
+  "_type": "enchantment",
+  "definition": {
+    "name": "Curse of Skibidizilla",
+    "supportedSlots": "mainhand",
+    "weight": 10,
+    "anvilCost": 1,
+    "maxLevel": 1,
+    "damageModifier": 0,
+    "incompatibleEnchantments": [],
+    "supportedItems": [
+      {
+        "value": "CUSTOM:SkibidiumPickaxe"
+      },
+      {
+        "value": "CUSTOM:FarmlandPickaxe"
+      },
+      {
+        "value": "CUSTOM:EstoniatePickaxe"
+      },
+      {
+        "value": "CUSTOM:Franjinhapickaxe"
+      },
+      {
+        "value": "CUSTOM:Lobatalpickaxe"
+      },
+      {
+        "value": "CUSTOM:Netheriteskibidiumpickaxe"
+      },
+      {
+        "value": "CUSTOM:ObamiumPickaxe"
+      },
+      {
+        "value": "Items.WOODEN_PICKAXE"
+      },
+      {
+        "value": "Items.STONE_PICKAXE"
+      },
+      {
+        "value": "Items.IRON_PICKAXE"
+      },
+      {
+        "value": "Items.GOLDEN_PICKAXE"
+      },
+      {
+        "value": "Items.DIAMOND_PICKAXE"
+      },
+      {
+        "value": "Items.NETHERITE_PICKAXE"
+      },
+      {
+        "value": "CUSTOM:SkibidiumAxe"
+      },
+      {
+        "value": "CUSTOM:FarmlandAxe"
+      },
+      {
+        "value": "CUSTOM:EstoniateAxe"
+      },
+      {
+        "value": "CUSTOM:FranjinhaAxe"
+      },
+      {
+        "value": "CUSTOM:Lobatalaxe"
+      },
+      {
+        "value": "CUSTOM:Netheriteskibidiumaxe"
+      },
+      {
+        "value": "CUSTOM:ObamiumAxe"
+      },
+      {
+        "value": "Items.WOODEN_AXE"
+      },
+      {
+        "value": "Items.STONE_AXE"
+      },
+      {
+        "value": "Items.IRON_AXE"
+      },
+      {
+        "value": "Items.GOLDEN_AXE"
+      },
+      {
+        "value": "Items.DIAMOND_AXE"
+      },
+      {
+        "value": "Items.NETHERITE_AXE"
+      },
+      {
+        "value": "CUSTOM:SkibidiumShovel"
+      },
+      {
+        "value": "CUSTOM:FarmlandShovel"
+      },
+      {
+        "value": "CUSTOM:EstoniateShovel"
+      },
+      {
+        "value": "CUSTOM:Franjinhashovel"
+      },
+      {
+        "value": "CUSTOM:Lobatalshovel"
+      },
+      {
+        "value": "CUSTOM:Netheriteskibidiumshovel"
+      },
+      {
+        "value": "CUSTOM:ObamiumShovel"
+      },
+      {
+        "value": "Items.WOODEN_SHOVEL"
+      },
+      {
+        "value": "Items.STONE_SHOVEL"
+      },
+      {
+        "value": "Items.IRON_SHOVEL"
+      },
+      {
+        "value": "Items.GOLDEN_SHOVEL"
+      },
+      {
+        "value": "Items.DIAMOND_SHOVEL"
+      },
+      {
+        "value": "Items.NETHERITE_SHOVEL"
+      }
+    ],
+    "isTreasureEnchantment": false,
+    "isCurse": true,
+    "canGenerateInLootTables": true,
+    "canVillagerTrade": true
+  }
+}

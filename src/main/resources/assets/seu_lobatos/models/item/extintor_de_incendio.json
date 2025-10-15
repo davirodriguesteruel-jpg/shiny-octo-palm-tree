@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/extintor",
+  "textures": {
+    "2": "seu_lobatos:block/extintor",
+    "particle": "seu_lobatos:item/nofniitn_400x400"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:broken_arrow",
+    "seu_lobatos:broken_arrow",
+    "seu_lobatos:liquido_radiotivo_e_irradiado_bucket",
+    "seu_lobatos:broken_arrow"
+  ],
+  "result": {
+    "id": "seu_lobatos:broken_arrow_liquido",
+    "count": 3
+  }
+}

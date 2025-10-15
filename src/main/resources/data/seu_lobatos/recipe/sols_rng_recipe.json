@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:nucleodosol",
+    "seu_lobatos:tigrinho_block"
+  ],
+  "result": {
+    "id": "seu_lobatos:bloco_de_rng_solar",
+    "count": 1
+  }
+}

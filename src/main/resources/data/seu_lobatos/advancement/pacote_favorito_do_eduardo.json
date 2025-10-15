@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:pacote_do_skibidizilla"
+    },
+    "title": {
+      "translate": "advancements.pacote_favorito_do_eduardo.title"
+    },
+    "description": {
+      "translate": "advancements.pacote_favorito_do_eduardo.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "pacote_favorito_do_eduardo_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:skibidizillaviroupoooooooo"
+}

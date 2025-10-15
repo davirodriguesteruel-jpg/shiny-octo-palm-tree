@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    " a "
+  ],
+  "key": {
+    "a": "seu_lobatos:totemofdying",
+    "b": "seu_lobatos:soulinabottle",
+    "c": "minecraft:diamond_sword"
+  },
+  "result": {
+    "id": "seu_lobatos:killstreaksword",
+    "count": 1
+  }
+}

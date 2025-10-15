@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/speaker_side",
+    "up": "seu_lobatos:block/speaker_side",
+    "north": "seu_lobatos:block/speaker_front",
+    "east": "seu_lobatos:block/speaker_side",
+    "south": "seu_lobatos:block/speaker_side",
+    "west": "seu_lobatos:block/speaker_side",
+    "particle": "seu_lobatos:block/speaker_side"
+  },
+  "render_type": "solid"
+}

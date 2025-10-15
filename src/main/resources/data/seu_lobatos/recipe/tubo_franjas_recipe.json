@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    " d "
+  ],
+  "key": {
+    "a": "seu_lobatos:liquido_radiotivo_e_irradiado_bucket",
+    "b": "seu_lobatos:liquido_supertoxico_bucket",
+    "c": "seu_lobatos:liquido_ultra_toxico_bucket",
+    "d": "minecraft:smooth_stone_slab"
+  },
+  "result": {
+    "id": "seu_lobatos:tubosfranjas",
+    "count": 1
+  }
+}

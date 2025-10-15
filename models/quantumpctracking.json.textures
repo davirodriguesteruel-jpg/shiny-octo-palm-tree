@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "quantumpctrackingtexture"
+      },
+      "name": "default"
+    },
+    "infected": {
+      "map": {
+        "0": "quantum_pc_infected"
+      },
+      "name": "infected"
+    }
+  }
+}

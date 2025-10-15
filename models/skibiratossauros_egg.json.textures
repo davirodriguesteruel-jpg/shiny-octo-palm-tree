@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "skibiratossaurso_egg"
+      },
+      "name": "default"
+    },
+    "skibiratozilla_egg": {
+      "map": {
+        "0": "skibiratozilla_egg"
+      },
+      "name": "skibiratozilla_egg"
+    }
+  }
+}

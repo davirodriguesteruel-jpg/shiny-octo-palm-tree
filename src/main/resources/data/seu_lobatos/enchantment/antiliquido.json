@@ -1,0 +1,38 @@
+{
+  "description": {
+    "translate": "enchantment.seu_lobatos.antiliquido"
+  },
+  "supported_items": [
+    "seu_lobatos:skibidium_armor_helmet",
+    "seu_lobatos:capaceteantibalas_helmet",
+    "seu_lobatos:farmlandarmor_helmet",
+    "seu_lobatos:estoniate_armor_helmet",
+    "seu_lobatos:sacola_helmet",
+    "seu_lobatos:lobatalarmor_helmet",
+    "seu_lobatos:netheriteskibidiumarmor_helmet",
+    "seu_lobatos:armaduracapitalista_helmet",
+    "seu_lobatos:obamium_armor_helmet",
+    "minecraft:leather_helmet",
+    "minecraft:chainmail_helmet",
+    "minecraft:turtle_helmet",
+    "minecraft:iron_helmet",
+    "minecraft:golden_helmet",
+    "minecraft:diamond_helmet",
+    "minecraft:netherite_helmet"
+  ],
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 6,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 8,
+  "slots": [
+    "head"
+  ],
+  "exclusive_set": []
+}

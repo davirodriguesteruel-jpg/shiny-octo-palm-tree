@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "plains",
+  "features": "seu_lobatos:glitchedgrass",
+  "step": "underground_ores"
+}

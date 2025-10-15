@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:dirt",
+    "seu_lobatos:estoniate_block",
+    "seu_lobatos:skibidium_block",
+    "seu_lobatos:blocolobatal"
+  ]
+}

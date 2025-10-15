@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/ancient_toilet_statue",
+  "textures": {
+    "all": "seu_lobatos:block/ancient_toilet_statue_1",
+    "particle": "seu_lobatos:block/ancient_toilet_statue_1",
+    "2": "seu_lobatos:block/ancient_toilet_statue_1"
+  },
+  "render_type": "solid"
+}

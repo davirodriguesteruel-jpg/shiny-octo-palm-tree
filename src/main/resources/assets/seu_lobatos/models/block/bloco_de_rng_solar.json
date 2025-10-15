@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/bloco_do_sol_lado",
+    "up": "seu_lobatos:block/bloco_do_sol_lado",
+    "north": "seu_lobatos:block/rngsolarblockfront",
+    "east": "seu_lobatos:block/bloco_do_sol_lado",
+    "south": "seu_lobatos:block/bloco_do_sol_lado",
+    "west": "seu_lobatos:block/bloco_do_sol_lado",
+    "particle": "seu_lobatos:block/bloco_do_sol_lado"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:flordolorenzoitem",
+    "seu_lobatos:flordoleonardo"
+  ],
+  "result": {
+    "id": "seu_lobatos:antimatteria",
+    "count": 1
+  }
+}

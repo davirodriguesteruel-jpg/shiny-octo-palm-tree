@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "villager",
+    "zombie_villager",
+    "witch",
+    "pillager",
+    "ravager",
+    "iron_golem",
+    "vindicator",
+    "evoker",
+    "seu_lobatos:squidward"
+  ]
+}

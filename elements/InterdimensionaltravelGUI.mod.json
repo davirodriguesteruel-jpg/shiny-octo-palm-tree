@@ -1,0 +1,246 @@
+{
+  "_fv": 79,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 307,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "name": "button_nether",
+          "text": "Nether",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Quantumswordnether"
+          },
+          "width": 56,
+          "height": 20,
+          "x": 66,
+          "y": 42,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_end",
+          "text": "End",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Quantumswordend"
+          },
+          "width": 40,
+          "height": 20,
+          "x": 289,
+          "y": 46,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_celeiro",
+          "text": "Celeiro",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Quantumswordceleiro"
+          },
+          "width": 61,
+          "height": 20,
+          "x": 132,
+          "y": 67,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_skibidi_dimension",
+          "text": "Skibidi dimension",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Quantumswordskibididimension"
+          },
+          "width": 114,
+          "height": 20,
+          "x": 64,
+          "y": 90,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_patinhas_dimension",
+          "text": "Patinhas Dimension",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Quantumswordpatinha"
+          },
+          "width": 119,
+          "height": 20,
+          "x": 181,
+          "y": 91,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_lua",
+          "text": "Lua",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Quantumswordmoon"
+          },
+          "width": 40,
+          "height": 20,
+          "x": 271,
+          "y": 69,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_tigrinho",
+          "text": "Tigrinho",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Quantumswordtrigrinho"
+          },
+          "width": 67,
+          "height": 20,
+          "x": 64,
+          "y": 68,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_forgotten",
+          "text": "Forgotten",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Quantumswordforgotten"
+          },
+          "width": 72,
+          "height": 20,
+          "x": 198,
+          "y": 68,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_backrooms",
+          "text": "Backrooms",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Quantumswordbackrooms"
+          },
+          "width": 72,
+          "height": 20,
+          "x": 63,
+          "y": 116,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_overworld",
+          "text": "Overworld",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Quantumswordoverworld"
+          },
+          "width": 72,
+          "height": 20,
+          "x": 141,
+          "y": 116,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_po",
+          "text": "Pó",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Quantumswordpo"
+          },
+          "width": 35,
+          "height": 20,
+          "x": 306,
+          "y": 91,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_shrek",
+          "text": "shrek",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Quantumswordshrek"
+          },
+          "width": 51,
+          "height": 20,
+          "x": 313,
+          "y": 69,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_dente",
+          "text": "Dente",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Quantumsworddental"
+          },
+          "width": 51,
+          "height": 20,
+          "x": 124,
+          "y": 44,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_fourth_dimension",
+          "text": "Fourth Dimension",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Quantumswordfourthdimension"
+          },
+          "width": 108,
+          "height": 20,
+          "x": 178,
+          "y": 44,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

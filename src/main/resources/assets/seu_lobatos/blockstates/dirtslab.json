@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "seu_lobatos:block/dirtslab"
+    },
+    "type=top": {
+      "model": "seu_lobatos:block/dirtslab_top"
+    },
+    "type=double": {
+      "model": "seu_lobatos:block/dirtslab_full"
+    }
+  }
+}

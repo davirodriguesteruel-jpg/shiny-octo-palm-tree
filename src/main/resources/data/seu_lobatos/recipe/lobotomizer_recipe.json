@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "seu_lobatos:steelingot",
+    "b": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "seu_lobatos:lobotomizer",
+    "count": 1
+  }
+}

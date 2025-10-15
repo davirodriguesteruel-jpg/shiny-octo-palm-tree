@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "seu_lobatos:block/queimada_com_fogo_e_com_laser_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "seu_lobatos:block/queimada_com_fogo_e_com_laser_wood"
+    },
+    "axis=z": {
+      "model": "seu_lobatos:block/queimada_com_fogo_e_com_laser_wood",
+      "x": 90
+    }
+  }
+}

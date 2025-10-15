@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:liquido_supertoxico_bucket"
+    },
+    "title": {
+      "translate": "advancements.vaipromedico.title"
+    },
+    "description": {
+      "translate": "advancements.vaipromedico.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "vaipromedico_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1000
+  },
+  "parent": "seu_lobatos:acimadocancer"
+}

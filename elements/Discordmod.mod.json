@@ -1,0 +1,16 @@
+{
+  "_fv": 79,
+  "_type": "villagerprofession",
+  "definition": {
+    "displayName": "Discord Mod",
+    "pointOfInterest": {
+      "value": "CUSTOM:PCtracking"
+    },
+    "actionSound": {
+      "value": "CUSTOM:skibiratossauros_analog_horror"
+    },
+    "hat": "None",
+    "professionTextureFile": "villager_discord_mod.png",
+    "zombifiedProfessionTextureFile": "villager_discord_mod.png"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcd",
+    " e "
+  ],
+  "key": {
+    "a": "seu_lobatos:liquido_radiotivo_e_irradiado_bucket",
+    "b": "seu_lobatos:uranium",
+    "c": "seu_lobatos:skibidium_sword",
+    "d": "minecraft:netherite_ingot",
+    "e": "minecraft:diamond"
+  },
+  "result": {
+    "id": "seu_lobatos:nuclear_charged_skibidium_sword",
+    "count": 1
+  }
+}

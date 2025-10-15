@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:one_by_one_lego_piece"
+    },
+    "title": {
+      "translate": "advancements.what_do_you_mean.title"
+    },
+    "description": {
+      "translate": "advancements.what_do_you_mean.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "what_do_you_mean_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:one_by_one_lego_piece"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

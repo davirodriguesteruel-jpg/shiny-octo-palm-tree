@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aba",
+    " c "
+  ],
+  "key": {
+    "a": "minecraft:cocoa_beans",
+    "b": "minecraft:milk_bucket",
+    "c": "minecraft:paper"
+  },
+  "result": {
+    "id": "seu_lobatos:bastaoextraleite",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "minecraft:spyglass",
+    "b": "seu_lobatos:snipernoscope"
+  },
+  "result": {
+    "id": "seu_lobatos:sniper",
+    "count": 1
+  }
+}

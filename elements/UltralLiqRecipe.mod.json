@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Mataporcos"
+      },
+      {
+        "value": "CUSTOM:Liquidoestranho"
+      },
+      {
+        "value": "CUSTOM:DenteJoseTotoy"
+      },
+      {
+        "value": "CUSTOM:Uranium"
+      },
+      {
+        "value": "CUSTOM:LarvaItem"
+      },
+      {
+        "value": "CUSTOM:Liquidoball"
+      },
+      {
+        "value": "CUSTOM:LiquidoSupertoxico.bucket"
+      },
+      {
+        "value": "CUSTOM:Superliquidoball"
+      },
+      {
+        "value": "CUSTOM:LiquidoRadiotivoEIrradiado.bucket"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:LiquidoUltraToxico.bucket"
+    },
+    "name": "ultral_liq_recipe",
+    "namespace": "mod"
+  }
+}

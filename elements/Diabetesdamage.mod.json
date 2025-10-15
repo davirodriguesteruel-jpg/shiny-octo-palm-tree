@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "damagetype",
+  "definition": {
+    "exhaustion": 0.1,
+    "scaling": "never",
+    "effects": "hurt",
+    "normalDeathMessage": "%1$s morreu de diabetes",
+    "itemDeathMessage": "%1$s morreu de diabetes porque %2$s deu um %3$s pra ele comer",
+    "playerDeathMessage": "%1$s morreu de diabetes enquanto estava fugindo de %2$s"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "seu_lobatos:mrbuast",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 40,
+    "separation": 20,
+    "salt": 159148606
+  }
+}

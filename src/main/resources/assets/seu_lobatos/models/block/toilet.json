@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/toilet",
+  "textures": {
+    "all": "seu_lobatos:block/texture",
+    "particle": "seu_lobatos:block/texture",
+    "3": "seu_lobatos:block/texture"
+  },
+  "render_type": "solid"
+}

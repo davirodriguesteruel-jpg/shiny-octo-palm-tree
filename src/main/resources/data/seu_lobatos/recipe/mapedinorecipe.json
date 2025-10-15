@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "def",
+    "ghc"
+  ],
+  "key": {
+    "a": "minecraft:lime_dye",
+    "b": "minecraft:oak_button",
+    "c": "minecraft:light_blue_dye",
+    "d": "#minecraft:wooden_slabs",
+    "e": "minecraft:chest",
+    "f": "minecraft:oak_sign",
+    "g": "minecraft:pink_dye",
+    "h": "minecraft:yellow_dye"
+  },
+  "result": {
+    "id": "seu_lobatos:mapedino",
+    "count": 1
+  }
+}

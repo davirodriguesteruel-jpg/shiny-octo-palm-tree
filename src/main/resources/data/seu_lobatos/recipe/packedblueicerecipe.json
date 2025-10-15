@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:blue_ice"
+  },
+  "result": {
+    "id": "seu_lobatos:packedblueice",
+    "count": 1
+  }
+}

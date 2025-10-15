@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:smola"
+    },
+    "title": {
+      "translate": "advancements.feed_mendigo.title"
+    },
+    "description": {
+      "translate": "advancements.feed_mendigo.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "feed_mendigo_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

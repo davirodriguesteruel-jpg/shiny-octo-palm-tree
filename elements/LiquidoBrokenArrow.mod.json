@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:BrokenArrow"
+      },
+      {
+        "value": "CUSTOM:BrokenArrow"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:LiquidoRadiotivoEIrradiado.bucket"
+      },
+      {
+        "value": "CUSTOM:BrokenArrow"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:BrokenArrowLiquido"
+    },
+    "name": "liquido_broken_arrow",
+    "namespace": "mod"
+  }
+}

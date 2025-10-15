@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "aaa",
+    " b ",
+    " b "
+  ],
+  "key": {
+    "a": "seu_lobatos:estoniate_ingot",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "seu_lobatos:estoniate_pickaxe",
+    "count": 1
+  }
+}

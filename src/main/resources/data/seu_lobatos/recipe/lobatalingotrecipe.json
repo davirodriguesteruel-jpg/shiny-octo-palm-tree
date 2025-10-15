@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "abb",
+    "bb "
+  ],
+  "key": {
+    "a": "seu_lobatos:scraplobatal",
+    "b": "seu_lobatos:skibidium_ingot"
+  },
+  "result": {
+    "id": "seu_lobatos:lobatalingot",
+    "count": 1
+  }
+}

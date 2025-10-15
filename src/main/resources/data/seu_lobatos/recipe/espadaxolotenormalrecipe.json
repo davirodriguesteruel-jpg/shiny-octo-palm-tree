@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "minecraft:axolotl_bucket",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "seu_lobatos:axolotlswordnormal",
+    "count": 1
+  }
+}

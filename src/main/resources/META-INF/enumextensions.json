@@ -1,0 +1,13 @@
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/world/entity/raid/Raid$RaiderType",
+      "name": "SEU_LOBATOS_PILLAGERGUNNER",
+      "constructor": "(Ljava/util/function/Supplier;[I)V",
+      "parameters": {
+        "class": "net/mcreator/seulobatos/entity/PillagergunnerEntity",
+        "field": "RAIDER_TYPE"
+      }
+    }
+  ]
+}

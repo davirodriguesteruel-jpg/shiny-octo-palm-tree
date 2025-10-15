@@ -1,0 +1,55 @@
+{
+  "_fv": 79,
+  "_type": "enchantment",
+  "definition": {
+    "name": "Bane of Squidward",
+    "supportedSlots": "mainhand",
+    "weight": 2,
+    "anvilCost": 4,
+    "maxLevel": 5,
+    "damageModifier": 0,
+    "incompatibleEnchantments": [],
+    "supportedItems": [
+      {
+        "value": "CUSTOM:SkibidiumSword"
+      },
+      {
+        "value": "CUSTOM:NuclearChargedSkibidiumSword"
+      },
+      {
+        "value": "CUSTOM:FarmlandSword"
+      },
+      {
+        "value": "CUSTOM:EstoniateSword"
+      },
+      {
+        "value": "CUSTOM:Netheriteskibidiumsword"
+      },
+      {
+        "value": "CUSTOM:ObamiumSword"
+      },
+      {
+        "value": "Items.WOODEN_SWORD"
+      },
+      {
+        "value": "Items.STONE_SWORD"
+      },
+      {
+        "value": "Items.IRON_SWORD"
+      },
+      {
+        "value": "Items.GOLDEN_SWORD"
+      },
+      {
+        "value": "Items.DIAMOND_SWORD"
+      },
+      {
+        "value": "Items.NETHERITE_SWORD"
+      }
+    ],
+    "isTreasureEnchantment": false,
+    "isCurse": false,
+    "canGenerateInLootTables": true,
+    "canVillagerTrade": true
+  }
+}

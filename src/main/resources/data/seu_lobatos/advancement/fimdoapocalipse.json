@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:livramentoapocaliptico"
+    },
+    "title": {
+      "translate": "advancements.fimdoapocalipse.title"
+    },
+    "description": {
+      "translate": "advancements.fimdoapocalipse.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "fimdoapocalipse_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:ultimaesperanca"
+}

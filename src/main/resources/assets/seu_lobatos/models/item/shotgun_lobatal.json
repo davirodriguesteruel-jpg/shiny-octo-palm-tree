@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/shotgunlobatal",
+  "textures": {
+    "0": "seu_lobatos:block/shotgun_lobatal",
+    "particle": "seu_lobatos:item/teleportadorlobatal"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:livramento_capitalista"
+    },
+    "title": {
+      "translate": "advancements.capitalismo_end_advancement.title"
+    },
+    "description": {
+      "translate": "advancements.capitalismo_end_advancement.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "capitalismo_end_advancement_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:capitalismo_start_advancement"
+}

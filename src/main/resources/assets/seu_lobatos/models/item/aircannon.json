@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/air_cannon",
+  "textures": {
+    "0": "seu_lobatos:block/cannon_texture",
+    "particle": "seu_lobatos:item/captura_de_tela_2024-05-31_105244"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "eee"
+  ],
+  "key": {
+    "a": "seu_lobatos:skibidium_tube",
+    "b": "minecraft:gunpowder",
+    "c": "seu_lobatos:macalobatal",
+    "d": "seu_lobatos:umporcentopoderlobatal",
+    "e": "seu_lobatos:lobatalingot"
+  },
+  "result": {
+    "id": "seu_lobatos:shotgun_lobatal",
+    "count": 1
+  }
+}

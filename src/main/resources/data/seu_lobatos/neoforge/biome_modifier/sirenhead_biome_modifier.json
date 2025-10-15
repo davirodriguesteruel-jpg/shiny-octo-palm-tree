@@ -1,0 +1,14 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "old_growth_spruce_taiga",
+    "old_growth_pine_taiga",
+    "taiga"
+  ],
+  "spawners": {
+    "type": "seu_lobatos:sirenhead",
+    "weight": 27,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

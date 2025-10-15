@@ -1,0 +1,37 @@
+{
+  "_fv": 79,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Special",
+    "renderType": 1,
+    "blockingRenderType": 0,
+    "texture": "minecraft:clock_00",
+    "customModelName": "astone_on_a_stick:default",
+    "blockingModelName": "Normal blocking",
+    "name": "O Mace",
+    "specialInformation": {
+      "fixedValue": [
+        "O Mace"
+      ]
+    },
+    "creativeTabs": [
+      {
+        "value": "CUSTOM:WeaponsSeuLobatos"
+      }
+    ],
+    "efficiency": 4.0,
+    "attackSpeed": 0.8,
+    "enchantability": 1,
+    "damageVsEntity": 100000.0,
+    "usageCount": 100000,
+    "glowCondition": {
+      "fixedValue": true
+    },
+    "repairItems": [],
+    "immuneToFire": true,
+    "blockDropsTier": "STONE",
+    "blocksAffected": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false
+  }
+}

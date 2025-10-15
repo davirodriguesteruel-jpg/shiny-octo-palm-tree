@@ -1,0 +1,14 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "plains",
+    "birch_forest",
+    "forest"
+  ],
+  "spawners": {
+    "type": "seu_lobatos:camera_bbb",
+    "weight": 20,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}

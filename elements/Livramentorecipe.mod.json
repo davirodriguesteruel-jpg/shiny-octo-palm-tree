@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Espadacapitalistafrangus"
+      },
+      {
+        "value": "CUSTOM:Blazemace"
+      },
+      {
+        "value": "CUSTOM:Thermoppenhimer"
+      },
+      {
+        "value": "CUSTOM:Quantumsword"
+      },
+      {
+        "value": "CUSTOM:Totemdoseulobatos"
+      },
+      {
+        "value": "CUSTOM:QuantumPCtracking"
+      },
+      {
+        "value": "CUSTOM:EspadaDoCapitalismo"
+      },
+      {
+        "value": "CUSTOM:Blocolobatal"
+      },
+      {
+        "value": "CUSTOM:EspadaLobatal"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Livramentoapocaliptico"
+    },
+    "name": "livramentorecipe",
+    "namespace": "mod"
+  }
+}

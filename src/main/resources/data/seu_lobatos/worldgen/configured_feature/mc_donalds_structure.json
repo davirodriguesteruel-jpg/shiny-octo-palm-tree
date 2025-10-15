@@ -1,0 +1,7 @@
+{
+  "type": "seu_lobatos:structure_feature",
+  "config": {
+    "structure": "seu_lobatos:mcronaldo",
+    "ignored_blocks": "minecraft:air"
+  }
+}

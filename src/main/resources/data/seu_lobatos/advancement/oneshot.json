@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:executioners_sword"
+    },
+    "title": {
+      "translate": "advancements.oneshot.title"
+    },
+    "description": {
+      "translate": "advancements.oneshot.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "oneshot_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

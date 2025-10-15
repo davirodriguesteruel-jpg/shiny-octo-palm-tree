@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    "d  "
+  ],
+  "key": {
+    "a": "minecraft:iron_nugget",
+    "b": "seu_lobatos:steelingot",
+    "c": "seu_lobatos:revolver_cylinder",
+    "d": "minecraft:stick"
+  },
+  "result": {
+    "id": "seu_lobatos:revolver",
+    "count": 1
+  }
+}

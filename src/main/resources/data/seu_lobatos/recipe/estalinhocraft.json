@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:paper",
+    "b": "minecraft:gunpowder"
+  },
+  "result": {
+    "id": "seu_lobatos:estalinho",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:marksman_revolver",
+    "seu_lobatos:skibidi_zilla_lazer"
+  ],
+  "result": {
+    "id": "seu_lobatos:piercer_revolver",
+    "count": 1
+  }
+}

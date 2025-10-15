@@ -1,0 +1,28 @@
+{
+  "_fv": 79,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": {
+      "value": "CUSTOM:Killstreaksword"
+    },
+    "showParticles": false,
+    "actionSound": {
+      "value": "entity.wither.shoot"
+    },
+    "igniteFire": false,
+    "disableGravity": false,
+    "power": 1.0,
+    "damage": 5.0,
+    "knockback": 5,
+    "entityModel": "Modelthingi",
+    "customModelTexture": "thing.png",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5,
+    "onHitsBlock": {
+      "name": "Killstreakproj1ProjectileHitsAnything"
+    },
+    "onHitsEntity": {
+      "name": "Killstreakproj1ProjectileHitsAnything"
+    }
+  }
+}

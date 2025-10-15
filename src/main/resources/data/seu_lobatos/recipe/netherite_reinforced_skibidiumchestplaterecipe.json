@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:netherite_upgrade_smithing_template",
+  "base": "seu_lobatos:skibidium_armor_chestplate",
+  "addition": "minecraft:netherite_ingot",
+  "result": {
+    "id": "seu_lobatos:netheriteskibidiumarmor_chestplate"
+  }
+}

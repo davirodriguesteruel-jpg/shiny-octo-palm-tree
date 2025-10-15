@@ -1,0 +1,64 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "3": "chocolate_altar"
+      },
+      "name": "default"
+    },
+    "franjinha_altar": {
+      "map": {
+        "3": "franjinha_altar"
+      },
+      "name": "franjinha_altar"
+    },
+    "patinhas_altar": {
+      "map": {
+        "3": "patinhas_altar"
+      },
+      "name": "patinhas_altar"
+    },
+    "skibidi_altar": {
+      "map": {
+        "3": "porcelain_altar"
+      },
+      "name": "skibidi_altar"
+    },
+    "estonian_altar": {
+      "map": {
+        "3": "estoniate_altar"
+      },
+      "name": "estonian_altar"
+    },
+    "frangus_altar": {
+      "map": {
+        "3": "frangus_altar"
+      },
+      "name": "frangus_altar"
+    },
+    "po_altar": {
+      "map": {
+        "3": "po_altar"
+      },
+      "name": "po_altar"
+    },
+    "uranium_altar": {
+      "map": {
+        "3": "uranium_altar"
+      },
+      "name": "uranium_altar"
+    },
+    "ip_altar": {
+      "map": {
+        "3": "ip_altar"
+      },
+      "name": "ip_altar"
+    },
+    "shopee_totem": {
+      "map": {
+        "3": "shopee_totem"
+      },
+      "name": "shopee_totem"
+    }
+  }
+}

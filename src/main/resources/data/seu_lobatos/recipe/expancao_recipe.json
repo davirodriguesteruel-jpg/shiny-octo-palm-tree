@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:enxada_lobatal",
+    "seu_lobatos:seu_lobatos_summoner"
+  ],
+  "result": {
+    "id": "seu_lobatos:expancao_lobatal",
+    "count": 1
+  }
+}

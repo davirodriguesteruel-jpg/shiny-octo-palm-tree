@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/chocolate_altar",
+  "textures": {
+    "all": "seu_lobatos:block/shopee_totem",
+    "particle": "seu_lobatos:block/shopee_block",
+    "3": "seu_lobatos:block/shopee_totem"
+  },
+  "render_type": "solid"
+}

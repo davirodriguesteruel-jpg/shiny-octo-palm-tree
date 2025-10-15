@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:lapis",
+    "seu_lobatos:lapis",
+    "seu_lobatos:lapis",
+    "seu_lobatos:liquido_radiotivo_e_irradiado_bucket"
+  ],
+  "result": {
+    "id": "seu_lobatos:lapisdeliquido",
+    "count": 3
+  }
+}

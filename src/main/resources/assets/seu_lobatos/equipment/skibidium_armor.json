@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "seu_lobatos:skibidium_armor"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "seu_lobatos:skibidium_armor"
+      }
+    ]
+  }
+}

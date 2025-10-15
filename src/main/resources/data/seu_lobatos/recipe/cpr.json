@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "seu_lobatos:porcelain_block",
+  "result": {
+    "id": "seu_lobatos:chiseledporcelainblock",
+    "count": 1
+  }
+}

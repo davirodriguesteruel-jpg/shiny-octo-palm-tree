@@ -1,0 +1,48 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "seu_lobatos:block/swaggiestfenceever_post"
+      }
+    },
+    {
+      "when": {
+        "north": "true"
+      },
+      "apply": {
+        "model": "seu_lobatos:block/swaggiestfenceever",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "true"
+      },
+      "apply": {
+        "model": "seu_lobatos:block/swaggiestfenceever",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "true"
+      },
+      "apply": {
+        "model": "seu_lobatos:block/swaggiestfenceever",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "true"
+      },
+      "apply": {
+        "model": "seu_lobatos:block/swaggiestfenceever",
+        "y": 90,
+        "uvlock": true
+      }
+    }
+  ]
+}

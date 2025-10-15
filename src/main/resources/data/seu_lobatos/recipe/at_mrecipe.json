@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    "dad"
+  ],
+  "key": {
+    "a": "seu_lobatos:compressediron",
+    "b": "seu_lobatos:bolso_do_tio_patinhas",
+    "c": "seu_lobatos:pc",
+    "d": "minecraft:iron_block"
+  },
+  "result": {
+    "id": "seu_lobatos:at_mmachine",
+    "count": 1
+  }
+}

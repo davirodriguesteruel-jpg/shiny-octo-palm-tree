@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/birch_trap",
+  "textures": {
+    "all": "seu_lobatos:block/birch_trap",
+    "particle": "minecraft:block/birch_planks",
+    "2": "seu_lobatos:block/birch_trap"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/minerio_lobatal_top",
+    "up": "seu_lobatos:block/minerio_lobatal_top",
+    "north": "seu_lobatos:block/minerio_lobatal_side",
+    "east": "seu_lobatos:block/minerio_lobatal_side",
+    "south": "seu_lobatos:block/minerio_lobatal_side",
+    "west": "seu_lobatos:block/minerio_lobatal_side",
+    "particle": "seu_lobatos:block/minerio_lobatal_top"
+  },
+  "render_type": "solid"
+}

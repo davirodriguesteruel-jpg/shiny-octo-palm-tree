@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "seu_lobatos:block/petrifiedcrimsomslab"
+    },
+    "type=top": {
+      "model": "seu_lobatos:block/petrifiedcrimsomslab_top"
+    },
+    "type=double": {
+      "model": "seu_lobatos:block/petrifiedcrimsomslab_full"
+    }
+  }
+}

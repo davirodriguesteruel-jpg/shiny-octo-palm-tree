@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:slime_ball",
+    "b": "minecraft:paper",
+    "c": "seu_lobatos:papelao"
+  },
+  "result": {
+    "id": "seu_lobatos:fitacrepe",
+    "count": 1
+  }
+}

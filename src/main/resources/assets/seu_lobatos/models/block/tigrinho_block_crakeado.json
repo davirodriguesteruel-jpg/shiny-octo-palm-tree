@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/jackpotblock",
+  "textures": {
+    "all": "seu_lobatos:block/jackpotblock_texture",
+    "particle": "seu_lobatos:block/jackpotblock_texture",
+    "0": "seu_lobatos:block/jackpotblock_texture"
+  },
+  "render_type": "solid"
+}

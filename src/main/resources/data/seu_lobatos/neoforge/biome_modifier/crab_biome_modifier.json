@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "beach",
+  "spawners": {
+    "type": "seu_lobatos:crab",
+    "weight": 20,
+    "minCount": 5,
+    "maxCount": 7
+  }
+}

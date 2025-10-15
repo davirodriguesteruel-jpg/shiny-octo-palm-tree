@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "seu_lobatos:fazenda_do_lobatos",
+    "seu_lobatos:liquidobiome",
+    "seu_lobatos:superliquidobiome"
+  ],
+  "features": "seu_lobatos:debris_lobatais_spawn",
+  "step": "underground_decoration"
+}

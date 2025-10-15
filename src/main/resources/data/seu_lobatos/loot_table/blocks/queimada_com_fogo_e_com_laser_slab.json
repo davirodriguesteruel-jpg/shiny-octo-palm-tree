@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "seu_lobatos:blocks/queimada_com_fogo_e_com_laser_slab",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "seu_lobatos:queimada_com_fogo_e_com_laser_slab",
+          "functions": [
+            {
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "seu_lobatos:queimada_com_fogo_e_com_laser_slab",
+                  "properties": {
+                    "type": "double"
+                  }
+                }
+              ],
+              "count": 2.0,
+              "function": "minecraft:set_count"
+            },
+            {
+              "function": "minecraft:explosion_decay"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

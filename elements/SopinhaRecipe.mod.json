@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "Items.COOKIE"
+      },
+      {
+        "value": "CUSTOM:Liquidoball"
+      },
+      {
+        "value": "CUSTOM:Liquidoestranho"
+      },
+      {
+        "value": "Blocks.DEADBUSH"
+      },
+      {
+        "value": "CUSTOM:Tupperware"
+      },
+      {
+        "value": "CUSTOM:Superbonder"
+      },
+      {
+        "value": "CUSTOM:Pedranorim"
+      },
+      {
+        "value": "CUSTOM:KFC"
+      },
+      {
+        "value": "CUSTOM:Rawcrab"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Sopinha"
+    },
+    "name": "sopinha_recipe",
+    "namespace": "mod"
+  }
+}

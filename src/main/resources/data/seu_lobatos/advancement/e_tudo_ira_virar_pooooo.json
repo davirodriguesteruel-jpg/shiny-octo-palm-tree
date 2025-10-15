@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:podisc"
+    },
+    "title": {
+      "translate": "advancements.e_tudo_ira_virar_pooooo.title"
+    },
+    "description": {
+      "translate": "advancements.e_tudo_ira_virar_pooooo.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "e_tudo_ira_virar_pooooo_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:podimesion"
+      }
+    }
+  },
+  "parent": "seu_lobatos:aindamenos"
+}

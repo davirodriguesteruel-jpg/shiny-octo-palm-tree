@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/cadeira_datena",
+  "textures": {
+    "2": "seu_lobatos:block/cadeira_datena_texture",
+    "particle": "minecraft:item/light_15"
+  }
+}

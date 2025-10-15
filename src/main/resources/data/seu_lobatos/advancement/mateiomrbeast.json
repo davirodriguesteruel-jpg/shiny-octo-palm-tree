@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:bolso_do_tio_patinhas"
+    },
+    "title": {
+      "translate": "advancements.mateiomrbeast.title"
+    },
+    "description": {
+      "translate": "advancements.mateiomrbeast.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "mateiomrbeast_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

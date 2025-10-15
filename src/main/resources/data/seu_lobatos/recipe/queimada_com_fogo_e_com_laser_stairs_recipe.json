@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_stairs",
+  "category": "building",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": "seu_lobatos:queimada_com_fogo_e_com_laser_planks"
+  },
+  "result": {
+    "id": "seu_lobatos:queimada_com_fogo_e_com_laser_stairs",
+    "count": 4
+  }
+}

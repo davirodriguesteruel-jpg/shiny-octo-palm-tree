@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "seu_lobatos:destroyedbuild",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 50,
+    "separation": 20,
+    "salt": 1034342978
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "a a",
+    "a a"
+  ],
+  "key": {
+    "a": "seu_lobatos:farmlandingot",
+    "b": "#minecraft:dirt"
+  },
+  "result": {
+    "id": "seu_lobatos:farmlandarmor_leggings",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/winrar_model",
+  "textures": {
+    "all": "seu_lobatos:block/winrar_texture",
+    "particle": "seu_lobatos:block/winrar_texture",
+    "19": "seu_lobatos:block/winrar_texture"
+  },
+  "render_type": "solid"
+}

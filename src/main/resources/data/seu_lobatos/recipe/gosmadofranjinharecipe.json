@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:slime_ball",
+    "seu_lobatos:chiplobatal"
+  ],
+  "result": {
+    "id": "seu_lobatos:gosmadofranjinha",
+    "count": 1
+  }
+}

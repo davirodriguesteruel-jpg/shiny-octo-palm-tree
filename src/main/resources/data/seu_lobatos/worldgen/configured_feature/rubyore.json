@@ -1,0 +1,184 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "size": 8,
+    "discard_chance_on_air_exposure": 0,
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "tag_match",
+          "tag": "stone_ore_replaceables"
+        },
+        "state": {
+          "Name": "seu_lobatos:rubyore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "tag_match",
+          "tag": "c:stones"
+        },
+        "state": {
+          "Name": "seu_lobatos:rubyore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "seu_lobatos:porcelain_ore"
+          }
+        },
+        "state": {
+          "Name": "seu_lobatos:rubyore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "seu_lobatos:skibidium_ore"
+          }
+        },
+        "state": {
+          "Name": "seu_lobatos:rubyore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "seu_lobatos:estoniate_ore"
+          }
+        },
+        "state": {
+          "Name": "seu_lobatos:rubyore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "seu_lobatos:obamium_ore"
+          }
+        },
+        "state": {
+          "Name": "seu_lobatos:rubyore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "seu_lobatos:uraniumore"
+          }
+        },
+        "state": {
+          "Name": "seu_lobatos:rubyore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "seu_lobatos:ogdiamondore"
+          }
+        },
+        "state": {
+          "Name": "seu_lobatos:rubyore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "minecraft:coal_ore"
+          }
+        },
+        "state": {
+          "Name": "seu_lobatos:rubyore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "minecraft:iron_ore"
+          }
+        },
+        "state": {
+          "Name": "seu_lobatos:rubyore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "minecraft:redstone_ore",
+            "Properties": {
+              "lit": "false"
+            }
+          }
+        },
+        "state": {
+          "Name": "seu_lobatos:rubyore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "minecraft:air"
+          }
+        },
+        "state": {
+          "Name": "seu_lobatos:rubyore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "minecraft:gold_ore"
+          }
+        },
+        "state": {
+          "Name": "seu_lobatos:rubyore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "minecraft:lapis_ore"
+          }
+        },
+        "state": {
+          "Name": "seu_lobatos:rubyore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "minecraft:diamond_ore"
+          }
+        },
+        "state": {
+          "Name": "seu_lobatos:rubyore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "minecraft:emerald_ore"
+          }
+        },
+        "state": {
+          "Name": "seu_lobatos:rubyore"
+        }
+      }
+    ]
+  }
+}

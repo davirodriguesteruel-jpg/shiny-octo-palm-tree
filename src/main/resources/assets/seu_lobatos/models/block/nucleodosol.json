@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/tudo_po",
+  "textures": {
+    "all": "seu_lobatos:block/tudo_po",
+    "particle": "seu_lobatos:block/tudo_po",
+    "0": "seu_lobatos:block/tudo_po"
+  },
+  "render_type": "solid"
+}

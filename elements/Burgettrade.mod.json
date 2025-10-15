@@ -1,0 +1,158 @@
+{
+  "_fv": 79,
+  "_type": "villagertrade",
+  "definition": {
+    "tradeEntries": [
+      {
+        "villagerProfession": {
+          "value": "CUSTOM:Mdonaldsworker"
+        },
+        "entries": [
+          {
+            "price1": {
+              "value": "CUSTOM:Onedollar"
+            },
+            "countPrice1": 7,
+            "price2": {
+              "value": ""
+            },
+            "countPrice2": 1,
+            "offer": {
+              "value": "CUSTOM:Burger"
+            },
+            "countOffer": 1,
+            "level": 1,
+            "maxTrades": 100,
+            "xp": 50,
+            "priceMultiplier": 0.05
+          }
+        ]
+      },
+      {
+        "villagerProfession": {
+          "value": "CUSTOM:Mdonaldsworker"
+        },
+        "entries": [
+          {
+            "price1": {
+              "value": "CUSTOM:Onedollar"
+            },
+            "countPrice1": 4,
+            "price2": {
+              "value": ""
+            },
+            "countPrice2": 1,
+            "offer": {
+              "value": "CUSTOM:Fries"
+            },
+            "countOffer": 1,
+            "level": 3,
+            "maxTrades": 100,
+            "xp": 50,
+            "priceMultiplier": 0.05
+          }
+        ]
+      },
+      {
+        "villagerProfession": {
+          "value": "CUSTOM:Mdonaldsworker"
+        },
+        "entries": [
+          {
+            "price1": {
+              "value": "CUSTOM:Onedollar"
+            },
+            "countPrice1": 1,
+            "price2": {
+              "value": ""
+            },
+            "countPrice2": 1,
+            "offer": {
+              "value": "CUSTOM:Coke"
+            },
+            "countOffer": 1,
+            "level": 4,
+            "maxTrades": 100,
+            "xp": 50,
+            "priceMultiplier": 0.05
+          }
+        ]
+      },
+      {
+        "villagerProfession": {
+          "value": "CUSTOM:Mdonaldsworker"
+        },
+        "entries": [
+          {
+            "price1": {
+              "value": "CUSTOM:Miliondollars"
+            },
+            "countPrice1": 1,
+            "price2": {
+              "value": ""
+            },
+            "countPrice2": 1,
+            "offer": {
+              "value": "CUSTOM:Flordolorenzoitem"
+            },
+            "countOffer": 1,
+            "level": 5,
+            "maxTrades": 1,
+            "xp": 1000,
+            "priceMultiplier": 0.05
+          }
+        ]
+      },
+      {
+        "villagerProfession": {
+          "value": "CUSTOM:Mdonaldsworker"
+        },
+        "entries": [
+          {
+            "price1": {
+              "value": "CUSTOM:Onedollar"
+            },
+            "countPrice1": 2,
+            "price2": {
+              "value": ""
+            },
+            "countPrice2": 1,
+            "offer": {
+              "value": "CUSTOM:Nugget"
+            },
+            "countOffer": 1,
+            "level": 2,
+            "maxTrades": 100,
+            "xp": 50,
+            "priceMultiplier": 0.05
+          }
+        ]
+      },
+      {
+        "villagerProfession": {
+          "value": "CUSTOM:Mdonaldsworker"
+        },
+        "entries": [
+          {
+            "price1": {
+              "value": "CUSTOM:Onedollar"
+            },
+            "countPrice1": 1,
+            "price2": {
+              "value": ""
+            },
+            "countPrice2": 1,
+            "offer": {
+              "value": "CUSTOM:Bastaoextraleite"
+            },
+            "countOffer": 1,
+            "level": 5,
+            "maxTrades": 10,
+            "xp": 5,
+            "priceMultiplier": 0.05
+          }
+        ]
+      }
+    ]
+  }
+}

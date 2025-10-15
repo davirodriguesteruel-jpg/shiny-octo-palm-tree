@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:uiitem"
+    },
+    "title": {
+      "translate": "advancements.u_iadv.title"
+    },
+    "description": {
+      "translate": "advancements.u_iadv.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "u_iadv_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

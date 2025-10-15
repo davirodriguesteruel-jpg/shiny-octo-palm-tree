@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/packed_blue_ice",
+    "up": "seu_lobatos:block/packed_blue_ice",
+    "north": "seu_lobatos:block/flor_do_leonardo_block",
+    "east": "seu_lobatos:block/flor_do_leonardo_block",
+    "south": "seu_lobatos:block/flor_do_leonardo_block",
+    "west": "seu_lobatos:block/flor_do_leonardo_block",
+    "particle": "seu_lobatos:block/packed_blue_ice"
+  },
+  "render_type": "solid"
+}

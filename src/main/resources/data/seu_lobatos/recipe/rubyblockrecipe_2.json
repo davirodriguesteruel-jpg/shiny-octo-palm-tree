@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": "seu_lobatos:rubyblock"
+  },
+  "result": {
+    "id": "seu_lobatos:ruby",
+    "count": 9
+  }
+}

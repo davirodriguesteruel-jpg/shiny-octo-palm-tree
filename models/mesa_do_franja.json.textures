@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "5": "mesa_do_franjas"
+      },
+      "name": "default"
+    }
+  }
+}

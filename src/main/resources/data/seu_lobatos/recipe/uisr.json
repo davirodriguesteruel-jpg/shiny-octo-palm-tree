@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:dragonball",
+    "seu_lobatos:dragonball",
+    "seu_lobatos:dragonball",
+    "seu_lobatos:sonic",
+    "seu_lobatos:dragonball",
+    "seu_lobatos:dragonball",
+    "seu_lobatos:dragonball",
+    "seu_lobatos:dragonball"
+  ],
+  "result": {
+    "id": "seu_lobatos:utrainstinctsonic",
+    "count": 1
+  }
+}

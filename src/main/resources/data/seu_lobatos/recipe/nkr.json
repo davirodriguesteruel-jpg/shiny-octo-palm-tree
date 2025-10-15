@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:netherite_upgrade_smithing_template",
+  "base": "seu_lobatos:diamondknife",
+  "addition": "minecraft:netherite_ingot",
+  "result": {
+    "id": "seu_lobatos:netheriteknife"
+  }
+}

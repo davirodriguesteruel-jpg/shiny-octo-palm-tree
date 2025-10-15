@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "seu_lobatos:block/theend",
+    "particle": "seu_lobatos:block/theend"
+  },
+  "render_type": "solid"
+}

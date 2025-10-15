@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:liquido_radiotivo_e_irradiado_bucket"
+    },
+    "title": {
+      "translate": "advancements.melhortrazermascara.title"
+    },
+    "description": {
+      "translate": "advancements.melhortrazermascara.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "melhortrazermascara_0": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "seu_lobatos:liquidobiome"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:liquido_toxico"
+}

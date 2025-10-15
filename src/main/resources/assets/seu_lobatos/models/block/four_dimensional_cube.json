@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/4dcube",
+  "textures": {
+    "all": "seu_lobatos:block/just_black_screen",
+    "particle": "seu_lobatos:block/just_black_screen",
+    "0": "seu_lobatos:block/4dcubetexture"
+  },
+  "render_type": "solid"
+}

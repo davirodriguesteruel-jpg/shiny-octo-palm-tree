@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:herobrinesummoner"
+    },
+    "title": {
+      "translate": "advancements.ghosthunter.title"
+    },
+    "description": {
+      "translate": "advancements.ghosthunter.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ghosthunter_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

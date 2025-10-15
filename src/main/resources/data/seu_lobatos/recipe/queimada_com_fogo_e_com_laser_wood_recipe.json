@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "bark",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": "seu_lobatos:queimada_com_fogo_e_com_laser_log"
+  },
+  "result": {
+    "id": "seu_lobatos:queimada_com_fogo_e_com_laser_wood",
+    "count": 3
+  }
+}

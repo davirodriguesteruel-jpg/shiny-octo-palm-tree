@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:rotinanormal"
+    },
+    "title": {
+      "translate": "advancements.criminoso_de_guerra.title"
+    },
+    "description": {
+      "translate": "advancements.criminoso_de_guerra.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "criminoso_de_guerra_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

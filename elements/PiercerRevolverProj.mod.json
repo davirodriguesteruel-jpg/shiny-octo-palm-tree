@@ -1,0 +1,22 @@
+{
+  "_fv": 79,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": {
+      "value": "CUSTOM:SkibidiZillaLazer"
+    },
+    "showParticles": false,
+    "actionSound": {
+      "value": "entity.lightning.impact"
+    },
+    "igniteFire": false,
+    "disableGravity": false,
+    "power": 10.0,
+    "damage": 15.0,
+    "knockback": 1,
+    "entityModel": "Default",
+    "customModelTexture": "",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5
+  }
+}

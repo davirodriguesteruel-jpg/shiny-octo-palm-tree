@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/shotgun_model_loaded",
+  "textures": {
+    "4": "seu_lobatos:block/shotgun_texture",
+    "particle": "seu_lobatos:item/shotgunactual"
+  }
+}

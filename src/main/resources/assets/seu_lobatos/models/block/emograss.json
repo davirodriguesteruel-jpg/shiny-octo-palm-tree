@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/emo_dirt",
+    "up": "seu_lobatos:block/emo_grass_top",
+    "north": "seu_lobatos:block/emo_grass",
+    "east": "seu_lobatos:block/emo_grass",
+    "south": "seu_lobatos:block/emo_grass",
+    "west": "seu_lobatos:block/emo_grass",
+    "particle": "seu_lobatos:block/emo_dirt"
+  },
+  "render_type": "solid"
+}

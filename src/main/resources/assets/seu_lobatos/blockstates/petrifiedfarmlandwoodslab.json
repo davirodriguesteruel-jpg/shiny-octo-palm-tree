@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "seu_lobatos:block/petrifiedfarmlandwoodslab"
+    },
+    "type=top": {
+      "model": "seu_lobatos:block/petrifiedfarmlandwoodslab_top"
+    },
+    "type=double": {
+      "model": "seu_lobatos:block/petrifiedfarmlandwoodslab_full"
+    }
+  }
+}

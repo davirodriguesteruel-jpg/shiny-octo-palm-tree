@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "seu_lobatos:nugget",
+    "b": "minecraft:bucket"
+  },
+  "result": {
+    "id": "seu_lobatos:kfc",
+    "count": 1
+  }
+}

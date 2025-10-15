@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:blocolobatal"
+  ],
+  "result": {
+    "id": "seu_lobatos:lobatalingot",
+    "count": 9
+  }
+}

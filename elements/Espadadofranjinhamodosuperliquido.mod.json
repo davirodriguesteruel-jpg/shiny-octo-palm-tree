@@ -1,0 +1,40 @@
+{
+  "_fv": 79,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Sword",
+    "renderType": 0,
+    "blockingRenderType": 0,
+    "texture": "espada_cibernetica_do_franjinha_modo_zeus",
+    "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
+    "name": "Espada cibernética do franjinha: Modo Super Liquido",
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "creativeTabs": [],
+    "efficiency": 4.0,
+    "attackSpeed": 1.8,
+    "enchantability": 1,
+    "damageVsEntity": 10.0,
+    "usageCount": 100000,
+    "glowCondition": {
+      "fixedValue": true
+    },
+    "repairItems": [],
+    "immuneToFire": true,
+    "blockDropsTier": "STONE",
+    "blocksAffected": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onRightClickedInAir": {
+      "name": "EspadadofranjinhamodosuperliquidoRightclicked"
+    },
+    "onRightClickedOnBlock": {
+      "name": "EspadadofranjinhamodosuperliquidoRightclickedOnBlock"
+    },
+    "onEntityHitWith": {
+      "name": "EspadadofranjinhamodosuperliquidoLivingEntityIsHitWithTool"
+    }
+  }
+}

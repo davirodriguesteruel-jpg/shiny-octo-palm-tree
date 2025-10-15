@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:netherite_scrap"
+  },
+  "result": {
+    "id": "seu_lobatos:ancientdebrisarmor_chestplate",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/comprimidor_cranial",
+  "textures": {
+    "1": "seu_lobatos:block/comprimidor_cranial",
+    "particle": "seu_lobatos:item/comprimidor_cranial"
+  }
+}

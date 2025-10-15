@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    " b ",
+    "ccc"
+  ],
+  "key": {
+    "a": "seu_lobatos:copperwire",
+    "b": "seu_lobatos:battery",
+    "c": "seu_lobatos:magnet"
+  },
+  "result": {
+    "id": "seu_lobatos:tres_imas_bateria_e_fio_de_cobre_entortado",
+    "count": 1
+  }
+}

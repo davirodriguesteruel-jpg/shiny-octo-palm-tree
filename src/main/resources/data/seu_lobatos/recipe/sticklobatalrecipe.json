@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": "seu_lobatos:lobatalingot"
+  },
+  "result": {
+    "id": "seu_lobatos:sticklobatal",
+    "count": 2
+  }
+}

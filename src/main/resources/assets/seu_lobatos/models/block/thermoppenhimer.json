@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/thermoopenhimer_bottom",
+    "up": "seu_lobatos:block/thermoopenhimer_top",
+    "north": "seu_lobatos:block/thermoopenhimer_side",
+    "east": "seu_lobatos:block/thermoopenhimer_side",
+    "south": "seu_lobatos:block/thermoopenhimer_side",
+    "west": "seu_lobatos:block/thermoopenhimer_side",
+    "particle": "seu_lobatos:block/thermoopenhimer_bottom"
+  },
+  "render_type": "solid"
+}

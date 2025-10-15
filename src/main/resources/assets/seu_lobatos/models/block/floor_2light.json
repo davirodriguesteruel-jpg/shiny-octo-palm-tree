@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/floor_2_light",
+  "textures": {
+    "all": "seu_lobatos:block/floor_2_light",
+    "particle": "minecraft:block/gold_block",
+    "0": "seu_lobatos:block/floor_2_light"
+  },
+  "render_type": "solid"
+}

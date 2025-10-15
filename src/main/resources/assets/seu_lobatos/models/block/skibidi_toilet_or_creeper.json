@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/skibidium_ore_block",
+    "up": "seu_lobatos:block/skibidi_toilet_or_creeper_top_v2",
+    "north": "seu_lobatos:block/skibidi_toilet_or_creeper_v2_side",
+    "east": "seu_lobatos:block/skibidi_toilet_or_creeper_v2_side",
+    "south": "seu_lobatos:block/skibidi_toilet_or_creeper_v2_side",
+    "west": "seu_lobatos:block/skibidi_toilet_or_creeper_v2_side",
+    "particle": "seu_lobatos:block/skibidium_ore_block"
+  },
+  "render_type": "solid"
+}

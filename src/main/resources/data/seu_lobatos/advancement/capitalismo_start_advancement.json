@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:triliondollars"
+    },
+    "title": {
+      "translate": "advancements.capitalismo_start_advancement.title"
+    },
+    "description": {
+      "translate": "advancements.capitalismo_start_advancement.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "capitalismo_start_advancement_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:capitalista"
+}

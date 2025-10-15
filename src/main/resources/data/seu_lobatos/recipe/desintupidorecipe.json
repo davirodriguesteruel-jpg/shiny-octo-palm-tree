@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    " a ",
+    "bcb"
+  ],
+  "key": {
+    "a": "minecraft:stick",
+    "b": "minecraft:red_dye",
+    "c": "minecraft:slime_ball"
+  },
+  "result": {
+    "id": "seu_lobatos:desintupidor",
+    "count": 1
+  }
+}

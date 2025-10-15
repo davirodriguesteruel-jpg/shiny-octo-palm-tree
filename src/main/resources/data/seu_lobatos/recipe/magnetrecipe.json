@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcd"
+  ],
+  "key": {
+    "a": "seu_lobatos:copperwire",
+    "b": "minecraft:lapis_lazuli",
+    "c": "seu_lobatos:steelingot",
+    "d": "minecraft:redstone"
+  },
+  "result": {
+    "id": "seu_lobatos:magnet",
+    "count": 1
+  }
+}

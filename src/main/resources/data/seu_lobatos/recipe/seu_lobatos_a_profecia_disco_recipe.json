@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "seu_lobatos:enxada_lobatal",
+  "base": "seu_lobatos:seulobatostinhaumsitio",
+  "addition": "seu_lobatos:macalobatal",
+  "result": {
+    "id": "seu_lobatos:seu_lobatos_a_profecia"
+  }
+}

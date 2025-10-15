@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "seu_lobatos:blocks/four_dimensional_cube",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "seu_lobatos:four_dimensional_cube"
+        }
+      ]
+    }
+  ]
+}

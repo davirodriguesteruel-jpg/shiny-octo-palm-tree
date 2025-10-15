@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "wooden_button",
+  "category": "redstone",
+  "ingredients": [
+    "seu_lobatos:farmland_wood_planks"
+  ],
+  "result": {
+    "id": "seu_lobatos:farmland_wood_button",
+    "count": 1
+  }
+}

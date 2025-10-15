@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/quantumpctracking",
+  "textures": {
+    "all": "seu_lobatos:block/quantum_pc_infected",
+    "particle": "seu_lobatos:block/quantum_pc_infected",
+    "0": "seu_lobatos:block/quantum_pc_infected"
+  },
+  "render_type": "solid"
+}

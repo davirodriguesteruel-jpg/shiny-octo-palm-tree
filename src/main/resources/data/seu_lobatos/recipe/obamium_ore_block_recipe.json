@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "seu_lobatos:obamium_ingot"
+  },
+  "result": {
+    "id": "seu_lobatos:obamium_block",
+    "count": 1
+  }
+}

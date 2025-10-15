@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/bamboogun",
+  "textures": {
+    "2": "seu_lobatos:block/bambooguntext",
+    "particle": "minecraft:item/bamboo"
+  }
+}

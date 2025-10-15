@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "c"
+  ],
+  "key": {
+    "a": "minecraft:string",
+    "b": "minecraft:gunpowder",
+    "c": "minecraft:paper"
+  },
+  "result": {
+    "id": "seu_lobatos:dynamite_stick",
+    "count": 1
+  }
+}

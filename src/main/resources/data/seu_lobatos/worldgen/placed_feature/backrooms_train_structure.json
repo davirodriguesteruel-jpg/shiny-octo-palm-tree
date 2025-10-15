@@ -1,0 +1,9 @@
+{
+  "feature": "seu_lobatos:backrooms_train_structure",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 6
+    }
+  ]
+}

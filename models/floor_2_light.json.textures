@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "floor_2_light"
+      },
+      "name": "default"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    "aba"
+  ],
+  "key": {
+    "a": "seu_lobatos:lobatalingot",
+    "b": "seu_lobatos:universe",
+    "c": "seu_lobatos:sealing_prison"
+  },
+  "result": {
+    "id": "seu_lobatos:universalprison",
+    "count": 1
+  }
+}

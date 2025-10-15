@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "minecraft:netherite_ingot",
+    "b": "seu_lobatos:netheritestick"
+  },
+  "result": {
+    "id": "seu_lobatos:netheriteknife",
+    "count": 1
+  }
+}

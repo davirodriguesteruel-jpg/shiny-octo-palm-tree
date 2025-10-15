@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Flordolorenzoblock"
+      },
+      {
+        "value": "CUSTOM:Antimatteria"
+      },
+      {
+        "value": "CUSTOM:Flordolorenzoblock"
+      },
+      {
+        "value": "CUSTOM:PacotedeToxicodango"
+      },
+      {
+        "value": "CUSTOM:TNTLobatalNuclear"
+      },
+      {
+        "value": "CUSTOM:LiquidoSupertoxico.bucket"
+      },
+      {
+        "value": "CUSTOM:Flordolorenzoblock"
+      },
+      {
+        "value": "CUSTOM:Superliquidoball"
+      },
+      {
+        "value": "CUSTOM:Flordolorenzoblock"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Thermoppenhimer"
+    },
+    "name": "thermoppenhimerrecipe",
+    "namespace": "mod"
+  }
+}

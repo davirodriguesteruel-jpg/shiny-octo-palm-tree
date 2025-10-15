@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    "cde",
+    " f "
+  ],
+  "key": {
+    "a": "seu_lobatos:sonic_head",
+    "b": "seu_lobatos:rostosonic",
+    "c": "seu_lobatos:bracosonic",
+    "d": "seu_lobatos:torsosonic",
+    "e": "seu_lobatos:superbonder",
+    "f": "seu_lobatos:pernassonic"
+  },
+  "result": {
+    "id": "seu_lobatos:sonic",
+    "count": 1
+  }
+}

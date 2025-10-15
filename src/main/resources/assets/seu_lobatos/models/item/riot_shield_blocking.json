@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/defaultshiedv2block",
+  "textures": {
+    "0": "seu_lobatos:block/riot_shield",
+    "particle": "seu_lobatos:item/riot_shield"
+  }
+}

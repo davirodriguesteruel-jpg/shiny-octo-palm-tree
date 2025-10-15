@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:tnt_lobatal_nuclear"
+    },
+    "title": {
+      "translate": "advancements.oppenhimerquarentaeduasadv.title"
+    },
+    "description": {
+      "translate": "advancements.oppenhimerquarentaeduasadv.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "oppenhimerquarentaeduasadv_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:tnt_lobatal_nuclear"
+            ],
+            "count": {
+              "min": 42,
+              "max": 42
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:openhimmer"
+}

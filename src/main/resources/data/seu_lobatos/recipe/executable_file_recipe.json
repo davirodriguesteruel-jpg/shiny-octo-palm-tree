@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:chippatinhal",
+    "seu_lobatos:pc",
+    "seu_lobatos:chiplobatal"
+  ],
+  "result": {
+    "id": "seu_lobatos:ex_esummonmiddle",
+    "count": 1
+  }
+}

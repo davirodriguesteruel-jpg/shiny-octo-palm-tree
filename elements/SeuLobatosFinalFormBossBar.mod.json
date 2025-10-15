@@ -1,0 +1,88 @@
+{
+  "_fv": 79,
+  "_type": "overlay",
+  "definition": {
+    "priority": "NORMAL",
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "sl_boss_bar.png",
+          "use1Xscale": false,
+          "anchorPoint": "CENTER",
+          "x": 85,
+          "y": 2,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_empty",
+          "text": {
+            "fixedValue": "FullBossBar",
+            "name": "SLFFBBP"
+          },
+          "color": {
+            "value": -65536,
+            "falpha": 0.0
+          },
+          "anchorPoint": "CENTER",
+          "x": 92,
+          "y": 53,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_ss4sslseu_lobatos_true_form",
+          "text": {
+            "fixedValue": "§4§lSeu Lobatos True Form"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "anchorPoint": "CENTER",
+          "x": 158,
+          "y": 69,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_extrahp",
+          "text": {
+            "fixedValue": "ExtraHP",
+            "name": "SLFFEHHD"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "displayCondition": {
+            "name": "ExtraHPSLFFDisplayCondition"
+          },
+          "anchorPoint": "CENTER",
+          "x": 53,
+          "y": 78,
+          "locked": false
+        }
+      }
+    ],
+    "baseTexture": "",
+    "overlayTarget": "Ingame",
+    "displayCondition": {
+      "name": "SeuLobatosFinalFormBossBarDisplayOverlayIngame"
+    },
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

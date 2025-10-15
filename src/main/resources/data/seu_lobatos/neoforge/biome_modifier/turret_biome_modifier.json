@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "seu_lobatos:backroomsbiome",
+  "spawners": {
+    "type": "seu_lobatos:turret",
+    "weight": 20,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}

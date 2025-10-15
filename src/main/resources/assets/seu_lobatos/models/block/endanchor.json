@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minecraft:block/end_stone_bricks",
+    "up": "seu_lobatos:block/end_anchor_top",
+    "north": "seu_lobatos:block/end_anchor_side",
+    "east": "seu_lobatos:block/end_anchor_side",
+    "south": "seu_lobatos:block/end_anchor_side",
+    "west": "seu_lobatos:block/end_anchor_side",
+    "particle": "minecraft:block/end_stone_bricks"
+  },
+  "render_type": "solid"
+}

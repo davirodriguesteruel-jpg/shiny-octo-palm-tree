@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/gosma_equistossomo",
+  "textures": {
+    "all": "minecraft:block/slime_block",
+    "particle": "minecraft:block/slime_block",
+    "0": "seu_lobatos:block/gosma_equistossomo"
+  },
+  "render_type": "translucent"
+}

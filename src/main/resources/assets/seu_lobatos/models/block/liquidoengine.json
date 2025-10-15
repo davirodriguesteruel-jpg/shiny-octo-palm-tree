@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/compressed_iron",
+    "up": "seu_lobatos:block/compressed_iron_nuclear",
+    "north": "seu_lobatos:block/compressed_iron_liquido",
+    "east": "seu_lobatos:block/compressed_iron",
+    "south": "seu_lobatos:block/liquido_engine_off",
+    "west": "seu_lobatos:block/compressed_iron",
+    "particle": "seu_lobatos:block/compressed_iron"
+  },
+  "render_type": "solid"
+}

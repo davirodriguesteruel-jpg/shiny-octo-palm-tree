@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:blankdomain"
+  ],
+  "result": {
+    "id": "seu_lobatos:blank_essence",
+    "count": 1
+  }
+}

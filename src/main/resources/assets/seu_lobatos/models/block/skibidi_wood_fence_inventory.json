@@ -1,0 +1,8 @@
+{
+  "parent": "block/fence_inventory",
+  "textures": {
+    "texture": "seu_lobatos:block/skibidi_wood_planks",
+    "particle": "seu_lobatos:block/skibidi_wood_planks"
+  },
+  "render_type": "solid"
+}

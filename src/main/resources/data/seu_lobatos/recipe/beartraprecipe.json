@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "bcb"
+  ],
+  "key": {
+    "a": "minecraft:iron_nugget",
+    "b": "minecraft:iron_ingot",
+    "c": "minecraft:heavy_weighted_pressure_plate"
+  },
+  "result": {
+    "id": "seu_lobatos:beartrap",
+    "count": 1
+  }
+}

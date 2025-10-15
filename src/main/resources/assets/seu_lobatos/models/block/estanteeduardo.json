@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minecraft:block/chiseled_bookshelf_side",
+    "up": "minecraft:block/chiseled_bookshelf_side",
+    "north": "seu_lobatos:block/estante_totem_frente",
+    "east": "minecraft:block/chiseled_bookshelf_side",
+    "south": "minecraft:block/chiseled_bookshelf_top",
+    "west": "minecraft:block/chiseled_bookshelf_side",
+    "particle": "minecraft:block/chiseled_bookshelf_side"
+  },
+  "render_type": "solid"
+}

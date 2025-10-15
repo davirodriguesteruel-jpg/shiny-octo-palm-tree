@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:shrek_dimension"
+    },
+    "title": {
+      "translate": "advancements.shrek_advancement.title"
+    },
+    "description": {
+      "translate": "advancements.shrek_advancement.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "shrek_advancement_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:shrek_dimension"
+      }
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": "seu_lobatos:sniper"
+  },
+  "result": {
+    "id": "seu_lobatos:snipernoscope",
+    "count": 1
+  }
+}

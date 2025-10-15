@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcd",
+    " a "
+  ],
+  "key": {
+    "a": "seu_lobatos:maleficio_block",
+    "b": "seu_lobatos:lapis",
+    "c": "minecraft:paper",
+    "d": "minecraft:clock"
+  },
+  "result": {
+    "id": "seu_lobatos:rotinanormal",
+    "count": 1
+  }
+}

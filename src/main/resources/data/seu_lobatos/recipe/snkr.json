@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "minecraft:netherite_ingot",
+    "b": "seu_lobatos:skibidiumstick"
+  },
+  "result": {
+    "id": "seu_lobatos:skibidiumreinforcedknife",
+    "count": 1
+  }
+}

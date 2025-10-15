@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "seu_lobatos:item/villagerincagev2"
+  },
+  "render_type": "translucent"
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:oppenhimeraerea"
+    },
+    "title": {
+      "translate": "advancements.efeito_canonico.title"
+    },
+    "description": {
+      "translate": "advancements.efeito_canonico.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "efeito_canonico_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:openhimmer"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:diamond",
+    "b": "seu_lobatos:downgradesmithingtemplate",
+    "c": "minecraft:netherrack"
+  },
+  "result": {
+    "id": "seu_lobatos:downgradesmithingtemplate",
+    "count": 2
+  }
+}

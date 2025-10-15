@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "seu_lobatos:toilet"
+  ],
+  "result": {
+    "id": "seu_lobatos:cupomskibiral",
+    "count": 1
+  }
+}

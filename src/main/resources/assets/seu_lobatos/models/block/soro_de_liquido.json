@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/soro_de_liquido",
+  "textures": {
+    "all": "seu_lobatos:block/soro_de_liquido",
+    "particle": "seu_lobatos:block/soro_de_liquido",
+    "0": "seu_lobatos:block/soro_de_liquido"
+  },
+  "render_type": "solid"
+}

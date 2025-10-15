@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cde",
+    "afa"
+  ],
+  "key": {
+    "a": "seu_lobatos:flordolorenzoblock",
+    "b": "seu_lobatos:antimatteria",
+    "c": "seu_lobatos:pacotede_toxicodango",
+    "d": "seu_lobatos:tnt_lobatal_nuclear",
+    "e": "seu_lobatos:liquido_supertoxico_bucket",
+    "f": "seu_lobatos:superliquidoball"
+  },
+  "result": {
+    "id": "seu_lobatos:thermoppenhimer",
+    "count": 1
+  }
+}

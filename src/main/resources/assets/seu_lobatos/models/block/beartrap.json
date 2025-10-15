@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/beartrap",
+  "textures": {
+    "all": "seu_lobatos:block/tnt_nuclear",
+    "particle": "seu_lobatos:block/beartrap",
+    "0": "seu_lobatos:block/beartrap"
+  },
+  "render_type": "solid"
+}

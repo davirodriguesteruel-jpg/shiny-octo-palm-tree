@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:totemofdying"
+    },
+    "title": {
+      "translate": "advancements.mant_pode_ir_para_a_escola.title"
+    },
+    "description": {
+      "translate": "advancements.mant_pode_ir_para_a_escola.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "mant_pode_ir_para_a_escola_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:porquechoras"
+}

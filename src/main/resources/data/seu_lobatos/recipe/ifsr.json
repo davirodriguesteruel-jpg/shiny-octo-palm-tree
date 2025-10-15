@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:ironknife",
+    "minecraft:item_frame"
+  ],
+  "result": {
+    "id": "seu_lobatos:itemframesword",
+    "count": 1
+  }
+}

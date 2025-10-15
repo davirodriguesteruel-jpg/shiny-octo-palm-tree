@@ -1,0 +1,106 @@
+{
+  "_fv": 79,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 176,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "captura_de_tela_2024-06-03_163927.png",
+          "use1Xscale": false,
+          "x": 127,
+          "y": 35,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_whatsapp",
+          "text": {
+            "fixedValue": "Whatsapp"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 191,
+          "y": 38,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_skibiratossauros_esta_ligando",
+          "text": {
+            "fixedValue": "Skibiratossauros esta ligando"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 143,
+          "y": 103,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_atender",
+          "text": "Atender",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Ligacaoatendida"
+          },
+          "width": 61,
+          "height": 20,
+          "x": 186,
+          "y": 122,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "captura_de_tela_2024-06-03_16420.png",
+          "use1Xscale": false,
+          "x": 199,
+          "y": 61,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_recusar",
+          "text": "Recusar",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Recusarbuttonskibiratossauroscall"
+          },
+          "width": 61,
+          "height": 20,
+          "x": 186,
+          "y": 146,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

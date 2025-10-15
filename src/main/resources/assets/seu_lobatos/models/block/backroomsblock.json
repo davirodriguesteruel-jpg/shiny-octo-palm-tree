@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "seu_lobatos:block/84d07f2b83d14c1acb5a3764167edb02",
+    "particle": "seu_lobatos:block/84d07f2b83d14c1acb5a3764167edb02"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,28 @@
+{
+  "_fv": 79,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": {
+      "value": "CUSTOM:Megafone.spawn_egg"
+    },
+    "showParticles": false,
+    "actionSound": {
+      "value": "CUSTOM:bass_drop"
+    },
+    "igniteFire": false,
+    "disableGravity": false,
+    "power": 1.0,
+    "damage": 5.0,
+    "knockback": 10,
+    "entityModel": "Modelsom",
+    "customModelTexture": "white.png",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5,
+    "onHitsPlayer": {
+      "name": "SomProjectileHitsLivingEntity"
+    },
+    "onHitsEntity": {
+      "name": "SomProjectileHitsLivingEntity"
+    }
+  }
+}

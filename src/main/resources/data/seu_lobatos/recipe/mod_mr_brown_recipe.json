@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:time_fragment",
+    "seu_lobatos:mod",
+    "seu_lobatos:universe"
+  ],
+  "result": {
+    "id": "seu_lobatos:o_mod_do_mr_brown",
+    "count": 1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:puro_link_disc"
+    },
+    "title": {
+      "translate": "advancements.asduasmusicaslendarias.title"
+    },
+    "description": {
+      "translate": "advancements.asduasmusicaslendarias.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "asduasmusicaslendarias_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:cebolacio_disc"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    },
+    "asduasmusicaslendarias_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:podisc"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_ultimate_compilation"
+}

@@ -1,0 +1,8 @@
+{
+  "comparator_output": 0,
+  "description": {
+    "translate": "item.seu_lobatos.seulobatostinhaumsitio.desc"
+  },
+  "length_in_seconds": 200,
+  "sound_event": "seu_lobatos:sitio_do_seu_lobatos_musica"
+}

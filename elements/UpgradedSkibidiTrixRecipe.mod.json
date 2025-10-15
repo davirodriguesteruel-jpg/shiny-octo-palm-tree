@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:TresImasBateriaEFioDeCobreEntortado"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Chiplobatal"
+      },
+      {
+        "value": "CUSTOM:Skibiditrix"
+      },
+      {
+        "value": "CUSTOM:Chiplobatal"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Compressediron"
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:UpgradedSkibiditrix"
+    },
+    "name": "upgraded_skibidi_trix_recipe",
+    "namespace": "mod"
+  }
+}

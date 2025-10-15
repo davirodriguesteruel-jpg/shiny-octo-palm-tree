@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/franjinha_altar_filled",
+  "textures": {
+    "all": "seu_lobatos:block/po_altar_filled",
+    "particle": "seu_lobatos:block/po",
+    "1": "seu_lobatos:block/po_altar_filled"
+  },
+  "render_type": "cutout_mipped"
+}

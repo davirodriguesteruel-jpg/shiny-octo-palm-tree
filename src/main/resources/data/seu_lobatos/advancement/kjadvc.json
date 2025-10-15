@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:khaosejuerra_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.kjadvc.title"
+    },
+    "description": {
+      "translate": "advancements.kjadvc.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kjadvc_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

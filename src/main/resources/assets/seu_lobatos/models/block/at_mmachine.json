@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/atmmachine",
+  "textures": {
+    "all": "seu_lobatos:block/anvil",
+    "particle": "seu_lobatos:block/anvil",
+    "0": "seu_lobatos:block/atm"
+  },
+  "render_type": "solid"
+}

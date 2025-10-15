@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "seu_lobatos:block/speaker"
+    },
+    "facing=east": {
+      "model": "seu_lobatos:block/speaker",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "seu_lobatos:block/speaker",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "seu_lobatos:block/speaker",
+      "y": 270
+    }
+  }
+}

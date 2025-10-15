@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "seu_lobatos:backroomsbiome",
+  "features": "seu_lobatos:backrooms_train_structure",
+  "step": "underground_structures"
+}

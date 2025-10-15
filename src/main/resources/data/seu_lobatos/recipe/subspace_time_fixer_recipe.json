@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "ada"
+  ],
+  "key": {
+    "a": "seu_lobatos:time_fragment",
+    "b": "seu_lobatos:universe",
+    "c": "minecraft:clock",
+    "d": "seu_lobatos:particulalobatal"
+  },
+  "result": {
+    "id": "seu_lobatos:subspace_time_fixer",
+    "count": 1
+  }
+}

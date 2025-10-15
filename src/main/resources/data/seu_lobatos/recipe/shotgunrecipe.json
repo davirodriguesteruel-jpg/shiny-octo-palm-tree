@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "d  "
+  ],
+  "key": {
+    "a": "minecraft:iron_nugget",
+    "b": "minecraft:gunpowder",
+    "c": "minecraft:iron_ingot",
+    "d": "#minecraft:planks"
+  },
+  "result": {
+    "id": "seu_lobatos:shotgun",
+    "count": 1
+  }
+}

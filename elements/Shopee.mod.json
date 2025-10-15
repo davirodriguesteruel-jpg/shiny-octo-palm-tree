@@ -1,0 +1,442 @@
+{
+  "_fv": 79,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 422,
+    "height": 240,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "shopee_logo.png",
+          "use1Xscale": false,
+          "x": 11,
+          "y": 6,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_shopee",
+          "text": {
+            "fixedValue": "Shopee"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 49,
+          "y": 7,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "case_oh_mace.png",
+          "use1Xscale": false,
+          "x": 20,
+          "y": 49,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_caseoh_mace",
+          "text": {
+            "fixedValue": "CaseOh Mace"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 6,
+          "y": 69,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "100dollars.png",
+          "use1Xscale": false,
+          "x": 7,
+          "y": 77,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_caseph_mace_ccd",
+          "text": "Comprar com dinheiro",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "CMSCCD"
+          },
+          "width": 103,
+          "height": 20,
+          "x": 26,
+          "y": 80,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_caseoh_mace_cartao",
+          "text": "Comprar com cartão",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "CMSCCCC"
+          },
+          "width": 119,
+          "height": 20,
+          "x": 5,
+          "y": 100,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_espada_lobatal",
+          "image": "espada_lobatal.png",
+          "hoveredImage": "",
+          "x": 19,
+          "y": 132,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_espada_lobatal",
+          "text": {
+            "fixedValue": "Espada Lobatal"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 7,
+          "y": 152,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_100k",
+          "image": "100k.png",
+          "hoveredImage": "",
+          "x": 8,
+          "y": 165,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_elccdcomprarcomdinheiro",
+          "text": "Comprar com dinheiro",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "ELSCCD"
+          },
+          "width": 145,
+          "height": 20,
+          "x": 26,
+          "y": 164,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_elccccomprarcomdinheiro",
+          "text": "Comprar com cartão",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "ELSCCC"
+          },
+          "width": 145,
+          "height": 20,
+          "x": 6,
+          "y": 184,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_diamond_pickaxe",
+          "text": {
+            "fixedValue": "Diamond Pickaxe"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 141,
+          "y": 71,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "diamond_pickaxe.png",
+          "use1Xscale": false,
+          "x": 175,
+          "y": 54,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_cash1",
+          "image": "cash.png",
+          "hoveredImage": "",
+          "x": 137,
+          "y": 85,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_dpccdcomprarcomdinheiro",
+          "text": "Comprar com dinheiro",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "DPSCCD"
+          },
+          "width": 145,
+          "height": 20,
+          "x": 158,
+          "y": 85,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_dpccccomprarcomdinheiro",
+          "text": "Comprar com cartão",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "DPSCCC"
+          },
+          "width": 145,
+          "height": 20,
+          "x": 156,
+          "y": 106,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_cobblestone",
+          "image": "cobblestone.png",
+          "hoveredImage": "",
+          "x": 204,
+          "y": 148,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_a_cobblestone",
+          "text": {
+            "fixedValue": "A Cobblestone"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 180,
+          "y": 168,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "1000dollarcash.png",
+          "use1Xscale": false,
+          "x": 178,
+          "y": 179,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_acobblecomprarcomdin",
+          "text": "comprar com dinheiro",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "ACSCCD"
+          },
+          "width": 130,
+          "height": 20,
+          "x": 199,
+          "y": 178,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_acobblecomprarcomcar",
+          "text": "comprar com cartão",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "ACSCCC"
+          },
+          "width": 130,
+          "height": 20,
+          "x": 168,
+          "y": 197,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_1000dollarcash",
+          "image": "1000dollarcash.png",
+          "hoveredImage": "",
+          "x": 311,
+          "y": 99,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_espada_cibernetica_do_franjinha",
+          "image": "espada_cibernetica_do_franjinha_modo_normal.png",
+          "hoveredImage": "",
+          "x": 341,
+          "y": 73,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_espada_do_franjinha",
+          "text": {
+            "fixedValue": "Espada Do Franjinha"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 311,
+          "y": 91,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_epdfcomprarcomdin",
+          "text": "Comprar com dinheiro",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "EDFSCCD"
+          },
+          "width": 114,
+          "height": 20,
+          "x": 308,
+          "y": 111,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_efcomprarcomcart",
+          "text": "Comprar com cartão",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "EDFSCCC"
+          },
+          "width": 109,
+          "height": 20,
+          "x": 308,
+          "y": 132,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_obs_voce_temque_usar_o_item_que",
+          "text": {
+            "fixedValue": "OBS: você temque usar o item que pede"
+          },
+          "color": {
+            "value": -39322,
+            "falpha": 0.0
+          },
+          "x": 226,
+          "y": 6,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_exemplo_nn_da_pra_comprar_diamo",
+          "text": {
+            "fixedValue": "exemplo: nn da pra comprar diamond pickaxe"
+          },
+          "color": {
+            "value": -39322,
+            "falpha": 0.0
+          },
+          "x": 201,
+          "y": 16,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_com_100",
+          "text": {
+            "fixedValue": "com $100"
+          },
+          "color": {
+            "value": -39322,
+            "falpha": 0.0
+          },
+          "x": 379,
+          "y": 26,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

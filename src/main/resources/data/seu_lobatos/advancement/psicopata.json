@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:essensia_lobatal"
+    },
+    "title": {
+      "translate": "advancements.psicopata.title"
+    },
+    "description": {
+      "translate": "advancements.psicopata.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "psicopata_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:o_exterminador_de_planetas"
+}

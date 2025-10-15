@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "damagetype",
+  "definition": {
+    "exhaustion": 0.1,
+    "scaling": "never",
+    "effects": "hurt",
+    "normalDeathMessage": "%1$s teve seu IP publicado",
+    "itemDeathMessage": "%1$s teve seu IP publicado por %2$s usando %3$s",
+    "playerDeathMessage": "%1$s teve seu IP publicado enquanto tentava escapar de %2$s"
+  }
+}

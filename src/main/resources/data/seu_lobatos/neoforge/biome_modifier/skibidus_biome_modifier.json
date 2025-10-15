@@ -1,0 +1,16 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "seu_lobatos:bioma_skibiral",
+    "plains",
+    "seu_lobatos:bioma_sugador",
+    "seu_lobatos:fazenda_do_lobatos",
+    "seu_lobatos:skibidi_biome"
+  ],
+  "spawners": {
+    "type": "seu_lobatos:skibidus",
+    "weight": 50,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}

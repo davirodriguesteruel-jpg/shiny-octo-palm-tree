@@ -1,0 +1,9 @@
+{
+  "feature": "seu_lobatos:mc_donalds_structure",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 9
+    }
+  ]
+}

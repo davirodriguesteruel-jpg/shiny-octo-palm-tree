@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "damagetype",
+  "definition": {
+    "exhaustion": 0.1,
+    "scaling": "never",
+    "effects": "hurt",
+    "normalDeathMessage": "%1$s was killed because of extreme brain damage",
+    "itemDeathMessage": "%1$s's brain was fataly injured by %2$s using %3$s",
+    "playerDeathMessage": "%1$s's brain died whilst trying to escape %2$s"
+  }
+}

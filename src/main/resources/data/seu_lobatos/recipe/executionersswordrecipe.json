@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "c"
+  ],
+  "key": {
+    "a": "minecraft:gold_ingot",
+    "b": "seu_lobatos:processo",
+    "c": "seu_lobatos:netheritestick"
+  },
+  "result": {
+    "id": "seu_lobatos:executioners_sword",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:command_block",
+    "seu_lobatos:unbreakableoakplanks",
+    "minecraft:chain_command_block",
+    "minecraft:repeating_command_block",
+    "seu_lobatos:activenethercore",
+    "seu_lobatos:backroomsblock",
+    "minecraft:bedrock"
+  ]
+}

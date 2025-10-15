@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "seu_lobatos:item/skibiratossauros_egg"
+  },
+  "render_type": "translucent"
+}

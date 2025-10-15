@@ -1,0 +1,23 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Blasting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 1.2000000000000002,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "blastingInputStack": {
+      "value": "Blocks.RED_FLOWER"
+    },
+    "blastingReturnStack": {
+      "value": "CUSTOM:Flordolorenzoitem"
+    },
+    "name": "flor_do_lorenzo",
+    "namespace": "mod"
+  }
+}

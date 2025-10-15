@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/estalinhogigante",
+  "textures": {
+    "0": "seu_lobatos:block/estalinhogigantetexture",
+    "particle": "seu_lobatos:item/estalinho"
+  }
+}

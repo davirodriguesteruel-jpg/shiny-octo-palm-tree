@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "#minecraft:planks",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "seu_lobatos:woodenknife",
+    "count": 1
+  }
+}

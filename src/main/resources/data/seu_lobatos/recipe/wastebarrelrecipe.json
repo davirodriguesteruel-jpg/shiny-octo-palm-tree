@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcb",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:gold_ingot",
+    "b": "seu_lobatos:steelingot",
+    "c": "seu_lobatos:uranium"
+  },
+  "result": {
+    "id": "seu_lobatos:wastebarrel",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:cherry_slab",
+    "minecraft:cobblestone"
+  ],
+  "result": {
+    "id": "seu_lobatos:petrifiedcherryslab",
+    "count": 1
+  }
+}

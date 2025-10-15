@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:acacia_slab",
+    "minecraft:cobblestone"
+  ],
+  "result": {
+    "id": "seu_lobatos:petrifiedacaciaslab",
+    "count": 1
+  }
+}

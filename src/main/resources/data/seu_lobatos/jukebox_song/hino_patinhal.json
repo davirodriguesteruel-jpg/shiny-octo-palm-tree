@@ -1,0 +1,8 @@
+{
+  "comparator_output": 13,
+  "description": {
+    "translate": "item.seu_lobatos.hino_patinhal.desc"
+  },
+  "length_in_seconds": 300,
+  "sound_event": "seu_lobatos:hino_patinhal"
+}

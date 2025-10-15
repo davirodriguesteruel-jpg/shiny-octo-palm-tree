@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cde",
+    "ccc"
+  ],
+  "key": {
+    "a": "seu_lobatos:queimada_com_fogo_e_com_laser_stairs",
+    "b": "seu_lobatos:podisc",
+    "c": "seu_lobatos:queimada_com_fogo_e_com_laser_planks",
+    "d": "seu_lobatos:nucleodosol",
+    "e": "minecraft:oak_door"
+  },
+  "result": {
+    "id": "seu_lobatos:casado_mant_disc",
+    "count": 1
+  }
+}

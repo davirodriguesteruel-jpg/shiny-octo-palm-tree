@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "seu_lobatos:item/image-removebg-preview_14"
+  },
+  "render_type": "translucent"
+}

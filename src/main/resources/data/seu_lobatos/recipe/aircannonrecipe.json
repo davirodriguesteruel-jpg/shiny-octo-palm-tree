@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aab",
+    "cd ",
+    "aab"
+  ],
+  "key": {
+    "a": "minecraft:iron_ingot",
+    "b": "minecraft:gold_ingot",
+    "c": "minecraft:glass_bottle",
+    "d": "minecraft:redstone"
+  },
+  "result": {
+    "id": "seu_lobatos:aircannon",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/dirt",
+    "up": "minecraft:block/dirt_path_top",
+    "north": "seu_lobatos:block/dead_grass_side",
+    "east": "seu_lobatos:block/dead_grass_side",
+    "south": "seu_lobatos:block/dead_grass_side",
+    "west": "seu_lobatos:block/dead_grass_side",
+    "particle": "seu_lobatos:block/dirt"
+  },
+  "render_type": "cutout_mipped"
+}

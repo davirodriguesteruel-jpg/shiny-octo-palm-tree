@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "seu_lobatos:skibidi_house",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 8,
+    "separation": 5,
+    "salt": 460464394
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/caseoh_picture",
+  "textures": {
+    "0": "seu_lobatos:block/caseoh_picture",
+    "particle": "seu_lobatos:item/faca_o_l"
+  }
+}

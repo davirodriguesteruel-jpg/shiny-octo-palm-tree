@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minecraft:block/glass",
+    "up": "minecraft:block/glass",
+    "north": "seu_lobatos:block/barricate_glass",
+    "east": "seu_lobatos:block/barricate_glass",
+    "south": "seu_lobatos:block/barricate_glass",
+    "west": "seu_lobatos:block/barricate_glass",
+    "particle": "minecraft:block/glass"
+  },
+  "render_type": "cutout_mipped"
+}

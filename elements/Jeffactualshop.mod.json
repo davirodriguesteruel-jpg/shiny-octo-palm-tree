@@ -1,0 +1,187 @@
+{
+  "_fv": 79,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 254,
+    "height": 208,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "banish.png",
+          "use1Xscale": false,
+          "x": 122,
+          "y": 40,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_banish",
+          "text": {
+            "fixedValue": "Banish"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 114,
+          "y": 59,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_buy",
+          "text": "Buy",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "BuyBanishProcedure"
+          },
+          "width": 40,
+          "height": 20,
+          "x": 111,
+          "y": 83,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_no_refunds",
+          "text": {
+            "fixedValue": "NO REFUNDS!!!"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 95,
+          "y": 208,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "vitamins.png",
+          "use1Xscale": false,
+          "x": 265,
+          "y": 43,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_vitamins",
+          "text": {
+            "fixedValue": "Vitamins"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 252,
+          "y": 63,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_buy1",
+          "text": "Buy",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "BuyVitaminsProcedure"
+          },
+          "width": 40,
+          "height": 20,
+          "x": 254,
+          "y": 84,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_tip2",
+          "text": "Tip2",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Jefftipprocedure"
+          },
+          "width": 46,
+          "height": 20,
+          "x": 280,
+          "y": 183,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_cash",
+          "image": "cash.png",
+          "hoveredImage": "",
+          "x": 294,
+          "y": 167,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_1000dollarcash",
+          "image": "1000dollarcash.png",
+          "hoveredImage": "",
+          "x": 122,
+          "y": 70,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_100dollars",
+          "image": "100dollars.png",
+          "hoveredImage": "",
+          "x": 264,
+          "y": 70,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_jeff_shop",
+          "text": {
+            "fixedValue": "Jeff Shop"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 189,
+          "y": 21,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

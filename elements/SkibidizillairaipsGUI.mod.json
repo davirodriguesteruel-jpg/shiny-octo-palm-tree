@@ -1,0 +1,406 @@
+{
+  "_fv": 79,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 402,
+    "height": 230,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "label",
+        "data": {
+          "name": "label_skibidizilla_e_a_ira_dos_ips",
+          "text": {
+            "fixedValue": "Skibidizilla e a Ira dos IPs"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 142,
+          "y": 9,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_capitulo_1_o_comeco_da_destruic",
+          "text": {
+            "fixedValue": "Capítulo 1: O Começo da Destruição"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 20,
+          "y": 26,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_skibiditown_era_um_lugar_pacific",
+          "text": {
+            "fixedValue": "Patinhatown era um lugar maléfico"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 20,
+          "y": 48,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_ate_que_um_dia_skibidizilla_apar",
+          "text": {
+            "fixedValue": "até que um dia skibidizilla apareceu"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 22,
+          "y": 59,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_ele_queimou_tudo",
+          "text": {
+            "fixedValue": "ele queimou tudo"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 21,
+          "y": 73,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_os_patinhas_corriam_enquanto_tud",
+          "text": {
+            "fixedValue": "os patinhas corriam enquanto tudo virava pó"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 20,
+          "y": 85,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_tio_patinhas_estava_bravo",
+          "text": {
+            "fixedValue": "tio patinhas estava bravo"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 19,
+          "y": 98,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_capitulo_2_o_chamado_de_skibira",
+          "text": {
+            "fixedValue": "Capítulo 2: o encontro com skibiratossauros"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 19,
+          "y": 122,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_enquanto_skibidizilla_fazia_tudo",
+          "text": {
+            "fixedValue": "enquanto skibidizilla fazia tudo virar pó"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 20,
+          "y": 141,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_ele_encontra_seu_velho_amigo_ski",
+          "text": {
+            "fixedValue": "ele encontra seu velho amigo skibiratossauros"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 20,
+          "y": 153,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_eles_decidiram_ir_para_os_ips_ju",
+          "text": {
+            "fixedValue": "eles decidiram ir para os IPs juntos"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 20,
+          "y": 165,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_capitulo_3_a_espada_do_frangus",
+          "text": {
+            "fixedValue": "Capítulo 3: a espada do frangus"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 18,
+          "y": 186,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_os_patinhas_buscavam_armas",
+          "text": {
+            "fixedValue": "os patinhas buscavam armas"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 18,
+          "y": 205,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_para_combater_os_amigos_muito_sk",
+          "text": {
+            "fixedValue": "para combater os amigos muito skibirais"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 18,
+          "y": 216,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_ele_foram_ate_frangus",
+          "text": {
+            "fixedValue": "ele foram até frangus"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 275,
+          "y": 22,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_e_usaram_a_espada_dele_no_modo_a",
+          "text": {
+            "fixedValue": "e usaram a espada dele"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 276,
+          "y": 33,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_o_problema",
+          "text": {
+            "fixedValue": "o problema"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 276,
+          "y": 43,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_a_agua_evaporou",
+          "text": {
+            "fixedValue": "a água evaporou"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 276,
+          "y": 55,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_no_meio_do_caos",
+          "text": {
+            "fixedValue": "no meio do caos"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 276,
+          "y": 69,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_apareceu_a_tropa_572_dos_skibidi",
+          "text": {
+            "fixedValue": "apareceu a tropa"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 276,
+          "y": 80,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_572_dos_skibidi_soldiers",
+          "text": {
+            "fixedValue": "572 dos skibidi soldiers"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 276,
+          "y": 92,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_eles_ajudaram_os_amigos_skibirai",
+          "text": {
+            "fixedValue": "eles ajudaram os amigos skib"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 266,
+          "y": 104,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_e_tudo_virou_po",
+          "text": {
+            "fixedValue": "e tudo virou pó"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 276,
+          "y": 119,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_fim_ddddd",
+          "text": {
+            "fixedValue": "FIM :DDDDD"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 304,
+          "y": 145,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

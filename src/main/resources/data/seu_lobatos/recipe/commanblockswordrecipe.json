@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "abc",
+    " d "
+  ],
+  "key": {
+    "a": "minecraft:chain_command_block",
+    "b": "minecraft:command_block",
+    "c": "minecraft:repeating_command_block",
+    "d": "minecraft:debug_stick"
+  },
+  "result": {
+    "id": "seu_lobatos:commandblocksword",
+    "count": 1
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:soro_de_liquido"
+    },
+    "title": {
+      "translate": "advancements.sinto_a_irradiacao_pelas_minhas_veias.title"
+    },
+    "description": {
+      "translate": "advancements.sinto_a_irradiacao_pelas_minhas_veias.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sinto_a_irradiacao_pelas_minhas_veias_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:soro_de_liquido"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:liquido_toxico"
+}

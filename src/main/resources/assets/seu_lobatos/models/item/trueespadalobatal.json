@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/final_espada_lobatal",
+  "textures": {
+    "0": "seu_lobatos:block/true_espada_lobatal",
+    "particle": "seu_lobatos:item/espada_lobatal_supercharged"
+  }
+}

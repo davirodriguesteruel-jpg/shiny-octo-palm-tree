@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "seu_lobatos:block/petrifiedjungleslab"
+    },
+    "type=top": {
+      "model": "seu_lobatos:block/petrifiedjungleslab_top"
+    },
+    "type=double": {
+      "model": "seu_lobatos:block/petrifiedjungleslab_full"
+    }
+  }
+}

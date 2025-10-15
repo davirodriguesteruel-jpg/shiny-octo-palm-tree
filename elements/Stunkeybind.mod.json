@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "K",
+    "keyBindingName": "Stun keybind",
+    "keyBindingCategoryKey": "misc",
+    "onKeyPressed": {
+      "name": "StunkeybindOnKeyPressed"
+    }
+  }
+}

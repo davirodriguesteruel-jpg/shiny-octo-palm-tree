@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    " a "
+  ],
+  "key": {
+    "a": "seu_lobatos:porcelain",
+    "b": "seu_lobatos:skibidi_dimension"
+  },
+  "result": {
+    "id": "seu_lobatos:toilet",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:creeper_head",
+    "seu_lobatos:toilet"
+  ],
+  "result": {
+    "id": "seu_lobatos:skibidi_toilet_or_creeper",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "1": "comprimidor_cranial"
+      },
+      "name": "default"
+    }
+  }
+}

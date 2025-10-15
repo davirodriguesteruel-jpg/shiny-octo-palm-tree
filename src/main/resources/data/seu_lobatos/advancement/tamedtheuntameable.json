@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:mahoragaweel_helmet"
+    },
+    "title": {
+      "translate": "advancements.tamedtheuntameable.title"
+    },
+    "description": {
+      "translate": "advancements.tamedtheuntameable.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "tamedtheuntameable_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

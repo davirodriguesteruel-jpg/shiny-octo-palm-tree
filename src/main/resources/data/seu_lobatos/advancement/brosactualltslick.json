@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:ironknife"
+    },
+    "title": {
+      "translate": "advancements.brosactualltslick.title"
+    },
+    "description": {
+      "translate": "advancements.brosactualltslick.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "brosactualltslick_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:brothinkshesslick"
+}

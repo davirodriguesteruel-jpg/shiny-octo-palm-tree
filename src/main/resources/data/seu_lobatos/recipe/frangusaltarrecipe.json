@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    " b ",
+    "ccc"
+  ],
+  "key": {
+    "a": "minecraft:redstone_block",
+    "b": "minecraft:iron_ingot",
+    "c": "minecraft:redstone"
+  },
+  "result": {
+    "id": "seu_lobatos:frangusaltar",
+    "count": 1
+  }
+}

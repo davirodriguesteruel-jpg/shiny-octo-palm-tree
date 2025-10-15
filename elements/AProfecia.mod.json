@@ -1,0 +1,182 @@
+{
+  "_fv": 79,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 398,
+    "height": 194,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "label",
+        "data": {
+          "name": "label_a_profecia",
+          "text": {
+            "fixedValue": "A Profecia"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 20,
+          "y": 28,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_historia_comeca_com_uma_ditadura",
+          "text": {
+            "fixedValue": "história começa com uma ditadura do tio patinhas, os skibidus eram escravos"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 18,
+          "y": 48,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_ate_que_um_dia_o_seu_lobatos_li",
+          "text": {
+            "fixedValue": "até que um dia, o seu lobatos libertou os skibidus da ditadura"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 20,
+          "y": 60,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_e_prendeu_tio_patinhas_em_um_po",
+          "text": {
+            "fixedValue": " e prendeu tio patinhas em um poço e quem não acreditar no seu lobatos"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 13,
+          "y": 72,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_ira_perecer_junto_com_tio_patinh",
+          "text": {
+            "fixedValue": "irá perecer junto com tio patinhas no dia em que lobatos chegará, nesse dia"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 18,
+          "y": 85,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_as_vacas_atiraram_leite_as_gali",
+          "text": {
+            "fixedValue": "as vacas atiraram leite, as galinhas metralharão ovos, as plantas iram ficar venenosas"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 256,
+          "y": -91,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_as_vacas_atiraram_leite_as_gali1",
+          "text": {
+            "fixedValue": "as vacas atiraram leite, as galinhas metralharão ovos"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 19,
+          "y": 98,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_as_plantas_iram_ficar_venenosas",
+          "text": {
+            "fixedValue": "as plantas iram ficar venenosas, e ate as ervas daninhas vão fazer algo"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 19,
+          "y": 110,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_seu_lobatos_estabelecera_seu_dom",
+          "text": {
+            "fixedValue": "seu lobatos estabelecerá seu domínio, e nós seremos libertos"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 20,
+          "y": 122,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_o_apocalipse_dele_ira_voltar",
+          "text": {
+            "fixedValue": "O Apocalipse Dele ira Voltar."
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 19,
+          "y": 136,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

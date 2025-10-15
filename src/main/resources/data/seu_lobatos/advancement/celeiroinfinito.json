@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:expancao_lobatal"
+    },
+    "title": {
+      "translate": "advancements.celeiroinfinito.title"
+    },
+    "description": {
+      "translate": "advancements.celeiroinfinito.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "celeiroinfinito_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:expancao_lobatal"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:iknowyour_ip"
+}

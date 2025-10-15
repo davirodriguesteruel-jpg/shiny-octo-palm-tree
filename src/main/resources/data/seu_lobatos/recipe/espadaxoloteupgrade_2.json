@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc"
+  ],
+  "key": {
+    "a": "seu_lobatos:chiplobatal",
+    "b": "seu_lobatos:axolotlswordnormal",
+    "c": "seu_lobatos:quantum_p_ctracking"
+  },
+  "result": {
+    "id": "seu_lobatos:axolotlsword",
+    "count": 1
+  }
+}

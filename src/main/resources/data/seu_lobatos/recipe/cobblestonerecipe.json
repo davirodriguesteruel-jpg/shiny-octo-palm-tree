@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "seu_lobatos:templatelobatal",
+  "base": "minecraft:cobblestone",
+  "addition": "seu_lobatos:lobatalingot",
+  "result": {
+    "id": "seu_lobatos:acobblestone"
+  }
+}

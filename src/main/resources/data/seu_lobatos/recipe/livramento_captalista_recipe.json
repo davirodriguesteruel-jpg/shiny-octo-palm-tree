@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "bdb",
+    "cba"
+  ],
+  "key": {
+    "a": "seu_lobatos:bolso_do_tio_patinhas",
+    "b": "minecraft:emerald",
+    "c": "seu_lobatos:cartaodotiopatinhas",
+    "d": "seu_lobatos:espada_do_capitalismo"
+  },
+  "result": {
+    "id": "seu_lobatos:livramento_capitalista",
+    "count": 1
+  }
+}

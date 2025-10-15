@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:airstrike",
+    "seu_lobatos:tnt_lobatal_nuclear"
+  ],
+  "result": {
+    "id": "seu_lobatos:realtaticalnuke",
+    "count": 1
+  }
+}

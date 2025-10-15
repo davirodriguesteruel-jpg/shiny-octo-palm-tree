@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:black_wool",
+    "minecraft:white_wool",
+    "minecraft:blue_wool"
+  ]
+}

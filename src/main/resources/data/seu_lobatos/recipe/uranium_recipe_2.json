@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:uraniumblock"
+  ],
+  "result": {
+    "id": "seu_lobatos:uranium",
+    "count": 9
+  }
+}

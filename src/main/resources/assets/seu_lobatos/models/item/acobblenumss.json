@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/astone_on_a_stick",
+  "textures": {
+    "2": "seu_lobatos:block/acobble_num_stick",
+    "particle": "minecraft:item/clock_00"
+  }
+}

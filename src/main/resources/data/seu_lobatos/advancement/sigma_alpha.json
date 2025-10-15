@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:bewilderbeast_egg"
+    },
+    "title": {
+      "translate": "advancements.sigma_alpha.title"
+    },
+    "description": {
+      "translate": "advancements.sigma_alpha.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sigma_alpha_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

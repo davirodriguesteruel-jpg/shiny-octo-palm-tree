@@ -1,0 +1,43 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT License"
+
+[[mods]]
+modId="seu_lobatos"
+version="3.0.0"
+displayName="Seu Lobatos"
+displayURL="https://mcreator.net"
+logoFile="logo.png"
+credits="Created A silly mod made by me and my friends to laugh at - using mod maker MCreator - https://mcreator.net/about"
+authors="Giovanni, ItzDave"
+description="a historia come\u00E7a com uma ditadura do tio patinhas, os skibidus eram escravos, at\u00E9 que um dia, o seu lobatos libertou os skibidus da ditadura e prendeu tio patinhas em um po\u00E7o e quem n\u00E3o acreditar no seu lobatos ira perecer junto com tio patinhas no dia em que lobatos chegara, nesse dia, as vacas atiraram leite, as galinhas metralhar\u00E3o ovos, as plantas iram ficar venenosas, e as ervas daninhas v\u00E3o fazer algo, seu lobatos estabelecera seu dominio  diz a profecia de 2000 anos atr\u00E1s, essa profecia est\u00E1 trancada numa caixa de bedrock nas cordenadas X:0 Y:0 Z:0"
+enumExtensions="META-INF/enumextensions.json"
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+[[mixins]]
+    config = "seu_lobatos.mixins.json"
+
+# Start of user code block custom mixins
+# End of user code block custom mixins
+
+[[dependencies.seu_lobatos]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.4.137,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.seu_lobatos]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.4]"
+    ordering="AFTER"
+    side="BOTH"
+
+
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration

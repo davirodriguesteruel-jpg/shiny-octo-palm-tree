@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "seu_lobatos:particleaccelatorcore",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "seu_lobatos:aceleradorstick",
+    "count": 1
+  }
+}

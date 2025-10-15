@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "seu_lobatos:dente"
+  },
+  "result": {
+    "id": "seu_lobatos:bloco_de_dente",
+    "count": 1
+  }
+}

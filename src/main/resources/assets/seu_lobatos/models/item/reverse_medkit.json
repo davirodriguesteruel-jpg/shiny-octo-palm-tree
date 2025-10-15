@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/medkit",
+  "textures": {
+    "0": "seu_lobatos:block/reversemedkit",
+    "particle": "seu_lobatos:item/medkit"
+  }
+}

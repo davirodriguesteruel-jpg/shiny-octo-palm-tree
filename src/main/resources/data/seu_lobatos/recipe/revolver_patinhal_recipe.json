@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "acd",
+    "ef "
+  ],
+  "key": {
+    "a": "minecraft:emerald_block",
+    "b": "minecraft:gold_block",
+    "c": "seu_lobatos:bolso_do_tio_patinhas",
+    "d": "minecraft:gunpowder",
+    "e": "seu_lobatos:hundred_trillion_dollars",
+    "f": "minecraft:diamond_block"
+  },
+  "result": {
+    "id": "seu_lobatos:revolver_patinhal",
+    "count": 1
+  }
+}

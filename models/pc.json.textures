@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "texturepc"
+      },
+      "name": "default"
+    },
+    "pc_infected": {
+      "map": {
+        "0": "pc_infected"
+      },
+      "name": "pc_infected"
+    }
+  }
+}

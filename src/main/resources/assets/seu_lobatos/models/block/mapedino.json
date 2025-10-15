@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/mapedino",
+  "textures": {
+    "all": "seu_lobatos:block/mapedino",
+    "particle": "minecraft:block/oak_planks",
+    "0": "seu_lobatos:block/mapedino"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "damagetype",
+  "definition": {
+    "exhaustion": 0.1,
+    "scaling": "never",
+    "effects": "hurt",
+    "normalDeathMessage": "Os atomos de %1$s foram apagados da existencia por antimateria",
+    "itemDeathMessage": "Os atomos de %1$s foram apagados da existencia por %2$s usando %3$s",
+    "playerDeathMessage": "Os atomos de %1$s foram apagados da existencia enquanto fugia de %2$s"
+  }
+}

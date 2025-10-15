@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "b"
+  ],
+  "key": {
+    "a": "seu_lobatos:banana",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "seu_lobatos:themonkeymotivator",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:totem_of_undying",
+    "seu_lobatos:reversecard"
+  ],
+  "result": {
+    "id": "seu_lobatos:totemofdying",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aba",
+    " a "
+  ],
+  "key": {
+    "a": "minecraft:emerald",
+    "b": "minecraft:egg"
+  },
+  "result": {
+    "id": "seu_lobatos:patinhas_dimension",
+    "count": 1
+  }
+}

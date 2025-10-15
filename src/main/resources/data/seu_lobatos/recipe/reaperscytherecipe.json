@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:soulinabottle",
+    "minecraft:iron_ingot",
+    "minecraft:iron_hoe",
+    "seu_lobatos:totemofdying",
+    "minecraft:wither_skeleton_skull"
+  ],
+  "result": {
+    "id": "seu_lobatos:reapersscythe",
+    "count": 1
+  }
+}

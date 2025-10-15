@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/bomba_ibere_bottom",
+    "up": "seu_lobatos:block/bomba_ibere_top",
+    "north": "seu_lobatos:block/bombs_ibere_side",
+    "east": "seu_lobatos:block/bombs_ibere_side",
+    "south": "seu_lobatos:block/bombs_ibere_side",
+    "west": "seu_lobatos:block/bombs_ibere_side",
+    "particle": "seu_lobatos:block/bomba_ibere_bottom"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:liquidoball"
+    },
+    "title": {
+      "translate": "advancements.os_2elementosdapurairradiacao.title"
+    },
+    "description": {
+      "translate": "advancements.os_2elementosdapurairradiacao.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "os_2elementosdapurairradiacao_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:liquidoball"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    },
+    "os_2elementosdapurairradiacao_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:superliquidoball"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:impossivelsemmascara"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "b ",
+    "b "
+  ],
+  "key": {
+    "a": "minecraft:emerald",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "seu_lobatos:emeraldhoe",
+    "count": 1
+  }
+}

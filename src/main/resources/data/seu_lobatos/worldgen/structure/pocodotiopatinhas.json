@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:jigsaw",
+  "start_pool": "seu_lobatos:pocodotiopatinhas",
+  "size": 1,
+  "max_distance_from_center": 64,
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "start_height": {
+    "absolute": 0
+  },
+  "project_start_to_heightmap": "WORLD_SURFACE_WG",
+  "biomes": [
+    "seu_lobatos:bioma_dental",
+    "seu_lobatos:bioma_skibiral",
+    "seu_lobatos:bioma_sugador",
+    "seu_lobatos:fazenda_do_lobatos",
+    "seu_lobatos:liquidobiome",
+    "seu_lobatos:pobiome",
+    "seu_lobatos:skibidi_biome",
+    "seu_lobatos:superliquidobiome",
+    "birch_forest",
+    "dark_forest",
+    "flower_forest",
+    "forest",
+    "old_growth_birch_forest",
+    "old_growth_pine_taiga",
+    "old_growth_spruce_taiga",
+    "plains",
+    "sunflower_plains",
+    "swamp",
+    "taiga",
+    "windswept_forest",
+    "windswept_gravelly_hills",
+    "windswept_hills",
+    "windswept_savanna"
+  ],
+  "use_expansion_hack": false
+}

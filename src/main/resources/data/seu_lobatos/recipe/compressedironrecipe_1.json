@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:compressediron"
+  ],
+  "result": {
+    "id": "minecraft:iron_block",
+    "count": 9
+  }
+}

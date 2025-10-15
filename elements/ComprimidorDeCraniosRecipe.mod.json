@@ -1,0 +1,23 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Campfire cooking",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 100.0,
+    "cookingTime": 20,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "campfireCookingInputStack": {
+      "value": "Blocks.ANVIL"
+    },
+    "campfireCookingReturnStack": {
+      "value": "CUSTOM:ComprimidorDeCranios"
+    },
+    "name": "comprimidor_de_cranios_recipe",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "mangrove_swamp",
+    "swamp"
+  ],
+  "spawners": {
+    "type": "seu_lobatos:shrek",
+    "weight": 30,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

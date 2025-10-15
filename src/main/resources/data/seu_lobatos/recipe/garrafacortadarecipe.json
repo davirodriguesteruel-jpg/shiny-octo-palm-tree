@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "seu_lobatos:broken_arrow"
+  ],
+  "result": {
+    "id": "seu_lobatos:garrafacortada",
+    "count": 1
+  }
+}

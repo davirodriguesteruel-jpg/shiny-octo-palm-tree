@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:farmland_wood_slab",
+    "minecraft:cobblestone"
+  ],
+  "result": {
+    "id": "seu_lobatos:petrifiedfarmlandwoodslab",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:mod",
+    "seu_lobatos:essensia_lobatal",
+    "seu_lobatos:subspace_sword",
+    "#minecraft:dirt"
+  ],
+  "result": {
+    "id": "seu_lobatos:modo_felipe_neto",
+    "count": 1
+  }
+}

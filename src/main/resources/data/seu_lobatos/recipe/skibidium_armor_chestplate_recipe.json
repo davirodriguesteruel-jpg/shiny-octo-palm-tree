@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "a a",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "seu_lobatos:skibidium_ingot"
+  },
+  "result": {
+    "id": "seu_lobatos:skibidium_armor_chestplate",
+    "count": 1
+  }
+}

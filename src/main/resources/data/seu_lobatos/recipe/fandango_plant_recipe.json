@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "minecraft:wheat_seeds",
+    "b": "seu_lobatos:fandango"
+  },
+  "result": {
+    "id": "seu_lobatos:fandango_plant",
+    "count": 1
+  }
+}

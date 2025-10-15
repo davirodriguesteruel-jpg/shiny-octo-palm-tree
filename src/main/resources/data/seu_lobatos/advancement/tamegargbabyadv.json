@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:gargantuan_leviathan"
+    },
+    "title": {
+      "translate": "advancements.tamegargbabyadv.title"
+    },
+    "description": {
+      "translate": "advancements.tamegargbabyadv.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "tamegargbabyadv_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

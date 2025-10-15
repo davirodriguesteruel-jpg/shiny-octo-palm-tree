@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:gunpowder",
+    "minecraft:gunpowder",
+    "minecraft:gold_nugget",
+    "seu_lobatos:coppernugget",
+    "minecraft:gold_nugget"
+  ],
+  "result": {
+    "id": "seu_lobatos:sniperround",
+    "count": 1
+  }
+}

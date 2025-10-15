@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:shears",
+    "seu_lobatos:enxada_lobatal"
+  ],
+  "result": {
+    "id": "seu_lobatos:particulalobatal",
+    "count": 1
+  }
+}

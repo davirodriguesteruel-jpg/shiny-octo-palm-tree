@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "seu_lobatos:backroomsbiome",
+  "features": "seu_lobatos:mc_donalds_structure",
+  "step": "underground_structures"
+}

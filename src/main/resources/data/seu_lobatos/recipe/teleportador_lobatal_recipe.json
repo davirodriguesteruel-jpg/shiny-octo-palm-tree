@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    " d "
+  ],
+  "key": {
+    "a": "seu_lobatos:endercomunicator",
+    "b": "minecraft:ender_pearl",
+    "c": "seu_lobatos:medidorlobatal",
+    "d": "minecraft:ender_eye"
+  },
+  "result": {
+    "id": "seu_lobatos:teleportador_lobatal",
+    "count": 1
+  }
+}

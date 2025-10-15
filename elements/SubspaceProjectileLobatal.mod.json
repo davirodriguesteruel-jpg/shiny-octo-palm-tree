@@ -1,0 +1,28 @@
+{
+  "_fv": 79,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": {
+      "value": "CUSTOM:Summonmahoraga"
+    },
+    "showParticles": true,
+    "actionSound": {
+      "value": "entity.lightning.thunder"
+    },
+    "igniteFire": true,
+    "disableGravity": false,
+    "power": 10.0,
+    "damage": 600.0,
+    "knockback": 25,
+    "entityModel": "Default",
+    "customModelTexture": "",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5,
+    "onHitsBlock": {
+      "name": "SubspaceProjectileLobatalProjectileHitsBlock"
+    },
+    "onFlyingTick": {
+      "name": "SubspaceProjectileLobatalWhileProjectileFlyingTick"
+    }
+  }
+}

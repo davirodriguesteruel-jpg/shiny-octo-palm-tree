@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcd",
+    " e "
+  ],
+  "key": {
+    "a": "seu_lobatos:aniversary_cake",
+    "b": "seu_lobatos:essensia_lobatal",
+    "c": "seu_lobatos:a_profecia_disco",
+    "d": "seu_lobatos:mod",
+    "e": "seu_lobatos:time_fragment"
+  },
+  "result": {
+    "id": "seu_lobatos:origem_disc",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:iron_ingot",
+    "b": "minecraft:redstone_block",
+    "c": "minecraft:ender_eye",
+    "d": "seu_lobatos:p_ctracking"
+  },
+  "result": {
+    "id": "seu_lobatos:quantum_p_ctracking",
+    "count": 1
+  }
+}

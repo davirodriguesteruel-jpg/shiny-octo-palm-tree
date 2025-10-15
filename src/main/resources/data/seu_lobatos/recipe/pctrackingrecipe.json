@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:pc",
+    "minecraft:ender_eye"
+  ],
+  "result": {
+    "id": "seu_lobatos:p_ctracking",
+    "count": 1
+  }
+}

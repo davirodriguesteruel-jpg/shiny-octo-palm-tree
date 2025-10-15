@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "minecraft:blue_dye",
+    "b": "minecraft:glass"
+  },
+  "result": {
+    "id": "seu_lobatos:tupperware",
+    "count": 1
+  }
+}

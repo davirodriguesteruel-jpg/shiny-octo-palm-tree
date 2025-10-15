@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:trident",
+    "minecraft:fishing_rod"
+  ],
+  "result": {
+    "id": "seu_lobatos:trident_rod",
+    "count": 1
+  }
+}

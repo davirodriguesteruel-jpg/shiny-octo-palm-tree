@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "seu_lobatos:item/missile21a46f"
+  },
+  "render_type": "translucent"
+}

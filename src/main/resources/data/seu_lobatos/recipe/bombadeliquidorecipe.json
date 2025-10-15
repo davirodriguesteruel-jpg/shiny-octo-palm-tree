@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cde",
+    "afa"
+  ],
+  "key": {
+    "a": "minecraft:paper",
+    "b": "minecraft:string",
+    "c": "seu_lobatos:shrek_dimension",
+    "d": "seu_lobatos:skibidi_dimension",
+    "e": "minecraft:gunpowder",
+    "f": "minecraft:powder_snow_bucket"
+  },
+  "result": {
+    "id": "seu_lobatos:bombadeliquido",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    " b ",
+    " b "
+  ],
+  "key": {
+    "a": "seu_lobatos:pedranorim",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "seu_lobatos:pedrarimpickaxe",
+    "count": 1
+  }
+}

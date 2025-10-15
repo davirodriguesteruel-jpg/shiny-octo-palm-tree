@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "damagetype",
+  "definition": {
+    "exhaustion": 0.1,
+    "scaling": "never",
+    "effects": "hurt",
+    "normalDeathMessage": "%1$s explodiu tentando absorver um poder muito poderoso",
+    "itemDeathMessage": "%1$s explodiu tentando absorver um poder muito poderoso por %2$s usando %3$s",
+    "playerDeathMessage": "%1$s xplodiu tentando absorver um poder muito poderoso enquanto lutava com attacker %2$s"
+  }
+}

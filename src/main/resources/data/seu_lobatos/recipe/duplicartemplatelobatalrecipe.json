@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    "aaa"
+  ],
+  "key": {
+    "a": "seu_lobatos:farmlandingot",
+    "b": "seu_lobatos:templatelobatal",
+    "c": "seu_lobatos:skibidium_ingot"
+  },
+  "result": {
+    "id": "seu_lobatos:templatelobatal",
+    "count": 2
+  }
+}

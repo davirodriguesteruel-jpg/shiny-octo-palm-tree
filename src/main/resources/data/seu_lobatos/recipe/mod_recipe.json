@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abb",
+    "acb",
+    "aab"
+  ],
+  "key": {
+    "a": "minecraft:bricks",
+    "b": "minecraft:emerald_block",
+    "c": "seu_lobatos:essensia_lobatal"
+  },
+  "result": {
+    "id": "seu_lobatos:mod",
+    "count": 1
+  }
+}

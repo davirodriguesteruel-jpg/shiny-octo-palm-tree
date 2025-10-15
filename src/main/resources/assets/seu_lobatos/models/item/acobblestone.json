@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/a_cobble",
+  "textures": {
+    "1": "seu_lobatos:block/texture_a_cobble",
+    "particle": "seu_lobatos:item/ban_hammer"
+  }
+}

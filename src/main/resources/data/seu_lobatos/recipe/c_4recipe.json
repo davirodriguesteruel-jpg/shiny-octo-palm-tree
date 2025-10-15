@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aea"
+  ],
+  "key": {
+    "a": "minecraft:iron_ingot",
+    "b": "seu_lobatos:steelingot",
+    "c": "minecraft:redstone",
+    "d": "seu_lobatos:dynamite_stick",
+    "e": "minecraft:tnt"
+  },
+  "result": {
+    "id": "seu_lobatos:c_4item",
+    "count": 1
+  }
+}

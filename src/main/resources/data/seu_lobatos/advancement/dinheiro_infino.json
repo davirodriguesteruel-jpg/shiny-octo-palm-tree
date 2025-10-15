@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:bolso_do_tio_patinhas"
+    },
+    "title": {
+      "translate": "advancements.dinheiro_infino.title"
+    },
+    "description": {
+      "translate": "advancements.dinheiro_infino.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "dinheiro_infino_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:bolso_do_tio_patinhas"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:enxada_lobatal_advancement"
+}

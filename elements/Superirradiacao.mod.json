@@ -1,0 +1,27 @@
+{
+  "_fv": 79,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Super Irradiação",
+    "icon": "toxicodms",
+    "color": {
+      "value": -6684673,
+      "falpha": 0.0
+    },
+    "onAddedSound": {
+      "value": ""
+    },
+    "isInstant": false,
+    "mobEffectCategory": "HARMFUL",
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onActiveTick": {
+      "name": "SuperirradiacaoOnEffectActiveTick"
+    },
+    "onExpired": {
+      "name": "SuperirradiacaoEffectExpires"
+    }
+  }
+}

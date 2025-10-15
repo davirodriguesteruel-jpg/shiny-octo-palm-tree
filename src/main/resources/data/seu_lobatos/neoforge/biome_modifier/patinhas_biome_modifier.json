@@ -1,0 +1,15 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "seu_lobatos:bioma_skibiral",
+    "seu_lobatos:bioma_sugador",
+    "seu_lobatos:biome_patinhas",
+    "plains"
+  ],
+  "spawners": {
+    "type": "seu_lobatos:patinhas",
+    "weight": 20,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}

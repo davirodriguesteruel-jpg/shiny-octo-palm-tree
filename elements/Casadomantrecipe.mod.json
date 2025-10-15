@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:QueimadaComFogoEComLaserStairs"
+      },
+      {
+        "value": "CUSTOM:Podisc"
+      },
+      {
+        "value": "CUSTOM:QueimadaComFogoEComLaserStairs"
+      },
+      {
+        "value": "CUSTOM:QueimadaComFogoEComLaserPlanks"
+      },
+      {
+        "value": "CUSTOM:Nucleodosol"
+      },
+      {
+        "value": "Blocks.OAK_DOOR"
+      },
+      {
+        "value": "CUSTOM:QueimadaComFogoEComLaserPlanks"
+      },
+      {
+        "value": "CUSTOM:QueimadaComFogoEComLaserPlanks"
+      },
+      {
+        "value": "CUSTOM:QueimadaComFogoEComLaserPlanks"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:CasadoMantDisc"
+    },
+    "name": "casadomantrecipe",
+    "namespace": "mod"
+  }
+}

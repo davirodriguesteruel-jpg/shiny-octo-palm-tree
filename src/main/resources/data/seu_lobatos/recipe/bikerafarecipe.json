@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:biciletarafaelitem",
+    "seu_lobatos:skibidiflashboots_boots"
+  ],
+  "result": {
+    "id": "seu_lobatos:bicicletarafasnormalitem",
+    "count": 1
+  }
+}

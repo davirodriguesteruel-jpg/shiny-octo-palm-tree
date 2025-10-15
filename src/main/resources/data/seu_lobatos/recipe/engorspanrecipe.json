@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "   ",
+    "bdb"
+  ],
+  "key": {
+    "a": "minecraft:blue_wool",
+    "b": "minecraft:red_wool",
+    "c": "minecraft:white_wool",
+    "d": "minecraft:yellow_wool"
+  },
+  "result": {
+    "id": "seu_lobatos:englishorspanish",
+    "count": 1
+  }
+}

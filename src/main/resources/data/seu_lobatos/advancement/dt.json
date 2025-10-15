@@ -1,0 +1,116 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:enxada_lobatal"
+    },
+    "title": {
+      "translate": "advancements.dt.title"
+    },
+    "description": {
+      "translate": "advancements.dt.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "dt_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:backroomsdimension"
+      }
+    },
+    "dt_1": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:dental_dimension"
+      }
+    },
+    "dt_2": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:dimensao_lobatal"
+      }
+    },
+    "dt_3": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:estonia"
+      }
+    },
+    "dt_4": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:forgottendimension"
+      }
+    },
+    "dt_5": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:jackpotdimension"
+      }
+    },
+    "dt_6": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:moon"
+      }
+    },
+    "dt_7": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:nuclearwastedimension"
+      }
+    },
+    "dt_8": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:patinhas_dimension"
+      }
+    },
+    "dt_9": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:podimesion"
+      }
+    },
+    "dt_10": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:santuariobenevolente"
+      }
+    },
+    "dt_11": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:santuariomalevolente"
+      }
+    },
+    "dt_12": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:shrek_dimension"
+      }
+    },
+    "dt_13": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:skibidi_dimension"
+      }
+    },
+    "dt_14": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:fourth_dimension"
+      }
+    },
+    "dt_15": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:uganda"
+      }
+    }
+  },
+  "parent": "seu_lobatos:seulobatosorgulhoso"
+}

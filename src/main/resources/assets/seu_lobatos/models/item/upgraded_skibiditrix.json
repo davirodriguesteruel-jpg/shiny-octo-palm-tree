@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/omniverseomnitrix",
+  "textures": {
+    "0": "seu_lobatos:block/omniverseomnitrix",
+    "particle": "seu_lobatos:item/skibiditrix"
+  }
+}

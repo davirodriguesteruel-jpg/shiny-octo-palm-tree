@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:shears",
+    "seu_lobatos:tigrinho_block"
+  ],
+  "result": {
+    "id": "seu_lobatos:tigrinho_block_crakeado",
+    "count": 1
+  }
+}

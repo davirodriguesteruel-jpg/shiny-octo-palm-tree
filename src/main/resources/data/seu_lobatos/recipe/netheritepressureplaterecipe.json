@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": "minecraft:netherite_ingot"
+  },
+  "result": {
+    "id": "seu_lobatos:swaggiestpressureplateever",
+    "count": 1
+  }
+}

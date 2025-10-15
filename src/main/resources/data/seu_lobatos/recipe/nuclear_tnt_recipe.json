@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcd",
+    " e "
+  ],
+  "key": {
+    "a": "seu_lobatos:antimatteria",
+    "b": "seu_lobatos:liquido_radiotivo_e_irradiado_bucket",
+    "c": "seu_lobatos:tnt_lobatal",
+    "d": "seu_lobatos:pacotede_toxicodango",
+    "e": "seu_lobatos:uranium"
+  },
+  "result": {
+    "id": "seu_lobatos:tnt_lobatal_nuclear",
+    "count": 1
+  }
+}

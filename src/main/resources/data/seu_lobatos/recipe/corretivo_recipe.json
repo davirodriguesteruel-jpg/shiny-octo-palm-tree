@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    "bbb"
+  ],
+  "key": {
+    "a": "seu_lobatos:maleficio_block",
+    "b": "seu_lobatos:porcelain_block",
+    "c": "seu_lobatos:liquido_radiotivo_e_irradiado_bucket"
+  },
+  "result": {
+    "id": "seu_lobatos:corretivo_super_resistente",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:netherite_block",
+    "b": "seu_lobatos:netheritestick"
+  },
+  "result": {
+    "id": "seu_lobatos:swaggiestfenceever",
+    "count": 3
+  }
+}

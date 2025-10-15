@@ -1,0 +1,13 @@
+{
+  "parent": "seu_lobatos:custom/first_anniversary_cake",
+  "textures": {
+    "all": "seu_lobatos:block/first_aniversary_cake_top",
+    "particle": "seu_lobatos:block/first_aniversary_cake_top",
+    "0": "seu_lobatos:block/first_aniversary_cake_side",
+    "1": "seu_lobatos:block/first_aniversary_cake_top",
+    "2": "seu_lobatos:block/cake_bottom",
+    "3": "seu_lobatos:block/one_candle",
+    "missing": "seu_lobatos:block/null_texture"
+  },
+  "render_type": "solid"
+}

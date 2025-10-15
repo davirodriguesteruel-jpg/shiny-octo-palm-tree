@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/particle_core3",
+    "up": "seu_lobatos:block/particle_core3",
+    "north": "seu_lobatos:block/particle_core2",
+    "east": "seu_lobatos:block/paricle_core1",
+    "south": "seu_lobatos:block/particle_core2",
+    "west": "seu_lobatos:block/paricle_core1",
+    "particle": "seu_lobatos:block/particle_core3"
+  },
+  "render_type": "solid"
+}

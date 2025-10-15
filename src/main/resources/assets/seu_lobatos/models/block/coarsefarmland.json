@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/dirt",
+    "up": "seu_lobatos:block/farmland",
+    "north": "seu_lobatos:block/dirt",
+    "east": "seu_lobatos:block/dirt",
+    "south": "seu_lobatos:block/dirt",
+    "west": "seu_lobatos:block/dirt",
+    "particle": "seu_lobatos:block/dirt"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "a a"
+  ],
+  "key": {
+    "a": "seu_lobatos:miliondollars"
+  },
+  "result": {
+    "id": "seu_lobatos:armaduracapitalista_boots",
+    "count": 1
+  }
+}

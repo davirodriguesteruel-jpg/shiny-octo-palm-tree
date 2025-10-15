@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "damagetype",
+  "definition": {
+    "exhaustion": 0.1,
+    "scaling": "never",
+    "effects": "hurt",
+    "normalDeathMessage": "%1$s teve suas particulas aceleradas",
+    "itemDeathMessage": "%1$s teve suas particulas aceleradas %2$s usando %3$s",
+    "playerDeathMessage": "%1$s teve suas particulas aceleradas enquanto tentava escapar %2$s"
+  }
+}

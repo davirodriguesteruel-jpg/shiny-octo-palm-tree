@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "O",
+    "keyBindingName": "Clones Lobatais keybind",
+    "keyBindingCategoryKey": "misc",
+    "onKeyPressed": {
+      "name": "ClonesLobataiskeybindOnKeyPressed"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "seu_lobatos:theforgottenbiome",
+    "seu_lobatos:backroomsbiome"
+  ],
+  "spawners": {
+    "type": "seu_lobatos:skibidi_flash",
+    "weight": 100,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:lightning_rod",
+    "seu_lobatos:fazol",
+    "minecraft:tnt"
+  ],
+  "result": {
+    "id": "seu_lobatos:fazolsupremo",
+    "count": 1
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_fv": 79,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": {
+      "value": "CUSTOM:Tankshell"
+    },
+    "showParticles": false,
+    "actionSound": {
+      "value": "entity.enderdragon_fireball.explode"
+    },
+    "igniteFire": false,
+    "disableGravity": false,
+    "power": 2.0,
+    "damage": 15.0,
+    "knockback": 10,
+    "entityModel": "Default",
+    "customModelTexture": "",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5,
+    "onHitsBlock": {
+      "name": "MechavillagerprojProjectileHitsAnything"
+    },
+    "onHitsPlayer": {
+      "name": "MechavillagerprojProjectileHitsAnything"
+    },
+    "onHitsEntity": {
+      "name": "MechavillagerprojProjectileHitsAnything"
+    }
+  }
+}

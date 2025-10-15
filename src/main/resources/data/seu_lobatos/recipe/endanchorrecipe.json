@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "eee"
+  ],
+  "key": {
+    "a": "minecraft:purpur_block",
+    "b": "minecraft:prismarine_crystals",
+    "c": "minecraft:prismarine_shard",
+    "d": "minecraft:ender_eye",
+    "e": "minecraft:end_stone_bricks"
+  },
+  "result": {
+    "id": "seu_lobatos:endanchor",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "seu_lobatos:moonbiome",
+  "features": "seu_lobatos:diamondmoonrock",
+  "step": "underground_ores"
+}

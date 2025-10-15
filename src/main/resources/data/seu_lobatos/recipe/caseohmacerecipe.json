@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "seu_lobatos:one_by_one_lego_piece",
+    "b": "seu_lobatos:sticklobatal"
+  },
+  "result": {
+    "id": "seu_lobatos:case_oh_mace",
+    "count": 1
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:liquido_radiotivo_e_irradiado_bucket"
+    },
+    "title": {
+      "translate": "advancements.liquido_toxico.title"
+    },
+    "description": {
+      "translate": "advancements.liquido_toxico.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "liquido_toxico_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:liquido_radiotivo_e_irradiado_bucket"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:walter_branco"
+}

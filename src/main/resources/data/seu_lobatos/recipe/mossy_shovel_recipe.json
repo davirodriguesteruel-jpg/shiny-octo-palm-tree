@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_shovel",
+    "minecraft:moss_block"
+  ],
+  "result": {
+    "id": "seu_lobatos:mossy_shovel",
+    "count": 1
+  }
+}

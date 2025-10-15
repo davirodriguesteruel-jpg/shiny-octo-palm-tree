@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:skibiratossauros_og"
+    },
+    "title": {
+      "translate": "advancements.the_og_one.title"
+    },
+    "description": {
+      "translate": "advancements.the_og_one.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "the_og_one_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:skibiratossauros_og"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 1000
+  },
+  "parent": "seu_lobatos:iknowyour_ip"
+}

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "seu_lobatos:toilet_armor"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "seu_lobatos:toilet_armor"
+      }
+    ]
+  }
+}

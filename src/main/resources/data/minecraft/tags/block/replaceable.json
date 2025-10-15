@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "seu_lobatos:liquido_radiotivo_e_irradiado",
+    "seu_lobatos:seekfluid",
+    "seu_lobatos:liquido_ultra_toxico",
+    "seu_lobatos:liquido_supertoxico"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:o_mod_do_mr_brown"
+    },
+    "title": {
+      "translate": "advancements.mod_alternativo_adv.title"
+    },
+    "description": {
+      "translate": "advancements.mod_alternativo_adv.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "mod_alternativo_adv_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:o_mod_do_mr_brown"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:bora_adicionar_esse_advancement_no_mod"
+}

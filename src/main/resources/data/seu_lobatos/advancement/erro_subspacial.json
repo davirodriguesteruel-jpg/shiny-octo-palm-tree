@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:nullblock"
+    },
+    "title": {
+      "translate": "advancements.erro_subspacial.title"
+    },
+    "description": {
+      "translate": "advancements.erro_subspacial.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "erro_subspacial_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:apocalipse"
+}

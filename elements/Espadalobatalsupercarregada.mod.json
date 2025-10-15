@@ -1,0 +1,50 @@
+{
+  "_fv": 79,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Pickaxe",
+    "renderType": 0,
+    "blockingRenderType": 0,
+    "texture": "espada_lobatal_supercharged",
+    "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
+    "name": "§lEspada Lobatal Super Carregada",
+    "specialInformation": {
+      "fixedValue": [
+        "Essa espada esta sobre-carregada de poder, é o fim se cair em mãos erradas"
+      ]
+    },
+    "creativeTabs": [
+      {
+        "value": "CUSTOM:WeaponsSeuLobatos"
+      }
+    ],
+    "efficiency": 10000.0,
+    "attackSpeed": 100.0,
+    "enchantability": 100000,
+    "damageVsEntity": 100000.0,
+    "usageCount": 0,
+    "glowCondition": {
+      "fixedValue": true
+    },
+    "repairItems": [
+      {
+        "value": "CUSTOM:EnxadaLobatal"
+      }
+    ],
+    "immuneToFire": true,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onRightClickedInAir": {
+      "name": "Supercarregdarightclick"
+    },
+    "onEntityHitWith": {
+      "name": "Supercarregadalobatallivingentityhit"
+    },
+    "onItemInInventoryTick": {
+      "name": "Supercarregadaespadalobataltoolininventorytick"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "comparator_output": 0,
+  "description": {
+    "translate": "item.seu_lobatos.franjinhadisco.desc"
+  },
+  "length_in_seconds": 250,
+  "sound_event": "seu_lobatos:franjas_musica"
+}

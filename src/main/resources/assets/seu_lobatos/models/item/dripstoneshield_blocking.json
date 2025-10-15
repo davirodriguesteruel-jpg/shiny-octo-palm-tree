@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/dripstone_shield_blocking",
+  "textures": {
+    "0": "seu_lobatos:block/dripstone_shield",
+    "particle": "seu_lobatos:item/dripstone_shield"
+  }
+}

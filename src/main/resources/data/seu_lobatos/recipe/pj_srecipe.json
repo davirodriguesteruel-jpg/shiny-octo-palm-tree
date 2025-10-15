@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:jungle_slab",
+    "minecraft:cobblestone"
+  ],
+  "result": {
+    "id": "seu_lobatos:petrifiedjungleslab",
+    "count": 1
+  }
+}

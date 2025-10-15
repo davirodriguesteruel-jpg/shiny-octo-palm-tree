@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/onebyonelegopiece",
+  "textures": {
+    "all": "seu_lobatos:block/onebyonelegopiece",
+    "particle": "seu_lobatos:block/onebyonelegopiece",
+    "0": "seu_lobatos:block/onebyonelegopiece"
+  },
+  "render_type": "solid"
+}

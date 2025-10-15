@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:cocoa_beans",
+    "seu_lobatos:miliondollars"
+  ],
+  "result": {
+    "id": "seu_lobatos:feastables",
+    "count": 1
+  }
+}

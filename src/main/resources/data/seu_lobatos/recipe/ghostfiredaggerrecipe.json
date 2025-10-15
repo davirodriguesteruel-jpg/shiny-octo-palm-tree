@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_ingot",
+    "seu_lobatos:soulinabottle",
+    "seu_lobatos:ironknife",
+    "minecraft:soul_torch"
+  ],
+  "result": {
+    "id": "seu_lobatos:ghost_fire_dagger",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "features": "seu_lobatos:deepslaterubyore",
+  "step": "underground_ores"
+}

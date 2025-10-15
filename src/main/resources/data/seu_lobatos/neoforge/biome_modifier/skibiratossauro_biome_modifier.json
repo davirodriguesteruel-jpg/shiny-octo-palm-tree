@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "seu_lobatos:bioma_skibiral",
+    "seu_lobatos:skibidi_biome"
+  ],
+  "spawners": {
+    "type": "seu_lobatos:skibiratossauro",
+    "weight": 20,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

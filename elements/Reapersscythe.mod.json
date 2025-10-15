@@ -1,0 +1,45 @@
+{
+  "_fv": 79,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Sword",
+    "renderType": 0,
+    "blockingRenderType": 0,
+    "texture": "scythe",
+    "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
+    "name": "Reapers Scythe",
+    "specialInformation": {
+      "fixedValue": [
+        "",
+        " §bquando uma entidade é acertada, ela tem 10 segundos até levar /kill",
+        " §bsegure shift para um boost de velocidade"
+      ]
+    },
+    "creativeTabs": [
+      {
+        "value": "CUSTOM:WeaponsSeuLobatos"
+      }
+    ],
+    "efficiency": 4.0,
+    "attackSpeed": 1.0,
+    "enchantability": 2,
+    "damageVsEntity": 1.0,
+    "usageCount": 0,
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "repairItems": [],
+    "immuneToFire": true,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onEntityHitWith": {
+      "name": "ReapersscytheLivingEntityIsHitWithTool"
+    },
+    "onItemInUseTick": {
+      "name": "ReapersscytheToolInHandTick"
+    }
+  }
+}

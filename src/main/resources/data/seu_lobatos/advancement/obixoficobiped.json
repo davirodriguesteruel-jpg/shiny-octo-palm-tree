@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:quantum_p_ctracking"
+    },
+    "title": {
+      "translate": "advancements.obixoficobiped.title"
+    },
+    "description": {
+      "translate": "advancements.obixoficobiped.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "obixoficobiped_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

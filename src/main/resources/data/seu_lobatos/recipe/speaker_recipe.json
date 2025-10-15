@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcd",
+    "aaa"
+  ],
+  "key": {
+    "a": "seu_lobatos:steelingot",
+    "b": "minecraft:repeater",
+    "c": "minecraft:sculk_catalyst",
+    "d": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "seu_lobatos:speaker",
+    "count": 1
+  }
+}

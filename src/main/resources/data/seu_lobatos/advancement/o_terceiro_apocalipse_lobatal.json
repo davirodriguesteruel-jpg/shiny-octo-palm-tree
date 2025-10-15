@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:espadalobatalsupercarregada"
+    },
+    "title": {
+      "translate": "advancements.o_terceiro_apocalipse_lobatal.title"
+    },
+    "description": {
+      "translate": "advancements.o_terceiro_apocalipse_lobatal.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "o_terceiro_apocalipse_lobatal_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:o_exterminador_de_planetas"
+}

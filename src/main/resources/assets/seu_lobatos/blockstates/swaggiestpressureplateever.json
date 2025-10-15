@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "seu_lobatos:block/swaggiestpressureplateever"
+    },
+    "powered=true": {
+      "model": "seu_lobatos:block/swaggiestpressureplateever_down"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "description": {
+    "translate": "enchantment.seu_lobatos.breakfromtheadds"
+  },
+  "supported_items": [
+    "seu_lobatos:skibidium_pickaxe",
+    "seu_lobatos:farmland_pickaxe",
+    "seu_lobatos:estoniate_pickaxe",
+    "seu_lobatos:eatablediamondpickaxe",
+    "seu_lobatos:lobatalpickaxe",
+    "seu_lobatos:netheriteskibidiumpickaxe",
+    "seu_lobatos:obamium_pickaxe",
+    "minecraft:wooden_pickaxe",
+    "minecraft:stone_pickaxe",
+    "minecraft:iron_pickaxe",
+    "minecraft:golden_pickaxe",
+    "minecraft:diamond_pickaxe",
+    "minecraft:netherite_pickaxe",
+    "seu_lobatos:skibidium_axe",
+    "seu_lobatos:farmland_axe",
+    "seu_lobatos:estoniate_axe",
+    "seu_lobatos:lobatalaxe",
+    "seu_lobatos:netheriteskibidiumaxe",
+    "seu_lobatos:obamium_axe",
+    "minecraft:stone_axe",
+    "minecraft:iron_axe",
+    "minecraft:golden_axe",
+    "minecraft:diamond_axe",
+    "minecraft:netherite_axe",
+    "seu_lobatos:skibidium_shovel",
+    "seu_lobatos:farmland_shovel",
+    "seu_lobatos:estoniate_shovel",
+    "seu_lobatos:lobatalshovel",
+    "seu_lobatos:netheriteskibidiumshovel",
+    "seu_lobatos:obamium_shovel",
+    "minecraft:wooden_shovel",
+    "minecraft:stone_shovel",
+    "minecraft:iron_shovel",
+    "minecraft:golden_shovel",
+    "minecraft:diamond_shovel",
+    "minecraft:netherite_shovel",
+    "seu_lobatos:skibidium_hoe",
+    "seu_lobatos:farmland_hoe",
+    "seu_lobatos:estoniate_hoe",
+    "seu_lobatos:netheriteskibidiumhoe",
+    "seu_lobatos:obamium_hoe",
+    "minecraft:wooden_hoe",
+    "minecraft:stone_hoe",
+    "minecraft:iron_hoe",
+    "minecraft:golden_hoe",
+    "minecraft:diamond_hoe",
+    "minecraft:netherite_hoe"
+  ],
+  "weight": 1,
+  "max_level": 5,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 6,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 8,
+  "slots": [
+    "mainhand"
+  ],
+  "exclusive_set": []
+}

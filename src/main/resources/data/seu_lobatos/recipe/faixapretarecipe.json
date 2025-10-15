@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bbb"
+  ],
+  "key": {
+    "a": "minecraft:golden_apple",
+    "b": "minecraft:white_wool"
+  },
+  "result": {
+    "id": "seu_lobatos:faixa_preta",
+    "count": 1
+  }
+}

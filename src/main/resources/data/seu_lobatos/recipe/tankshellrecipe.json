@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "c"
+  ],
+  "key": {
+    "a": "minecraft:tnt",
+    "b": "minecraft:gunpowder",
+    "c": "seu_lobatos:emptytankshell"
+  },
+  "result": {
+    "id": "seu_lobatos:tankshell",
+    "count": 1
+  }
+}

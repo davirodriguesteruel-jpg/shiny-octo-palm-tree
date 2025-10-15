@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "c"
+  ],
+  "key": {
+    "a": "seu_lobatos:borracha",
+    "b": "minecraft:stick",
+    "c": "minecraft:coal"
+  },
+  "result": {
+    "id": "seu_lobatos:lapis",
+    "count": 1
+  }
+}

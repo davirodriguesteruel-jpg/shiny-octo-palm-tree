@@ -1,0 +1,23 @@
+{
+  "display": {
+    "background": "seu_lobatos:textures/screens/farmland.png",
+    "icon": {
+      "id": "minecraft:farmland"
+    },
+    "title": {
+      "translate": "advancements.seu_lobatos_yes.title"
+    },
+    "description": {
+      "translate": "advancements.seu_lobatos_yes.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "seu_lobatos_yes_0": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "seu_lobatos:block/jackpotdimension_portal_ew"
+    },
+    "axis=x": {
+      "model": "seu_lobatos:block/jackpotdimension_portal_ns"
+    }
+  }
+}

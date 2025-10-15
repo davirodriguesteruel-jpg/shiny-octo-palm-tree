@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc"
+  ],
+  "key": {
+    "a": "minecraft:ink_sac",
+    "b": "minecraft:paper",
+    "c": "minecraft:feather"
+  },
+  "result": {
+    "id": "seu_lobatos:skibidi_flash_paper",
+    "count": 1
+  }
+}

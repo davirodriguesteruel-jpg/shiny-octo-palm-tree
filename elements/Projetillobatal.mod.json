@@ -1,0 +1,34 @@
+{
+  "_fv": 79,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": {
+      "value": "CUSTOM:EnxadaLobatal"
+    },
+    "showParticles": true,
+    "actionSound": {
+      "value": "entity.generic.explode"
+    },
+    "igniteFire": false,
+    "disableGravity": false,
+    "power": 100.0,
+    "damage": 1000.0,
+    "knockback": 10,
+    "entityModel": "Default",
+    "customModelTexture": "",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5,
+    "onHitsBlock": {
+      "name": "ProjetillobatalProjectileHitsLivingEntity"
+    },
+    "onHitsPlayer": {
+      "name": "ProjetillobatalProjectileHitsLivingEntity"
+    },
+    "onHitsEntity": {
+      "name": "ProjetillobatalProjectileHitsLivingEntity"
+    },
+    "onFlyingTick": {
+      "name": "ProjetillobatalWhileProjectileFlyingTick"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "_fv": 79,
+  "_type": "villagertrade",
+  "definition": {
+    "tradeEntries": [
+      {
+        "villagerProfession": {
+          "value": "CUSTOM:Rarestprofession"
+        },
+        "entries": [
+          {
+            "price1": {
+              "value": "CUSTOM:Ruby"
+            },
+            "countPrice1": 2,
+            "price2": {
+              "value": ""
+            },
+            "countPrice2": 1,
+            "offer": {
+              "value": "Blocks.DEEPSLATE_EMERALD_ORE"
+            },
+            "countOffer": 1,
+            "level": 1,
+            "maxTrades": 50,
+            "xp": 5,
+            "priceMultiplier": 0.05
+          },
+          {
+            "price1": {
+              "value": "CUSTOM:Onehundredollars"
+            },
+            "countPrice1": 1,
+            "price2": {
+              "value": ""
+            },
+            "countPrice2": 1,
+            "offer": {
+              "value": "CUSTOM:QueimadaComFogoEComLaserLeaves"
+            },
+            "countOffer": 1,
+            "level": 2,
+            "maxTrades": 50,
+            "xp": 10,
+            "priceMultiplier": 0.05
+          },
+          {
+            "price1": {
+              "value": "Blocks.DEEPSLATE_EMERALD_ORE"
+            },
+            "countPrice1": 1,
+            "price2": {
+              "value": "CUSTOM:Ruby"
+            },
+            "countPrice2": 1,
+            "offer": {
+              "value": "CUSTOM:Glitchedgrass"
+            },
+            "countOffer": 1,
+            "level": 3,
+            "maxTrades": 50,
+            "xp": 15,
+            "priceMultiplier": 0.05
+          },
+          {
+            "price1": {
+              "value": "Items.DIAMOND"
+            },
+            "countPrice1": 1,
+            "price2": {
+              "value": ""
+            },
+            "countPrice2": 1,
+            "offer": {
+              "value": "CUSTOM:Ogdiamond"
+            },
+            "countOffer": 1,
+            "level": 4,
+            "maxTrades": 50,
+            "xp": 20,
+            "priceMultiplier": 0.05
+          },
+          {
+            "price1": {
+              "value": "Items.MINECART"
+            },
+            "countPrice1": 1,
+            "price2": {
+              "value": "Blocks.DEEPSLATE_EMERALD_ORE"
+            },
+            "countPrice2": 10,
+            "offer": {
+              "value": "CUSTOM:Gullibulium"
+            },
+            "countOffer": 1,
+            "level": 5,
+            "maxTrades": 1,
+            "xp": 100,
+            "priceMultiplier": 0.05
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:dragonball",
+    "seu_lobatos:super_sonic"
+  ],
+  "result": {
+    "id": "seu_lobatos:super_sonicgod",
+    "count": 1
+  }
+}

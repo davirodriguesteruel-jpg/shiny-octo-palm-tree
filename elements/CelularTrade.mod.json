@@ -1,0 +1,58 @@
+{
+  "_fv": 79,
+  "_type": "villagertrade",
+  "definition": {
+    "tradeEntries": [
+      {
+        "villagerProfession": {
+          "value": "CUSTOM:Discordmod"
+        },
+        "entries": [
+          {
+            "price1": {
+              "value": "CUSTOM:Miliondollars"
+            },
+            "countPrice1": 1,
+            "price2": {
+              "value": "CUSTOM:Onehundredthousandollars"
+            },
+            "countPrice2": 7,
+            "offer": {
+              "value": "CUSTOM:Phone"
+            },
+            "countOffer": 1,
+            "level": 5,
+            "maxTrades": 1,
+            "xp": 200,
+            "priceMultiplier": 0.05
+          }
+        ]
+      },
+      {
+        "villagerProfession": {
+          "value": "CUSTOM:Discordmod"
+        },
+        "entries": [
+          {
+            "price1": {
+              "value": "CUSTOM:HundredTrillionDollars"
+            },
+            "countPrice1": 9,
+            "price2": {
+              "value": "CUSTOM:Onehundredbilliondollars"
+            },
+            "countPrice2": 7,
+            "offer": {
+              "value": "CUSTOM:Ipatinhas"
+            },
+            "countOffer": 1,
+            "level": 5,
+            "maxTrades": 10,
+            "xp": 200,
+            "priceMultiplier": 0.05
+          }
+        ]
+      }
+    ]
+  }
+}

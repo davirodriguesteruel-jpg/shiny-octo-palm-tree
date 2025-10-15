@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:thermoppenhimer"
+    },
+    "title": {
+      "translate": "advancements.oqueoskibidizillafiez.title"
+    },
+    "description": {
+      "translate": "advancements.oqueoskibidizillafiez.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "oqueoskibidizillafiez_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:nuclearwastedimension"
+      }
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

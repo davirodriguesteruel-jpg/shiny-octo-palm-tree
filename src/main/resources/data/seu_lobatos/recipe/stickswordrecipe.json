@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": "minecraft:stick"
+  },
+  "result": {
+    "id": "seu_lobatos:sticksword",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "seu_lobatos:carteira_clt"
+  ],
+  "result": {
+    "id": "seu_lobatos:job_application",
+    "count": 1
+  }
+}

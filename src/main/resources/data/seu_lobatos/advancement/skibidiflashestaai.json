@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:forgottendimension_portal"
+    },
+    "title": {
+      "translate": "advancements.skibidiflashestaai.title"
+    },
+    "description": {
+      "translate": "advancements.skibidiflashestaai.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "skibidiflashestaai_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:forgottendimension"
+      }
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

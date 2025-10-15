@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    " a "
+  ],
+  "key": {
+    "a": "minecraft:copper_ingot",
+    "b": "minecraft:redstone_block",
+    "c": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "seu_lobatos:battery",
+    "count": 1
+  }
+}

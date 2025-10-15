@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "seu_lobatos:uiitem",
+    "b": "minecraft:ender_eye",
+    "c": "seu_lobatos:cage"
+  },
+  "result": {
+    "id": "seu_lobatos:sealing_prison",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "seu_lobatos:steelupgradetemplate",
+  "base": "minecraft:shield",
+  "addition": "seu_lobatos:steelingot",
+  "result": {
+    "id": "seu_lobatos:riot_shield"
+  }
+}

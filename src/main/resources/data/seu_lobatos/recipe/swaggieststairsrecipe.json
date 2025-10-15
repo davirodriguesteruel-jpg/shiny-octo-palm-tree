@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:netherite_block"
+  },
+  "result": {
+    "id": "seu_lobatos:swagieststairs",
+    "count": 1
+  }
+}

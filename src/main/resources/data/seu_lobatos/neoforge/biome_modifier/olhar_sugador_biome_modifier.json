@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "seu_lobatos:skibidi_biome",
+  "spawners": {
+    "type": "seu_lobatos:olhar_sugador",
+    "weight": 40,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}

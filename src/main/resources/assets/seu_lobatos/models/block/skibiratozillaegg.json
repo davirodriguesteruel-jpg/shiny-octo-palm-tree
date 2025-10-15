@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/skibiratossauros_egg",
+  "textures": {
+    "all": "seu_lobatos:block/skibiratozilla_egg",
+    "particle": "minecraft:block/bone_block_side",
+    "0": "seu_lobatos:block/skibiratozilla_egg"
+  },
+  "render_type": "solid"
+}

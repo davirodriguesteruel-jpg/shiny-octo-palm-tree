@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "seek_eye"
+      },
+      "name": "default"
+    }
+  }
+}

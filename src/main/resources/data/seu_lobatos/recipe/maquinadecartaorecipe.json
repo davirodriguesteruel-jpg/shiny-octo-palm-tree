@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    "ada"
+  ],
+  "key": {
+    "a": "seu_lobatos:steelingot",
+    "b": "minecraft:paper",
+    "c": "seu_lobatos:chiplobatal",
+    "d": "minecraft:glass"
+  },
+  "result": {
+    "id": "seu_lobatos:maquinadesacardinheiro",
+    "count": 1
+  }
+}

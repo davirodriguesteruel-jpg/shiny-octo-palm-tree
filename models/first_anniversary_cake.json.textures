@@ -1,0 +1,14 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "first_aniversary_cake_side",
+        "1": "first_aniversary_cake_top",
+        "2": "cake_bottom",
+        "3": "one_candle",
+        "missing": "null_texture"
+      },
+      "name": "default"
+    }
+  }
+}

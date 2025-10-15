@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "caseoh_picture"
+      },
+      "name": "default"
+    }
+  }
+}

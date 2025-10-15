@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "seu_lobatos:pedranorim",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "seu_lobatos:pedranorimsword",
+    "count": 1
+  }
+}

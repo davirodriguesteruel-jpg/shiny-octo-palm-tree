@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      {
+        "value": "Items.GOLDEN_CHESTPLATE"
+      },
+      {
+        "value": "Items.GOLDEN_CHESTPLATE"
+      },
+      {
+        "value": "Items.GOLDEN_CHESTPLATE"
+      },
+      {
+        "value": "Items.GOLDEN_CHESTPLATE"
+      },
+      {
+        "value": "CUSTOM:Ancientdebrisarmor.body"
+      },
+      {
+        "value": "CUSTOM:Ancientdebrisarmor.body"
+      },
+      {
+        "value": "CUSTOM:Ancientdebrisarmor.body"
+      },
+      {
+        "value": "CUSTOM:Ancientdebrisarmor.body"
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "Items.NETHERITE_CHESTPLATE"
+    },
+    "name": "ncr_2",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/paperthing",
+  "textures": {
+    "all": "minecraft:block/bee_nest_front_honey",
+    "particle": "seu_lobatos:block/white",
+    "0": "seu_lobatos:block/paperthing"
+  },
+  "render_type": "solid"
+}

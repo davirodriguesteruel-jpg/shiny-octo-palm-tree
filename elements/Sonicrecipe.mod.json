@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:SonicHead"
+      },
+      {
+        "value": "CUSTOM:Rostosonic"
+      },
+      {
+        "value": "CUSTOM:Bracosonic"
+      },
+      {
+        "value": "CUSTOM:Torsosonic"
+      },
+      {
+        "value": "CUSTOM:Superbonder"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Pernassonic"
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Sonic"
+    },
+    "name": "sonicrecipe",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/maquina_de_sacar_dinheiro",
+  "textures": {
+    "all": "seu_lobatos:block/maquina_de_sacar_dinheiro",
+    "particle": "seu_lobatos:block/just_black_screen",
+    "0": "seu_lobatos:block/maquina_de_sacar_dinheiro"
+  },
+  "render_type": "solid"
+}

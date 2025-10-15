@@ -1,0 +1,102 @@
+{
+  "_fv": 79,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 320,
+    "height": 195,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "name": "button_skibidi_armor",
+          "text": "Skibidi Armor",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "UskibiditrixSAP"
+          },
+          "width": 93,
+          "height": 20,
+          "x": 65,
+          "y": 31,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_patinhas_armor",
+          "text": "Patinhas Armor",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "UskibiditrixPAP"
+          },
+          "width": 98,
+          "height": 20,
+          "x": 163,
+          "y": 31,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_poder_lobatal",
+          "text": "Poder Lobatal",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "UskibiditrixPLP"
+          },
+          "width": 93,
+          "height": 20,
+          "x": 269,
+          "y": 31,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_alien_x_videos",
+          "text": "Alien X (videos)",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "UskibiditrixAXV"
+          },
+          "width": 108,
+          "height": 20,
+          "x": 65,
+          "y": 59,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_ultra_alien_x_videos",
+          "text": "Ultra Alien X (videos)",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "UskibiditrixUAXV"
+          },
+          "width": 139,
+          "height": 20,
+          "x": 179,
+          "y": 59,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

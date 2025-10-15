@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "soro_de_liquido"
+      },
+      "name": "default"
+    }
+  }
+}

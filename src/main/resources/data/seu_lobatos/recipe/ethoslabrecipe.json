@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:tnt"
+  },
+  "result": {
+    "id": "seu_lobatos:ethoslab",
+    "count": 6
+  }
+}

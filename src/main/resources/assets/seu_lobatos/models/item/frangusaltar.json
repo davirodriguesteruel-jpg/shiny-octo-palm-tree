@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "seu_lobatos:item/frangus_altar_item"
+  },
+  "render_type": "translucent"
+}

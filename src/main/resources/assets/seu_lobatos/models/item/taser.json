@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/taser",
+  "textures": {
+    "0": "seu_lobatos:block/taser_texture",
+    "particle": "seu_lobatos:item/po"
+  }
+}

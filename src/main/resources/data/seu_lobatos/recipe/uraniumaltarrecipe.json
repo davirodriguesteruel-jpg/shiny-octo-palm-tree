@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    " b ",
+    "bbb"
+  ],
+  "key": {
+    "a": "seu_lobatos:uraniumblock",
+    "b": "seu_lobatos:uranium"
+  },
+  "result": {
+    "id": "seu_lobatos:uraniumaltar",
+    "count": 1
+  }
+}

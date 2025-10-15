@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/fabrica",
+  "textures": {
+    "all": "seu_lobatos:block/compressed_iron",
+    "particle": "seu_lobatos:block/compressed_iron",
+    "0": "seu_lobatos:block/fabrica"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,78 @@
+{
+  "_fv": 79,
+  "_type": "item",
+  "definition": {
+    "renderType": 0,
+    "texture": "papelflash",
+    "customModelName": "Normal",
+    "customProperties": {},
+    "states": [],
+    "name": "Rotina \"Normal\"",
+    "rarity": "RARE",
+    "creativeTabs": [
+      {
+        "value": "CUSTOM:ItemsSeuLobatos"
+      }
+    ],
+    "stackSize": 64,
+    "enchantability": 0,
+    "useDuration": 0,
+    "toolType": 1.0,
+    "damageCount": 0,
+    "recipeRemainder": {
+      "value": ""
+    },
+    "destroyAnyBlock": false,
+    "immuneToFire": false,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "enableMeleeDamage": false,
+    "damageVsEntity": 0.0,
+    "specialInformation": {
+      "fixedValue": [
+        "3:00 - #####",
+        "4:00 - 7:00 - # ###",
+        "7:00 - Escola",
+        "7:01 - Ir para casa",
+        "7:02 - 8:00 - ######## Mendingos",
+        "8:30 - 12:00 - Reunião do ######",
+        "12:00 - 17:30 - # ###",
+        "17:30 - 18:00 - Causar Guerras",
+        "18:00 - 20:00 - Cometer ##### Mundiais",
+        "20:00 - 2:59 - # ###"
+      ]
+    },
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "inventorySize": 9,
+    "inventoryStackSize": 64,
+    "onRightClickedInAir": {
+      "name": "RotinanormalRightclicked"
+    },
+    "enableRanged": false,
+    "shootConstantly": false,
+    "rangedItemChargesPower": false,
+    "projectile": {
+      "value": "CUSTOM:Lazer"
+    },
+    "projectileDisableAmmoCheck": false,
+    "isFood": false,
+    "nutritionalValue": 4,
+    "saturation": 0.3,
+    "eatResultItem": {
+      "value": ""
+    },
+    "isMeat": false,
+    "isAlwaysEdible": false,
+    "animation": "none",
+    "isMusicDisc": false,
+    "musicDiscMusic": {
+      "value": ""
+    },
+    "musicDiscDescription": "",
+    "musicDiscLengthInTicks": 100,
+    "musicDiscAnalogOutput": 0,
+    "providedBannerPatterns": []
+  }
+}

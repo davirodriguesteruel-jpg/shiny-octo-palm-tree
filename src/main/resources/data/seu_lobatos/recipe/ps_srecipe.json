@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:spruce_slab",
+    "minecraft:cobblestone"
+  ],
+  "result": {
+    "id": "seu_lobatos:petrifiedspruceslab",
+    "count": 1
+  }
+}

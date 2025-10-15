@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:earthmover_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.clash_of_titans.title"
+    },
+    "description": {
+      "translate": "advancements.clash_of_titans.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "clash_of_titans_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

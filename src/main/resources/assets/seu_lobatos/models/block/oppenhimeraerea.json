@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/openhimer_bottom",
+    "up": "seu_lobatos:block/openhimer_top",
+    "north": "seu_lobatos:block/openhimer_side",
+    "east": "seu_lobatos:block/openhimer_side",
+    "south": "seu_lobatos:block/openhimer_side",
+    "west": "seu_lobatos:block/openhimer_side",
+    "particle": "seu_lobatos:block/openhimer_bottom"
+  },
+  "render_type": "solid"
+}

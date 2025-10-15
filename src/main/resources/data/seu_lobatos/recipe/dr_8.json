@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "seu_lobatos:downgradesmithingtemplate",
+  "base": "minecraft:netherite_leggings",
+  "addition": "minecraft:diamond",
+  "result": {
+    "id": "minecraft:diamond_leggings"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/terminal_side_texture",
+    "up": "seu_lobatos:block/terminal_side_texture",
+    "north": "seu_lobatos:block/terminal_animation",
+    "east": "seu_lobatos:block/terminal_side_texture",
+    "south": "seu_lobatos:block/terminal_side_texture",
+    "west": "seu_lobatos:block/terminal_side_texture",
+    "particle": "seu_lobatos:block/terminal_side_texture"
+  },
+  "render_type": "solid"
+}

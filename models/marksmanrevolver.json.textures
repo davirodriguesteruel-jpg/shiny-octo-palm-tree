@@ -1,0 +1,22 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "marksmanrevolver"
+      },
+      "name": "default"
+    },
+    "piercer": {
+      "map": {
+        "0": "piercerrevolver"
+      },
+      "name": "piercer"
+    },
+    "sharpshooter": {
+      "map": {
+        "0": "sharpshooterrevolver"
+      },
+      "name": "sharpshooter"
+    }
+  }
+}

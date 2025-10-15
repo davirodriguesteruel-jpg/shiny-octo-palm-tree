@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/trashcan",
+  "textures": {
+    "all": "seu_lobatos:block/patinhas_altar",
+    "particle": "seu_lobatos:block/steel_block",
+    "0": "seu_lobatos:block/trash_can"
+  },
+  "render_type": "solid"
+}

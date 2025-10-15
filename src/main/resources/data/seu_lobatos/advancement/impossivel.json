@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:sticklobatal"
+    },
+    "title": {
+      "translate": "advancements.impossivel.title"
+    },
+    "description": {
+      "translate": "advancements.impossivel.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "impossivel_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:pesoinfinito"
+}

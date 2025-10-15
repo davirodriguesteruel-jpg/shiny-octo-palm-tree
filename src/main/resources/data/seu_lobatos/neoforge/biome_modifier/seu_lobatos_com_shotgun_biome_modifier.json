@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "seu_lobatos:fazenda_do_lobatos",
+  "spawners": {
+    "type": "seu_lobatos:seu_lobatos_com_shotgun",
+    "weight": 10,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/pc",
+  "textures": {
+    "all": "seu_lobatos:block/texturepc",
+    "particle": "seu_lobatos:block/texturepc",
+    "0": "seu_lobatos:block/texturepc"
+  },
+  "render_type": "solid"
+}

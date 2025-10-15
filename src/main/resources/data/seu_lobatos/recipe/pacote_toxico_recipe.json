@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    "aaa"
+  ],
+  "key": {
+    "a": "seu_lobatos:toxicodango",
+    "b": "seu_lobatos:liquido_radiotivo_e_irradiado_bucket",
+    "c": "minecraft:chest"
+  },
+  "result": {
+    "id": "seu_lobatos:pacotede_toxicodango",
+    "count": 1
+  }
+}

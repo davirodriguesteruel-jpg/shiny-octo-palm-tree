@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:nullblock"
+    },
+    "title": {
+      "translate": "advancements.deletar_o_indeletavel.title"
+    },
+    "description": {
+      "translate": "advancements.deletar_o_indeletavel.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "deletar_o_indeletavel_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:selaradv"
+}

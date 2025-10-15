@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "seu_lobatos:block/emo_plant",
+    "particle": "seu_lobatos:block/emo_grass_top"
+  },
+  "render_type": "cutout"
+}

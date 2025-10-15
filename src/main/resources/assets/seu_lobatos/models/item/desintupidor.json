@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/desintupidor",
+  "textures": {
+    "0": "seu_lobatos:block/desintupidor",
+    "particle": "minecraft:item/empty_slot_hoe"
+  }
+}

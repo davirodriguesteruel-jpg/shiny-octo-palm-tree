@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:backroomsblock"
+    },
+    "title": {
+      "translate": "advancements.thebackrooms.title"
+    },
+    "description": {
+      "translate": "advancements.thebackrooms.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "thebackrooms_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:backroomsdimension"
+      }
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

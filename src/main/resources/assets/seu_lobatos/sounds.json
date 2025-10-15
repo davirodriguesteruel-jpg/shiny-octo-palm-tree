@@ -1,0 +1,1776 @@
+{
+  "skibiratossauros_idle": {
+    "subtitle": "subtitles.skibiratossauros_idle",
+    "sounds": [
+      {
+        "name": "seu_lobatos:skibidi_toilet_skibidi_skibidi_skibidi_loop_sound_effect_long_mp3cut.net",
+        "stream": true
+      }
+    ]
+  },
+  "musica_profecia": {
+    "subtitle": "subtitles.musica_profecia",
+    "sounds": [
+      {
+        "name": "seu_lobatos:seu_lobatos_ira_voltar_bombando_1",
+        "stream": true
+      }
+    ]
+  },
+  "skibiratossauros": {
+    "subtitle": "subtitles.skibiratossauros",
+    "sounds": [
+      {
+        "name": "seu_lobatos:skibiratosauros",
+        "stream": true
+      }
+    ]
+  },
+  "skib": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:skibidizilla-queimou-tua-casa",
+        "stream": false
+      }
+    ]
+  },
+  "suga": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:kkk",
+        "stream": false
+      }
+    ]
+  },
+  "bitlifey": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:bitlife-sound-effect",
+        "stream": false
+      }
+    ]
+  },
+  "cash": {
+    "subtitle": "subtitles.cash",
+    "sounds": [
+      {
+        "name": "seu_lobatos:cash-register-_kashing__-sound-effect-_mp3cut.net_",
+        "stream": false
+      }
+    ]
+  },
+  "expancao": {
+    "subtitle": "subtitles.expancao",
+    "sounds": [
+      {
+        "name": "seu_lobatos:expancao",
+        "stream": true
+      }
+    ]
+  },
+  "patinhas_expancao": {
+    "subtitle": "subtitles.patinhas_expancao",
+    "sounds": [
+      {
+        "name": "seu_lobatos:patinhas_expancao",
+        "stream": false
+      }
+    ]
+  },
+  "q_q_e_isso": {
+    "subtitle": "subtitles.q_q_e_isso",
+    "sounds": [
+      {
+        "name": "seu_lobatos:arabines",
+        "stream": false
+      }
+    ]
+  },
+  "tigre-roar": {
+    "subtitle": "subtitles.tigre-roar",
+    "sounds": [
+      {
+        "name": "seu_lobatos:tigre-roar",
+        "stream": false
+      }
+    ]
+  },
+  "tigrinho-death": {
+    "subtitle": "subtitles.tigrinho-death",
+    "sounds": [
+      {
+        "name": "seu_lobatos:trigrinho_death",
+        "stream": false
+      }
+    ]
+  },
+  "som_do_tigrinho_sendo_malefico": {
+    "subtitle": "subtitles.som_do_tigrinho_sendo_malefico",
+    "sounds": [
+      {
+        "name": "seu_lobatos:lets-go-gamble-my-life-savings-away_-_memes-_funny-_mp3cut.net_",
+        "stream": false
+      }
+    ]
+  },
+  "musica_do_tigrinho": {
+    "subtitle": "subtitles.musica_do_tigrinho",
+    "sounds": [
+      {
+        "name": "seu_lobatos:tigrinho-malefico",
+        "stream": false
+      }
+    ]
+  },
+  "og_skibiratossauros": {
+    "subtitle": "subtitles.og_skibiratossauros",
+    "sounds": [
+      {
+        "name": "seu_lobatos:corra_do_skiratossauro_og",
+        "stream": false
+      }
+    ]
+  },
+  "canmanidle": {
+    "subtitle": "subtitles.canmanidle",
+    "sounds": [
+      {
+        "name": "seu_lobatos:the-rarest-rarest-block-in-minecraft.-_mp3cut.net_",
+        "stream": false
+      }
+    ]
+  },
+  "cammanhurt": {
+    "subtitle": "subtitles.cammanhurt",
+    "sounds": [
+      {
+        "name": "seu_lobatos:hurtanddeath",
+        "stream": false
+      }
+    ]
+  },
+  "canmantheme": {
+    "subtitle": "subtitles.canmantheme",
+    "sounds": [
+      {
+        "name": "seu_lobatos:pokemon_fire_red_and_leaf_green_-_lavender_town_music",
+        "stream": false
+      }
+    ]
+  },
+  "se_ferrou_tigrinho_kkkkkkkk": {
+    "subtitle": "subtitles.se_ferrou_tigrinho_kkkkkkkk",
+    "sounds": [
+      {
+        "name": "seu_lobatos:sound-effects-jackpot-_mp3cut.net_",
+        "stream": false
+      }
+    ]
+  },
+  "blacusflashus": {
+    "subtitle": "subtitles.blacusflashus",
+    "sounds": [
+      {
+        "name": "seu_lobatos:black-flash_sound_effect_jjs",
+        "stream": false
+      }
+    ]
+  },
+  "bullet": {
+    "subtitle": "subtitles.bullet",
+    "sounds": [
+      {
+        "name": "seu_lobatos:shotgunsoundeffect",
+        "stream": false
+      }
+    ]
+  },
+  "sniper200": {
+    "subtitle": "subtitles.sniper200",
+    "sounds": [
+      {
+        "name": "seu_lobatos:snipersoundeffect",
+        "stream": false
+      }
+    ]
+  },
+  "ar-15": {
+    "subtitle": "subtitles.ar-15",
+    "sounds": [
+      {
+        "name": "seu_lobatos:ar-15-sound-effect-_mp3cut.net_",
+        "stream": false
+      }
+    ]
+  },
+  "sitio_do_seu_lobatos_musica": {
+    "subtitle": "subtitles.sitio_do_seu_lobatos_musica",
+    "sounds": [
+      {
+        "name": "seu_lobatos:seu_lobatos_tinha_um_sitio",
+        "stream": false
+      }
+    ]
+  },
+  "witheeeeeer_musica": {
+    "subtitle": "subtitles.witheeeeeer_musica",
+    "sounds": [
+      {
+        "name": "seu_lobatos:witheeeeeeeeeeeeeer",
+        "stream": false
+      }
+    ]
+  },
+  "tatical_nuke": {
+    "subtitle": "subtitles.tatical_nuke",
+    "sounds": [
+      {
+        "name": "seu_lobatos:tactical-nuke-incoming-sound-effect-_mp3cut.net_",
+        "stream": false
+      }
+    ]
+  },
+  "sus": {
+    "subtitle": "subtitles.sus",
+    "sounds": [
+      {
+        "name": "seu_lobatos:sus",
+        "stream": false
+      }
+    ]
+  },
+  "among_us_death": {
+    "subtitle": "subtitles.among_us_death",
+    "sounds": [
+      {
+        "name": "seu_lobatos:among_us_death",
+        "stream": false
+      }
+    ]
+  },
+  "faz_o_l": {
+    "subtitle": "subtitles.faz_o_l",
+    "sounds": [
+      {
+        "name": "seu_lobatos:faz_o_l",
+        "stream": false
+      }
+    ]
+  },
+  "musica_do_olhar": {
+    "subtitle": "subtitles.musica_do_olhar",
+    "sounds": [
+      {
+        "name": "seu_lobatos:olhar_sugador_1",
+        "stream": false
+      }
+    ]
+  },
+  "skibiratossauros_analog_horror": {
+    "subtitle": "subtitles.skibiratossauros_analog_horror",
+    "sounds": [
+      {
+        "name": "seu_lobatos:skibiratossauros_call_ogg",
+        "stream": false
+      }
+    ]
+  },
+  "bruh": {
+    "subtitle": "subtitles.bruh",
+    "sounds": [
+      {
+        "name": "seu_lobatos:toque_de_celular_motorola_moto_g_rightone",
+        "stream": false
+      }
+    ]
+  },
+  "skibiratossaurosv2": {
+    "subtitle": "subtitles.skibiratossaurosv2",
+    "sounds": [
+      {
+        "name": "seu_lobatos:skibiratossaurosv2",
+        "stream": false
+      }
+    ]
+  },
+  "skibv2": {
+    "subtitle": "subtitles.skibv2",
+    "sounds": [
+      {
+        "name": "seu_lobatos:bbvvccv-vb",
+        "stream": false
+      }
+    ]
+  },
+  "squidward_sound": {
+    "subtitle": "subtitles.squidward_sound",
+    "sounds": [
+      {
+        "name": "seu_lobatos:squidward_sound",
+        "stream": false
+      }
+    ]
+  },
+  "mrbeast": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:2024-06-07_15-43-06_-_copia",
+        "stream": true
+      }
+    ]
+  },
+  "shhhhhhhhh": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:record_out_1",
+        "stream": true
+      }
+    ]
+  },
+  "sizzling": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:steak_sizzling_sound_effect",
+        "stream": false
+      }
+    ]
+  },
+  "onexonelegopiece": {
+    "subtitle": "subtitles.onexonelegopiece",
+    "sounds": [
+      {
+        "name": "seu_lobatos:bros_built_like_a_1x1_lego_piece_-_caseoh_lego_animation",
+        "stream": false
+      }
+    ]
+  },
+  "skibidizillasupercoolsong": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:skibidizilla_queimou_tua_casa_1",
+        "stream": false
+      }
+    ]
+  },
+  "skuibaduizauilaaa": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:skibidizilla-queimou-tua-casa-_1_",
+        "stream": false
+      }
+    ]
+  },
+  "seulobatosaprofecia": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:lobatos_1",
+        "stream": false
+      }
+    ]
+  },
+  "grelha": {
+    "subtitle": "subtitles.grelha",
+    "sounds": [
+      {
+        "name": "seu_lobatos:get_griddy_-_sound_effect",
+        "stream": false
+      }
+    ]
+  },
+  "backrooms": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:10-minutes-of-the-backrooms-light-buzzing-_mp3cut.net_",
+        "stream": false
+      }
+    ]
+  },
+  "burning_memory": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:the-caretaker-it_s-just-a-burning-memory-_2016_",
+        "stream": false
+      }
+    ]
+  },
+  "pistol_shooting": {
+    "subtitle": "subtitles.pistol_shooting",
+    "sounds": [
+      {
+        "name": "seu_lobatos:shooting",
+        "stream": false
+      }
+    ]
+  },
+  "gun_loading": {
+    "subtitle": "subtitles.gun_loading",
+    "sounds": [
+      {
+        "name": "seu_lobatos:gunshot-cocking",
+        "stream": false
+      }
+    ]
+  },
+  "burgers_in_the_back": {
+    "subtitle": "subtitles.burgers_in_the_back",
+    "sounds": [
+      {
+        "name": "seu_lobatos:burgers_in_the_back_ai_caseoh_cover",
+        "stream": false
+      }
+    ]
+  },
+  "franjas_musica": {
+    "subtitle": "subtitles.franjas_musica",
+    "sounds": [
+      {
+        "name": "seu_lobatos:franjinha-mafelico",
+        "stream": false
+      }
+    ]
+  },
+  "dust_music": {
+    "subtitle": "subtitles.dust_music",
+    "sounds": [
+      {
+        "name": "seu_lobatos:puro-po-_1_",
+        "stream": false
+      }
+    ]
+  },
+  "true_form": {
+    "subtitle": "subtitles.true_form",
+    "sounds": [
+      {
+        "name": "seu_lobatos:lobatos-awaken",
+        "stream": false
+      }
+    ]
+  },
+  "pegando_fogo_e_lazer": {
+    "subtitle": "subtitles.pegando_fogo_e_lazer",
+    "sounds": [
+      {
+        "name": "seu_lobatos:pegando_fogo_e_laser",
+        "stream": false
+      }
+    ]
+  },
+  "shotgun_load": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:shotgun-loading-not-complete",
+        "stream": false
+      }
+    ]
+  },
+  "shotgun-shoot-2": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:shotgun-shooting",
+        "stream": false
+      }
+    ]
+  },
+  "sniper_reload": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:sniper_reload",
+        "stream": false
+      }
+    ]
+  },
+  "musica_santuario": {
+    "subtitle": "subtitles.musica_santuario",
+    "sounds": [
+      {
+        "name": "seu_lobatos:malevolent-shrine-music",
+        "stream": false
+      }
+    ]
+  },
+  "eng_or_span": {
+    "subtitle": "subtitles.eng_or_span",
+    "sounds": [
+      {
+        "name": "seu_lobatos:english_or_spanish",
+        "stream": false
+      }
+    ]
+  },
+  "break_from_the_ads": {
+    "subtitle": "subtitles.break_from_the_ads",
+    "sounds": [
+      {
+        "name": "seu_lobatos:want-a-break-from-the-ads-_mp3cut.netogg",
+        "stream": false
+      }
+    ]
+  },
+  "mudar_de_modo_skibiditrix": {
+    "subtitle": "subtitles.mudar_de_modo_skibiditrix",
+    "sounds": [
+      {
+        "name": "seu_lobatos:mudar-de-alien-1",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:mudar-de-alien-2",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:mudar-de-alien-3",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:mudar-de-alien-4",
+        "stream": false
+      }
+    ]
+  },
+  "skibiditrix_transformar": {
+    "subtitle": "subtitles.skibiditrix_transformar",
+    "sounds": [
+      {
+        "name": "seu_lobatos:transform-_1_",
+        "stream": false
+      }
+    ]
+  },
+  "skibidtrix_destransformar": {
+    "subtitle": "subtitles.skibidtrix_destransformar",
+    "sounds": [
+      {
+        "name": "seu_lobatos:untransform",
+        "stream": false
+      }
+    ]
+  },
+  "caseoh_step": {
+    "subtitle": "subtitles.caseoh_step",
+    "sounds": [
+      {
+        "name": "seu_lobatos:rock-wall-smash-sound-effect-fixed-_mp3cut.net_",
+        "stream": false
+      }
+    ]
+  },
+  "camerabbb_musica": {
+    "subtitle": "subtitles.camerabbb_musica",
+    "sounds": [
+      {
+        "name": "seu_lobatos:camera_do_bbb_24_horas",
+        "stream": false
+      }
+    ]
+  },
+  "metal_pipe": {
+    "subtitle": "subtitles.metal_pipe",
+    "sounds": [
+      {
+        "name": "seu_lobatos:metal_pipe_falling_sound_effectloud",
+        "stream": false
+      }
+    ]
+  },
+  "epic_skibidi": {
+    "subtitle": "subtitles.epic_skibidi",
+    "sounds": [
+      {
+        "name": "seu_lobatos:skibidi_toilet___epic_orchestra_version",
+        "stream": false
+      }
+    ]
+  },
+  "skibratossaurous_hurt": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:t-rex_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "skibiratossauros_death": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:t_rex_death",
+        "stream": false
+      }
+    ]
+  },
+  "skibidizilla_hurt": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:skibidizilla_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "skibidizilla_death": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:skibidizilla_die",
+        "stream": false
+      }
+    ]
+  },
+  "nuclear_waste_ambient": {
+    "subtitle": "subtitles.nuclear_waste_ambient",
+    "sounds": [
+      {
+        "name": "seu_lobatos:spotted",
+        "stream": false
+      }
+    ]
+  },
+  "megafone_idle": {
+    "subtitle": "subtitles.megafone_idle",
+    "sounds": [
+      {
+        "name": "seu_lobatos:tripod_war_cry1",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:tripod_communicate",
+        "stream": false
+      }
+    ]
+  },
+  "bass_drop": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:bass-drop-sound-effect-_mp3cut.net_",
+        "stream": false
+      }
+    ]
+  },
+  "megafone_musica": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:megafone_music",
+        "stream": false
+      }
+    ]
+  },
+  "abm_idle": {
+    "subtitle": "subtitles.abm_idle",
+    "sounds": [
+      {
+        "name": "seu_lobatos:all",
+        "stream": false
+      }
+    ]
+  },
+  "boomnuclear": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:2024-07-26-19-38-09-_mp3cut.net_",
+        "stream": false
+      }
+    ]
+  },
+  "vsauce_idle": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:hey_vsauce_michael_here...",
+        "stream": false
+      }
+    ]
+  },
+  "virus_skibidizilla": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:mouse_thing",
+        "stream": false
+      }
+    ]
+  },
+  "skibiratozilla_music": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:skibiratozilla",
+        "stream": false
+      }
+    ]
+  },
+  "books_on_the_table_music": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:the-books-on-the-table-_1_",
+        "stream": false
+      }
+    ]
+  },
+  "shopee": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:shopee_sound_effect",
+        "stream": false
+      }
+    ]
+  },
+  "scary_larry_idle": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:scary_larry",
+        "stream": false
+      }
+    ]
+  },
+  "dbz_punch": {
+    "subtitle": "subtitles.dbz_punch",
+    "sounds": [
+      {
+        "name": "seu_lobatos:dragon-ball-z-punch-_-fight-sound-effect-pack-_-40-sounds_-_mp3cut.net_-_2_",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:dragon-ball-z-punch-_-fight-sound-effect-pack-_-40-sounds_-_mp3cut.net_-_1_",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:dragon-ball-z-punch-_-fight-sound-effect-pack-_-40-sounds_-_mp3cut.net_",
+        "stream": false
+      }
+    ]
+  },
+  "dbz_transform": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:ssj_transofmr_sounf_effect",
+        "stream": false
+      }
+    ]
+  },
+  "dbz_tp": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:goku_teleport",
+        "stream": false
+      }
+    ]
+  },
+  "hino_patinhal": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:hino_patinhal",
+        "stream": false
+      }
+    ]
+  },
+  "mecanizado": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:mecanizado-_1_",
+        "stream": false
+      }
+    ]
+  },
+  "mal": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:tristeza",
+        "stream": false
+      }
+    ]
+  },
+  "sensei_sound_effect": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:sensei-sound-effect",
+        "stream": false
+      }
+    ]
+  },
+  "sensei_counter_punch": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:counter_punch",
+        "stream": false
+      }
+    ]
+  },
+  "giggle_hurt": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:gigglecry2.mp3",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:gigglecry1.mp3",
+        "stream": false
+      }
+    ]
+  },
+  "giggle_death": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:gigglegrunt.mp3",
+        "stream": false
+      }
+    ]
+  },
+  "screech_idle": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:screechpsst",
+        "stream": false
+      }
+    ]
+  },
+  "screech_death": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:screechpego",
+        "stream": false
+      }
+    ]
+  },
+  "doors_floor_1_door_open": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:doors_door_opening",
+        "stream": false
+      }
+    ]
+  },
+  "grumble_idle": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:grumble_lagth",
+        "stream": false
+      }
+    ]
+  },
+  "doors_floor_2_door": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:ddsaasd-_mp3cut.net__1",
+        "stream": false
+      }
+    ]
+  },
+  "figure_step": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:figurefootstep.mp3",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:figurefootstep2.mp3",
+        "stream": false
+      }
+    ]
+  },
+  "figure_idle": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:figuregrowl1.mp3-_1__1",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:figuregrowlhigh.mp3_1",
+        "stream": false
+      }
+    ]
+  },
+  "figure_death": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:figuregrowl2.mp3",
+        "stream": false
+      }
+    ]
+  },
+  "seek_chase_floor_2": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:seek-chase-floor-2",
+        "stream": false
+      }
+    ]
+  },
+  "grumble_idle_v2": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:grumble_idle_1",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:grumble_idle_2",
+        "stream": false
+      }
+    ]
+  },
+  "grumble_death_v2": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:grumble_a",
+        "stream": false
+      }
+    ]
+  },
+  "giggle_idle": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:giggle_l2",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:giggle_l1",
+        "stream": false
+      }
+    ]
+  },
+  "giggle_hurt_v2": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:giggle_s2",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:giggle_s1",
+        "stream": false
+      }
+    ]
+  },
+  "rafael_lento": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:rafael-lento",
+        "stream": false
+      }
+    ]
+  },
+  "finale_undertale_ost_80": {
+    "subtitle": "subtitles.finale_undertale_ost_80",
+    "sounds": [
+      {
+        "name": "seu_lobatos:undertale-ost-080-finale",
+        "stream": false
+      }
+    ]
+  },
+  "undertale_slash": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:undertale-chara-slash-attack",
+        "stream": false
+      }
+    ]
+  },
+  "killstreak_genocide_phase": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:glitchtale-ost-true-love-_genocide-frisk_s-theme__metal-remix_",
+        "stream": false
+      }
+    ]
+  },
+  "lb_sans_2_spawn": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:undertale-last-breath-the-slaughter-continues-v2-_phase-2_2",
+        "stream": false
+      }
+    ]
+  },
+  "gaster_dissapear": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:undertale_sound_effect_-_gaster_fade",
+        "stream": false
+      }
+    ]
+  },
+  "charge_gun_undertale": {
+    "subtitle": "subtitles.charge_gun_undertale",
+    "sounds": [
+      {
+        "name": "seu_lobatos:charge_undertale",
+        "stream": false
+      }
+    ]
+  },
+  "shoot_undertale": {
+    "subtitle": "subtitles.shoot_undertale",
+    "sounds": [
+      {
+        "name": "seu_lobatos:shoot_undertale",
+        "stream": false
+      }
+    ]
+  },
+  "factory_working": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:undertale_ost_070_-_long_elevator",
+        "stream": false
+      }
+    ]
+  },
+  "revolver_fire": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:big_iron_fire",
+        "stream": false
+      }
+    ]
+  },
+  "roblox_angry_sound_effect": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:roblox-angry-sound-effect-_mp3cut.net_",
+        "stream": false
+      }
+    ]
+  },
+  "blitz_idle": {
+    "subtitle": "subtitles.blitz_idle",
+    "sounds": [
+      {
+        "name": "seu_lobatos:blitz_idle",
+        "stream": false
+      }
+    ]
+  },
+  "rush_idle": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:rush_idle",
+        "stream": false
+      }
+    ]
+  },
+  "skibidi": {
+    "subtitle": "subtitles.skibidi",
+    "sounds": [
+      {
+        "name": "seu_lobatos:skibidi",
+        "stream": false
+      }
+    ]
+  },
+  "skibidiv2": {
+    "subtitle": "subtitles.skibidiv2",
+    "sounds": [
+      {
+        "name": "seu_lobatos:skibidi-toilet-skibidi-skibidi-skibidi-loop-sound-effect-_long_-_mp3cut.net_",
+        "stream": false
+      }
+    ]
+  },
+  "infected_steve_hurt": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:infected_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "infected_steve_death": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:infectedhuman_death",
+        "stream": false
+      }
+    ]
+  },
+  "banishwork": {
+    "subtitle": "subtitles.banishwork",
+    "sounds": [
+      {
+        "name": "seu_lobatos:crucifixinaction.mp3",
+        "stream": false
+      }
+    ]
+  },
+  "banishfail": {
+    "subtitle": "subtitles.banishfail",
+    "sounds": [
+      {
+        "name": "seu_lobatos:crucifixfail.mp3",
+        "stream": false
+      }
+    ]
+  },
+  "vitamins": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:vitamins2",
+        "stream": false
+      }
+    ]
+  },
+  "banish_curios_sucess": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:curios_sucess",
+        "stream": false
+      }
+    ]
+  },
+  "banish_curios_fail": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:curios_fail",
+        "stream": false
+      }
+    ]
+  },
+  "mischiveios_sucess": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:mischevious_sucess",
+        "stream": false
+      }
+    ]
+  },
+  "mischevious_fail": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:mischevious_fail",
+        "stream": false
+      }
+    ]
+  },
+  "lighter_on": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:lighter_on",
+        "stream": false
+      }
+    ]
+  },
+  "lighter_off": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:lighter_off",
+        "stream": false
+      }
+    ]
+  },
+  "rush_idle_v2": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:rush_idle_3",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:rush_idle_2",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:rush_idle_1",
+        "stream": false
+      }
+    ]
+  },
+  "rush_kill": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:rushscare.mp3",
+        "stream": false
+      }
+    ]
+  },
+  "black_flash": {
+    "subtitle": "subtitles.black_flash",
+    "sounds": [
+      {
+        "name": "seu_lobatos:black_flash_1",
+        "stream": false
+      }
+    ]
+  },
+  "strong_black_flash": {
+    "subtitle": "subtitles.strong_black_flash",
+    "sounds": [
+      {
+        "name": "seu_lobatos:strong_black_flash",
+        "stream": false
+      }
+    ]
+  },
+  "charge_ce": {
+    "subtitle": "subtitles.charge_ce",
+    "sounds": [
+      {
+        "name": "seu_lobatos:charge_ce",
+        "stream": false
+      }
+    ]
+  },
+  "undertale_heal": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:undertale-sound-effect-heal-_mp3cut.net_",
+        "stream": false
+      }
+    ]
+  },
+  "porcus_boss": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:avm-remix-pigstep-but-only-orchestral-madness-part-is-played",
+        "stream": false
+      }
+    ]
+  },
+  "homerun1": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:home-run-bat-sound-clip",
+        "stream": false
+      }
+    ]
+  },
+  "homerun2": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:wii-sports----home-run-_greenscreen_",
+        "stream": false
+      }
+    ]
+  },
+  "albiononline": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:propaganda-de-albion-online",
+        "stream": false
+      }
+    ]
+  },
+  "baby_garg_roar": {
+    "subtitle": "subtitles.baby_garg_roar",
+    "sounds": [
+      {
+        "name": "seu_lobatos:baby-garg-roar",
+        "stream": false
+      }
+    ]
+  },
+  "garg_juv_idle": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:garg3",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:garg-roar2",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:garg-roar1",
+        "stream": false
+      }
+    ]
+  },
+  "garg_juv_idle2": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:garg-roar2",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:garg-roar1",
+        "stream": false
+      }
+    ]
+  },
+  "clebos_musica": {
+    "subtitle": "subtitles.clebos_musica",
+    "sounds": [
+      {
+        "name": "seu_lobatos:clebinho",
+        "stream": false
+      }
+    ]
+  },
+  "kj_awak": {
+    "subtitle": "subtitles.kj_awak",
+    "sounds": [
+      {
+        "name": "seu_lobatos:awakj",
+        "stream": false
+      }
+    ]
+  },
+  "flex_works": {
+    "subtitle": "subtitles.flex_works",
+    "sounds": [
+      {
+        "name": "seu_lobatos:flex_works",
+        "stream": false
+      }
+    ]
+  },
+  "gastamusic": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:o-que-gasta",
+        "stream": false
+      }
+    ]
+  },
+  "yourbestnighmare": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:ybn",
+        "stream": false
+      }
+    ]
+  },
+  "adult_garg1": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:adult_garg_roar1",
+        "stream": false
+      }
+    ]
+  },
+  "adult_garg_roar2": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:adult_garg_roar2",
+        "stream": false
+      }
+    ]
+  },
+  "adult_garg_idle": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:adult_garg_roar1",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:adult_garg_roar2",
+        "stream": false
+      }
+    ]
+  },
+  "mmn": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:mecha_mimosanormal",
+        "stream": false
+      }
+    ]
+  },
+  "mmd": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:mecha_mimosadamaged",
+        "stream": false
+      }
+    ]
+  },
+  "mmrd": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:mecha_mimosareallydamaged",
+        "stream": false
+      }
+    ]
+  },
+  "mimosa_die": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:mecha_mimosadie",
+        "stream": false
+      }
+    ]
+  },
+  "tiopatinhas": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:lobatos-_1_-_mp3cut.net_",
+        "stream": false
+      }
+    ]
+  },
+  "mm2knife": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:murder_mystery_2_knife_kill_sound_effect",
+        "stream": false
+      }
+    ]
+  },
+  "link": {
+    "subtitle": "subtitles.link",
+    "sounds": [
+      {
+        "name": "seu_lobatos:link",
+        "stream": false
+      }
+    ]
+  },
+  "redmax": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:redmax",
+        "stream": false
+      }
+    ]
+  },
+  "gojohonoredspawnsound": {
+    "subtitle": "subtitles.gojohonoredspawnsound",
+    "sounds": [
+      {
+        "name": "seu_lobatos:honoredgojospawnsound",
+        "stream": false
+      }
+    ]
+  },
+  "mahoragaadapt": {
+    "subtitle": "subtitles.mahoragaadapt",
+    "sounds": [
+      {
+        "name": "seu_lobatos:adapt",
+        "stream": false
+      }
+    ]
+  },
+  "omnilovania": {
+    "subtitle": "subtitles.omnilovania",
+    "sounds": [
+      {
+        "name": "seu_lobatos:omnilovania",
+        "stream": false
+      }
+    ]
+  },
+  "amigos": {
+    "subtitle": "subtitles.amigos",
+    "sounds": [
+      {
+        "name": "seu_lobatos:amigoso",
+        "stream": false
+      }
+    ]
+  },
+  "gritaum": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:gritaum",
+        "stream": false
+      }
+    ]
+  },
+  "unsheathe_sword": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:unsheathe",
+        "stream": false
+      }
+    ]
+  },
+  "drop_sword": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:drop_sword",
+        "stream": false
+      }
+    ]
+  },
+  "last_breath": {
+    "subtitle": "subtitles.last_breath",
+    "sounds": [
+      {
+        "name": "seu_lobatos:an_enigmatic_encounter",
+        "stream": false
+      }
+    ]
+  },
+  "subspace": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:an-enigmatic-encounter",
+        "stream": false
+      }
+    ]
+  },
+  "tertasidle": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:tertas3",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:tertas2",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:tertas1",
+        "stream": false
+      }
+    ]
+  },
+  "ghostfiredaggerstab": {
+    "subtitle": "subtitles.ghostfiredaggerstab",
+    "sounds": [
+      {
+        "name": "seu_lobatos:dagger_success",
+        "stream": false
+      }
+    ]
+  },
+  "casadomantdisco": {
+    "subtitle": "subtitles.casadomantdisco",
+    "sounds": [
+      {
+        "name": "seu_lobatos:casa-do-mant",
+        "stream": false
+      }
+    ]
+  },
+  "emo_music": {
+    "subtitle": "subtitles.emo_music",
+    "sounds": [
+      {
+        "name": "seu_lobatos:skillet_-_monster_official_video",
+        "stream": false
+      }
+    ]
+  },
+  "portal_gun": {
+    "subtitle": "subtitles.portal_gun",
+    "sounds": [
+      {
+        "name": "seu_lobatos:rick-and-morty-portal-gun-sound-effect-4",
+        "stream": false
+      }
+    ]
+  },
+  "ultrakill_parry": {
+    "subtitle": "subtitles.ultrakill_parry",
+    "sounds": [
+      {
+        "name": "seu_lobatos:ultrakill-parry-sound-effect-4",
+        "stream": false
+      }
+    ]
+  },
+  "parry_ultrakill_v2": {
+    "subtitle": "subtitles.parry_ultrakill_v2",
+    "sounds": [
+      {
+        "name": "seu_lobatos:parry-ultrakill",
+        "stream": false
+      }
+    ]
+  },
+  "earthmover_scream": {
+    "subtitle": "subtitles.earthmover_scream",
+    "sounds": [
+      {
+        "name": "seu_lobatos:1000-thr-the-earthmover",
+        "stream": false
+      }
+    ]
+  },
+  "war_without_reason": {
+    "subtitle": "subtitles.war_without_reason",
+    "sounds": [
+      {
+        "name": "seu_lobatos:heaven-pierce-her-war-without-reason-_ultrakill-7-4-theme_-4",
+        "stream": false
+      }
+    ]
+  },
+  "shotgunparry": {
+    "subtitle": "subtitles.shotgunparry",
+    "sounds": [
+      {
+        "name": "seu_lobatos:shotgunparry",
+        "stream": false
+      }
+    ]
+  },
+  "cointoss": {
+    "subtitle": "subtitles.cointoss",
+    "sounds": [
+      {
+        "name": "seu_lobatos:cointoss",
+        "stream": false
+      }
+    ]
+  },
+  "shotgunlobatal_fire": {
+    "subtitle": "subtitles.shotgunlobatal_fire",
+    "sounds": [
+      {
+        "name": "seu_lobatos:shotgunlobatalfire",
+        "stream": false
+      }
+    ]
+  },
+  "lobotomy": {
+    "subtitle": "subtitles.lobotomy",
+    "sounds": [
+      {
+        "name": "seu_lobatos:lobotomy-sound-effect-4",
+        "stream": false
+      }
+    ]
+  },
+  "skibiditrixmeunuopen": {
+    "subtitle": "subtitles.skibiditrixmeunuopen",
+    "sounds": [
+      {
+        "name": "seu_lobatos:adasdsadsadsa",
+        "stream": false
+      }
+    ]
+  },
+  "skibiditrixtansform2sf26g": {
+    "subtitle": "subtitles.skibiditrixtansform2sf26g",
+    "sounds": [
+      {
+        "name": "seu_lobatos:100-subs____-ben-10-omniverse-omnitrix-sounds-4-_mp3cut.net_-_1_",
+        "stream": false
+      }
+    ]
+  },
+  "edit_de_powerscaling": {
+    "subtitle": "subtitles.edit_de_powerscaling",
+    "sounds": [
+      {
+        "name": "seu_lobatos:edit",
+        "stream": false
+      }
+    ]
+  },
+  "dark_fountain_1": {
+    "subtitle": "subtitles.dark_fountain_1",
+    "sounds": [
+      {
+        "name": "seu_lobatos:df1",
+        "stream": false
+      }
+    ]
+  },
+  "dark_fountain_2": {
+    "subtitle": "subtitles.dark_fountain_2",
+    "sounds": [
+      {
+        "name": "seu_lobatos:df2",
+        "stream": false
+      }
+    ]
+  },
+  "bewilderbeastdefault": {
+    "subtitle": "subtitles.bewilderbeastdefault",
+    "sounds": [
+      {
+        "name": "seu_lobatos:beas3",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:beas2",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:beast1",
+        "stream": false
+      }
+    ]
+  },
+  "beasthurt": {
+    "subtitle": "subtitles.beasthurt",
+    "sounds": [
+      {
+        "name": "seu_lobatos:beasthurt",
+        "stream": false
+      }
+    ]
+  },
+  "jose_music": {
+    "sounds": [
+      {
+        "name": "seu_lobatos:jose-totoy",
+        "stream": false
+      }
+    ]
+  },
+  "enaldoidle": {
+    "subtitle": "subtitles.enaldoidle",
+    "sounds": [
+      {
+        "name": "seu_lobatos:nho",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:di",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:nal",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:e",
+        "stream": false
+      }
+    ]
+  },
+  "origemdisco": {
+    "subtitle": "subtitles.origemdisco",
+    "sounds": [
+      {
+        "name": "seu_lobatos:a-origem",
+        "stream": false
+      }
+    ]
+  },
+  "siren_head_idle": {
+    "subtitle": "subtitles.siren_head_idle",
+    "sounds": [
+      {
+        "name": "seu_lobatos:sirenhead2",
+        "stream": false
+      },
+      {
+        "name": "seu_lobatos:sirenhead1",
+        "stream": false
+      }
+    ]
+  },
+  "sirenheadspawn": {
+    "subtitle": "subtitles.sirenheadspawn",
+    "sounds": [
+      {
+        "name": "seu_lobatos:sirenheadspawn",
+        "stream": false
+      }
+    ]
+  },
+  "sirenheaddie": {
+    "subtitle": "subtitles.sirenheaddie",
+    "sounds": [
+      {
+        "name": "seu_lobatos:sirenheaddie",
+        "stream": false
+      }
+    ]
+  },
+  "estalinho": {
+    "subtitle": "subtitles.estalinho",
+    "sounds": [
+      {
+        "name": "seu_lobatos:estalinho1",
+        "stream": false
+      }
+    ]
+  },
+  "estalinhonuclear1": {
+    "subtitle": "subtitles.estalinhonuclear1",
+    "sounds": [
+      {
+        "name": "seu_lobatos:estalinhonuclear",
+        "stream": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "_fv": 79,
+  "_type": "function",
+  "definition": {
+    "code": "\n\n/* imports omitted */\n\npublic class DignoFuntion {\n\tpublic static void execute(Entity entity) {\n\t\tif (entity == null)\n\t\t\treturn;\n\t\t{\n\t\t\tboolean _setval = true;\n\t\t\tentity.getCapability(SeuLobatosModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {\n\t\t\t\tcapability.Is_worth_of_true_espada_lobatal = _setval;\n\t\t\t\tcapability.syncPlayerVariables(entity);\n\t\t\t});\n\t\t}\n\t}\n}",
+    "name": "digno_advancement_function",
+    "namespace": "mod"
+  }
+}

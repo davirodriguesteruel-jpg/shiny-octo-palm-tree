@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Antimatteria"
+      },
+      {
+        "value": "CUSTOM:Liquidoball"
+      },
+      {
+        "value": "Items.PORKCHOP"
+      },
+      {
+        "value": "CUSTOM:Bastaoextraleite"
+      },
+      {
+        "value": "CUSTOM:Coke"
+      },
+      {
+        "value": "CUSTOM:WaterbottleIP"
+      },
+      {
+        "value": "CUSTOM:FAZOL"
+      },
+      {
+        "value": "CUSTOM:Shotgun"
+      },
+      {
+        "value": "CUSTOM:Fantaskibiral"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Mataporcos"
+    },
+    "name": "mataporcosrecipe",
+    "namespace": "mod"
+  }
+}

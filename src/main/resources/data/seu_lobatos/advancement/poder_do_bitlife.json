@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:roundhouse_na_mandibula"
+    },
+    "title": {
+      "translate": "advancements.poder_do_bitlife.title"
+    },
+    "description": {
+      "translate": "advancements.poder_do_bitlife.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "poder_do_bitlife_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:roundhouse_na_mandibula"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    },
+    "poder_do_bitlife_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:comprimidor_de_cranios"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:enxada_lobatal_advancement"
+}

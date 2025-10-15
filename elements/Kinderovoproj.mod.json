@@ -1,0 +1,28 @@
+{
+  "_fv": 79,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": {
+      "value": "CUSTOM:Kinderovo"
+    },
+    "showParticles": false,
+    "actionSound": {
+      "value": "entity.arrow.shoot"
+    },
+    "igniteFire": false,
+    "disableGravity": false,
+    "power": 2.0,
+    "damage": 5.0,
+    "knockback": 5,
+    "entityModel": "Modelkinder_bazuka_proj",
+    "customModelTexture": "kinder_bazuka_proj.png",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5,
+    "onHitsBlock": {
+      "name": "KinderovoprojProjectileHitsAnything"
+    },
+    "onHitsEntity": {
+      "name": "KinderovoprojProjectileHitsAnything"
+    }
+  }
+}

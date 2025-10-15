@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Copperwire"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Battery"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Magnet"
+      },
+      {
+        "value": "CUSTOM:Magnet"
+      },
+      {
+        "value": "CUSTOM:Magnet"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:TresImasBateriaEFioDeCobreEntortado"
+    },
+    "name": "bateriafiodecobrerecipe",
+    "namespace": "mod"
+  }
+}

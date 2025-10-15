@@ -1,0 +1,86 @@
+{
+  "_fv": 79,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 423,
+    "height": 236,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "name": "button_seu_lobatos_true_form_summoner",
+          "text": "Seu Lobatos True Form Summoner",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "SLTTFSMDMG"
+          },
+          "width": 181,
+          "height": 20,
+          "x": 8,
+          "y": 10,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_seu_lobatos_summoner",
+          "text": "Seu Lobatos Summoner",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "SLSMDMG"
+          },
+          "width": 129,
+          "height": 20,
+          "x": 9,
+          "y": 38,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_kinder_bazuka",
+          "text": "Kinder Bazuka",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "MDMkinderbazukabutton"
+          },
+          "width": 93,
+          "height": 20,
+          "x": 9,
+          "y": 62,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_totem_da_shoppe",
+          "text": "Totem da Shoppe",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "MDMshoppetotem"
+          },
+          "width": 103,
+          "height": 20,
+          "x": 9,
+          "y": 84,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

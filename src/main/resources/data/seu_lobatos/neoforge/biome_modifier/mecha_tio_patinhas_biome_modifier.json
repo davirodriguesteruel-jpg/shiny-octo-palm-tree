@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "seu_lobatos:biome_patinhas",
+  "spawners": {
+    "type": "seu_lobatos:mecha_tio_patinhas",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

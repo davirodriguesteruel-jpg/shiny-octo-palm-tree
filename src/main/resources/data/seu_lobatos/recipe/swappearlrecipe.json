@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:ender_pearl",
+    "seu_lobatos:reversecard"
+  ],
+  "result": {
+    "id": "seu_lobatos:swappearl",
+    "count": 1
+  }
+}

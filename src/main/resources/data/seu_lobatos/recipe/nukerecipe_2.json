@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:superbonder",
+    "minecraft:string",
+    "seu_lobatos:fitacrepe",
+    "seu_lobatos:papelao",
+    "seu_lobatos:uranium",
+    "seu_lobatos:papelao",
+    "minecraft:paper",
+    "seu_lobatos:garrafacortada",
+    "minecraft:paper"
+  ],
+  "result": {
+    "id": "seu_lobatos:bombanucleardomanualdomundo",
+    "count": 1
+  }
+}

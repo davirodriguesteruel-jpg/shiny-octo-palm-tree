@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": "#minecraft:dirt"
+  },
+  "result": {
+    "id": "seu_lobatos:dirtslab",
+    "count": 1
+  }
+}

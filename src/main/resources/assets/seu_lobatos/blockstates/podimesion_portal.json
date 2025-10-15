@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "seu_lobatos:block/podimesion_portal_ew"
+    },
+    "axis=x": {
+      "model": "seu_lobatos:block/podimesion_portal_ns"
+    }
+  }
+}

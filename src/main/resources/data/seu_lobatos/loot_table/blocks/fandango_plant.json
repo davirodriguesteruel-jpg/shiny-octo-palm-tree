@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "seu_lobatos:blocks/fandango_plant",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "seu_lobatos:fandango",
+          "conditions": [
+            {
+              "block": "seu_lobatos:fandango_plant",
+              "condition": "minecraft:block_state_property",
+              "properties": {
+                "half": "lower"
+              }
+            }
+          ],
+          "functions": [
+            {
+              "count": 2,
+              "function": "minecraft:set_count"
+            },
+            {
+              "function": "minecraft:explosion_decay"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

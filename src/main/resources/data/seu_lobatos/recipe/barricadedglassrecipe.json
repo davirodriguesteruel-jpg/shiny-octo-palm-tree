@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass",
+    "minecraft:oak_planks"
+  ],
+  "result": {
+    "id": "seu_lobatos:barricadedglass",
+    "count": 1
+  }
+}

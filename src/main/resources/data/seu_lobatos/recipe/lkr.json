@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "seu_lobatos:templatelobatal",
+  "base": "seu_lobatos:skibidiumreinforcedknife",
+  "addition": "seu_lobatos:lobatalingot",
+  "result": {
+    "id": "seu_lobatos:lobatalknife"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "seu_lobatos:miliondollars",
+    "b": "seu_lobatos:billion_dollars"
+  },
+  "result": {
+    "id": "seu_lobatos:armaduracapitalista_chestplate",
+    "count": 1
+  }
+}

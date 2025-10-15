@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_fence_gate_wall_open",
+  "textures": {
+    "particle": "seu_lobatos:block/farmland_wood_planks",
+    "texture": "seu_lobatos:block/farmland_wood_planks"
+  },
+  "render_type": "solid"
+}

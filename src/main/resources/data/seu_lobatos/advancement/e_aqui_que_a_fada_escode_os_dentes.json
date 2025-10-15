@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:dente"
+    },
+    "title": {
+      "translate": "advancements.e_aqui_que_a_fada_escode_os_dentes.title"
+    },
+    "description": {
+      "translate": "advancements.e_aqui_que_a_fada_escode_os_dentes.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "e_aqui_que_a_fada_escode_os_dentes_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:dental_dimension"
+      }
+    }
+  },
+  "parent": "seu_lobatos:muito_resistente"
+}

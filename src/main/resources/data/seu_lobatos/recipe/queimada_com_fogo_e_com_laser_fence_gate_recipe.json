@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_fence_gate",
+  "category": "redstone",
+  "pattern": [
+    "aba",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:stick",
+    "b": "seu_lobatos:queimada_com_fogo_e_com_laser_planks"
+  },
+  "result": {
+    "id": "seu_lobatos:queimada_com_fogo_e_com_laser_fence_gate",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "seu_lobatos:fazenda_do_lobatos",
+  "features": "seu_lobatos:fandango_plant",
+  "step": "vegetal_decoration"
+}

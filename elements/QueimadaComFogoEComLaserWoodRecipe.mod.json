@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "bark",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:QueimadaComFogoEComLaserLog"
+      },
+      {
+        "value": "CUSTOM:QueimadaComFogoEComLaserLog"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:QueimadaComFogoEComLaserLog"
+      },
+      {
+        "value": "CUSTOM:QueimadaComFogoEComLaserLog"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:QueimadaComFogoEComLaserWood"
+    },
+    "name": "queimada_com_fogo_e_com_laser_wood_recipe",
+    "namespace": "mod"
+  }
+}

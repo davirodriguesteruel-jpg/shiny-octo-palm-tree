@@ -1,0 +1,16 @@
+{
+  "_fv": 79,
+  "_type": "villagerprofession",
+  "definition": {
+    "displayName": "Mdonalds worker",
+    "pointOfInterest": {
+      "value": "CUSTOM:Grelhablock"
+    },
+    "actionSound": {
+      "value": "CUSTOM:sizzling"
+    },
+    "hat": "None",
+    "professionTextureFile": "mcdonaldsworker.png",
+    "zombifiedProfessionTextureFile": "mcdonaldsworker.png"
+  }
+}

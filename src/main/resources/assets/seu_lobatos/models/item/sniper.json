@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/sniper",
+  "textures": {
+    "11": "seu_lobatos:block/sniper_texture",
+    "particle": "seu_lobatos:item/image-removebg-preview_17"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "def",
+    "ghi"
+  ],
+  "key": {
+    "a": "seu_lobatos:espadacapitalistafrangus",
+    "b": "seu_lobatos:blazemace",
+    "c": "seu_lobatos:thermoppenhimer",
+    "d": "seu_lobatos:quantumsword",
+    "e": "seu_lobatos:totemdoseulobatos",
+    "f": "seu_lobatos:quantum_p_ctracking",
+    "g": "seu_lobatos:espada_do_capitalismo",
+    "h": "seu_lobatos:blocolobatal",
+    "i": "seu_lobatos:espada_lobatal"
+  },
+  "result": {
+    "id": "seu_lobatos:livramentoapocaliptico",
+    "count": 1
+  }
+}

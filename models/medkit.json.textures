@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "medkit"
+      },
+      "name": "default"
+    },
+    "reverse": {
+      "map": {
+        "0": "reversemedkit"
+      },
+      "name": "reverse"
+    }
+  }
+}

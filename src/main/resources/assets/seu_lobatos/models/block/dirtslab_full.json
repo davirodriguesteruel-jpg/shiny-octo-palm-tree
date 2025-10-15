@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "seu_lobatos:block/dirt",
+    "bottom": "seu_lobatos:block/dirt",
+    "top": "seu_lobatos:block/dirt",
+    "side": "seu_lobatos:block/dirt"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "minecraft:glass",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "seu_lobatos:glasssword",
+    "count": 1
+  }
+}

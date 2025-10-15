@@ -1,0 +1,57 @@
+{
+  "_fv": 79,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Sword",
+    "renderType": 1,
+    "blockingRenderType": 0,
+    "texture": "espada_lobatal_supercharged",
+    "customModelName": "final_espada_lobatal:default",
+    "blockingModelName": "Normal blocking",
+    "name": "§4§lEspada Lobatal, A Eterna Destruidora de Multiversos",
+    "specialInformation": {
+      "fixedValue": [
+        "",
+        "§lRight Click:§r Projetéis Lobatais",
+        "§lShift-Right Click:§r Raios Lobatais",
+        "§lK§r: Stun",
+        "§lO§r: Clones Lobatais",
+        "§lI§r: Oppenhimer aérea",
+        "§lU§r: Explosão Nuclear Lobatal",
+        "§lM§r: Franjinha",
+        "§lL§r: FAZ O L SUPREMACIA"
+      ]
+    },
+    "creativeTabs": [
+      {
+        "value": "CUSTOM:WeaponsSeuLobatos"
+      },
+      {
+        "value": "CUSTOM:Story"
+      }
+    ],
+    "efficiency": 1000.0,
+    "attackSpeed": 100.0,
+    "enchantability": 1,
+    "damageVsEntity": 100000.0,
+    "usageCount": 0,
+    "glowCondition": {
+      "fixedValue": true
+    },
+    "repairItems": [],
+    "immuneToFire": true,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onRightClickedInAir": {
+      "name": "TrueespadalobatalRightclicked"
+    },
+    "onEntityHitWith": {
+      "name": "TrueespadalobatalLivingEntityIsHitWithTool"
+    },
+    "onItemInInventoryTick": {
+      "name": "TrueespadalobatalToolInInventoryTick"
+    }
+  }
+}

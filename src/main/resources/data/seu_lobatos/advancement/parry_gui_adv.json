@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:parry_item"
+    },
+    "title": {
+      "translate": "advancements.parry_gui_adv.title"
+    },
+    "description": {
+      "translate": "advancements.parry_gui_adv.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "parry_gui_adv_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:parry_adv"
+}

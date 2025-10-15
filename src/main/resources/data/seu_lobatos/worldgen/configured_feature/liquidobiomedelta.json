@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:delta_feature",
+  "config": {
+    "contents": {
+      "Name": "seu_lobatos:liquido_radiotivo_e_irradiado"
+    },
+    "rim": {
+      "Name": "seu_lobatos:skibidi_grass"
+    },
+    "size": {
+      "type": "uniform",
+      "min_inclusive": 3,
+      "max_inclusive": 7
+    },
+    "rim_size": {
+      "type": "uniform",
+      "min_inclusive": 0,
+      "max_inclusive": 2
+    }
+  }
+}

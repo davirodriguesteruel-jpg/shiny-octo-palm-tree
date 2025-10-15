@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/tubos_do_franjas",
+  "textures": {
+    "all": "seu_lobatos:block/tubos_texture",
+    "particle": "seu_lobatos:block/tubos_texture",
+    "7": "seu_lobatos:block/tubos_texture"
+  },
+  "render_type": "cutout_mipped"
+}

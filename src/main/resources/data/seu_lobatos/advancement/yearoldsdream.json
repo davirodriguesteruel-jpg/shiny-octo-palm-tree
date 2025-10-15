@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:toilet_armor_chestplate"
+    },
+    "title": {
+      "translate": "advancements.yearoldsdream.title"
+    },
+    "description": {
+      "translate": "advancements.yearoldsdream.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "yearoldsdream_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:skibidi_dimension"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 1000
+  },
+  "parent": "seu_lobatos:it_came_from_the_toilet"
+}

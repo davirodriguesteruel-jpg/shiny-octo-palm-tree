@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/wooden_bat",
+  "textures": {
+    "0": "seu_lobatos:block/wooden_bat",
+    "particle": "seu_lobatos:item/plank"
+  }
+}

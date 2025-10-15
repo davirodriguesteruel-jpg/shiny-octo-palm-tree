@@ -1,0 +1,89 @@
+{
+  "_fv": 79,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 248,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "label",
+        "data": {
+          "name": "label_voce_esta_devendo_10_dolares_par",
+          "text": {
+            "fixedValue": "Voce esta devendo 100 Dolares para o Governo!"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 97,
+          "y": 50,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_voce_ira_pagar",
+          "text": {
+            "fixedValue": "Voce ira pagar?!"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 175,
+          "y": 64,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_sim",
+          "text": "Sim",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "SimButtonClicked"
+          },
+          "width": 40,
+          "height": 20,
+          "x": 139,
+          "y": 133,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_nao",
+          "text": "Nao",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "NaoButtonClicked"
+          },
+          "width": 40,
+          "height": 20,
+          "x": 259,
+          "y": 133,
+          "locked": false
+        }
+      }
+    ],
+    "onClosed": {
+      "name": "PagarThisGUIIsClosed"
+    },
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

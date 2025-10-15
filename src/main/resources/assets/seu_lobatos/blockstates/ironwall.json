@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "seu_lobatos:block/ironwall"
+    },
+    "facing=east": {
+      "model": "seu_lobatos:block/ironwall",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "seu_lobatos:block/ironwall",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "seu_lobatos:block/ironwall",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "seu_lobatos:block/ironwall",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "seu_lobatos:block/ironwall",
+      "x": 90
+    }
+  }
+}

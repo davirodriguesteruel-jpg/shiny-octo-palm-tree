@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/sniper_no_scope",
+  "textures": {
+    "12": "seu_lobatos:block/sniper_no_scope_texture",
+    "particle": "seu_lobatos:item/gargitem"
+  }
+}

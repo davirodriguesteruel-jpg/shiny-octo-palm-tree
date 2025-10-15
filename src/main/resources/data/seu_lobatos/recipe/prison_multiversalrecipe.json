@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "def",
+    "ghi"
+  ],
+  "key": {
+    "a": "seu_lobatos:enxada_lobatal",
+    "b": "seu_lobatos:lobatalpickaxe",
+    "c": "seu_lobatos:fantalobat",
+    "d": "seu_lobatos:livramentoapocaliptico",
+    "e": "seu_lobatos:sealing_prison",
+    "f": "seu_lobatos:espada_lobatal",
+    "g": "seu_lobatos:lobatalarmor_chestplate",
+    "h": "seu_lobatos:blocolobatal",
+    "i": "seu_lobatos:macalobatal"
+  },
+  "result": {
+    "id": "seu_lobatos:multiversalprison",
+    "count": 1
+  }
+}

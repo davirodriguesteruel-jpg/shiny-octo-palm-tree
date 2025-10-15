@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "seu_lobatos:a_profecia_item",
+  "base": "seu_lobatos:espadalobatalsupercarregada",
+  "addition": "seu_lobatos:essensia_lobatal",
+  "result": {
+    "id": "seu_lobatos:trueespadalobatal"
+  }
+}

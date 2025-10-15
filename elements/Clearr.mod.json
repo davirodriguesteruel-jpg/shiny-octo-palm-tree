@@ -1,0 +1,22 @@
+{
+  "_fv": 79,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Potion of Clear",
+    "splashName": "Splash Potion of Clear",
+    "lingeringName": "Lingering Potion of Clear",
+    "arrowName": "Arrow of Clear",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Clear"
+        },
+        "duration": 40,
+        "infinite": false,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

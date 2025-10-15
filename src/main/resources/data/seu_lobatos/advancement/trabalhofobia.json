@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:job_application"
+    },
+    "title": {
+      "translate": "advancements.trabalhofobia.title"
+    },
+    "description": {
+      "translate": "advancements.trabalhofobia.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "trabalhofobia_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:job_application"
+            ],
+            "count": {
+              "min": 1,
+              "max": 128
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:vaitrabalha"
+}

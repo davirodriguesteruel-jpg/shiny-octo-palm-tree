@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/pedra_sugadora",
+    "up": "seu_lobatos:block/grama_sugadora_top",
+    "north": "seu_lobatos:block/grama_sugadora_side",
+    "east": "seu_lobatos:block/grama_sugadora_side",
+    "south": "seu_lobatos:block/grama_sugadora_side",
+    "west": "seu_lobatos:block/grama_sugadora_side",
+    "particle": "seu_lobatos:block/pedra_sugadora"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,31 @@
+{
+  "_fv": 79,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": {
+      "value": "CUSTOM:SkibidiZillaLazer"
+    },
+    "showParticles": false,
+    "actionSound": {
+      "value": "entity.arrow.shoot"
+    },
+    "igniteFire": true,
+    "disableGravity": false,
+    "power": 2.0,
+    "damage": 50.0,
+    "knockback": 1,
+    "entityModel": "ModelLazer",
+    "customModelTexture": "lazerred.png",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5,
+    "onHitsBlock": {
+      "name": "LazerProjectileHitsBlock"
+    },
+    "onHitsPlayer": {
+      "name": "LazerProjectileHitsLivingEntity"
+    },
+    "onHitsEntity": {
+      "name": "LazerProjectileHitsLivingEntity"
+    }
+  }
+}

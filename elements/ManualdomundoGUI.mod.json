@@ -1,0 +1,70 @@
+{
+  "_fv": 79,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 423,
+    "height": 236,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "label",
+        "data": {
+          "name": "label_manual_do_mundo",
+          "text": {
+            "fixedValue": "Manual do Mundo"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 183,
+          "y": 8,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_summoners_e_rituais",
+          "text": "Summoners e \"rituais\"",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "SERMDM"
+          },
+          "width": 134,
+          "height": 20,
+          "x": 10,
+          "y": 22,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_crafts_caseiros",
+          "text": "Crafts Caseiros",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "CCMDMBP"
+          },
+          "width": 103,
+          "height": 20,
+          "x": 167,
+          "y": 22,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

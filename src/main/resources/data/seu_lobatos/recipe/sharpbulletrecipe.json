@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:sniperround",
+    "minecraft:iron_nugget"
+  ],
+  "result": {
+    "id": "seu_lobatos:sharpbullet",
+    "count": 1
+  }
+}

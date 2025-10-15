@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/table",
+  "textures": {
+    "all": "seu_lobatos:block/table_texture",
+    "particle": "seu_lobatos:block/table_texture",
+    "2": "seu_lobatos:block/table_texture"
+  },
+  "render_type": "solid"
+}

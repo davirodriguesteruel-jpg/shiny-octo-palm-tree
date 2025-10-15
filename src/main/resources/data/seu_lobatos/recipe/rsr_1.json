@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:netherite_upgrade_smithing_template",
+  "base": "seu_lobatos:sacola_helmet",
+  "addition": "seu_lobatos:lobatalingot",
+  "result": {
+    "id": "seu_lobatos:upgradedsacola_helmet"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:ironknife",
+    "seu_lobatos:questionmark"
+  ],
+  "result": {
+    "id": "seu_lobatos:surprise_attack",
+    "count": 1
+  }
+}

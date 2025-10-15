@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:jeremias_a_laranja"
+    },
+    "title": {
+      "translate": "advancements.comer_jeremias_adv.title"
+    },
+    "description": {
+      "translate": "advancements.comer_jeremias_adv.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "comer_jeremias_adv_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

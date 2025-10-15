@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:flordolorenzoblock"
+  ],
+  "result": {
+    "id": "seu_lobatos:flordolorenzoitem",
+    "count": 9
+  }
+}

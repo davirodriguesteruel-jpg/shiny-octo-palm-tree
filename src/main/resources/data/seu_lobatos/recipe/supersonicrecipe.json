@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "def",
+    "ghi"
+  ],
+  "key": {
+    "a": "minecraft:iron_ingot",
+    "b": "minecraft:copper_ingot",
+    "c": "seu_lobatos:steelingot",
+    "d": "minecraft:gold_ingot",
+    "e": "seu_lobatos:sonic",
+    "f": "minecraft:diamond",
+    "g": "seu_lobatos:ruby",
+    "h": "minecraft:emerald",
+    "i": "minecraft:redstone"
+  },
+  "result": {
+    "id": "seu_lobatos:super_sonic",
+    "count": 1
+  }
+}

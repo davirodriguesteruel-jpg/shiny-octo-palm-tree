@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    " bc",
+    "aaa"
+  ],
+  "key": {
+    "a": "seu_lobatos:steelingot",
+    "b": "seu_lobatos:villagerpreso",
+    "c": "minecraft:tnt"
+  },
+  "result": {
+    "id": "seu_lobatos:villagerlauncher",
+    "count": 1
+  }
+}

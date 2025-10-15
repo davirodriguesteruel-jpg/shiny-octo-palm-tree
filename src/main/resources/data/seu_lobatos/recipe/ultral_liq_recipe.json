@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "def",
+    "ghi"
+  ],
+  "key": {
+    "a": "seu_lobatos:mataporcos",
+    "b": "seu_lobatos:liquidoestranho",
+    "c": "seu_lobatos:dente_jose_totoy",
+    "d": "seu_lobatos:uranium",
+    "e": "seu_lobatos:larva_item",
+    "f": "seu_lobatos:liquidoball",
+    "g": "seu_lobatos:liquido_supertoxico_bucket",
+    "h": "seu_lobatos:superliquidoball",
+    "i": "seu_lobatos:liquido_radiotivo_e_irradiado_bucket"
+  },
+  "result": {
+    "id": "seu_lobatos:liquido_ultra_toxico_bucket",
+    "count": 1
+  }
+}

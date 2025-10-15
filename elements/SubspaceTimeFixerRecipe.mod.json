@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:TimeFragment"
+      },
+      {
+        "value": "CUSTOM:Universe"
+      },
+      {
+        "value": "CUSTOM:TimeFragment"
+      },
+      {
+        "value": "CUSTOM:Universe"
+      },
+      {
+        "value": "Items.CLOCK"
+      },
+      {
+        "value": "CUSTOM:Universe"
+      },
+      {
+        "value": "CUSTOM:TimeFragment"
+      },
+      {
+        "value": "CUSTOM:Particulalobatal"
+      },
+      {
+        "value": "CUSTOM:TimeFragment"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:SubspaceTimeFixer"
+    },
+    "name": "subspace_time_fixer_recipe",
+    "namespace": "mod"
+  }
+}

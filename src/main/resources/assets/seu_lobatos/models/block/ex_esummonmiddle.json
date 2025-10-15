@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/exesummon2",
+  "textures": {
+    "all": "seu_lobatos:block/exefileiconmine",
+    "particle": "seu_lobatos:block/exefileiconmine",
+    "1": "seu_lobatos:block/exefileiconmine"
+  },
+  "render_type": "cutout_mipped"
+}

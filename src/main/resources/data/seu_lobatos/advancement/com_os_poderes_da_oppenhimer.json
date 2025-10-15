@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:oppenhimeraerea"
+    },
+    "title": {
+      "translate": "advancements.com_os_poderes_da_oppenhimer.title"
+    },
+    "description": {
+      "translate": "advancements.com_os_poderes_da_oppenhimer.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "com_os_poderes_da_oppenhimer_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

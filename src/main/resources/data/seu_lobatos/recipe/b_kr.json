@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba"
+  ],
+  "key": {
+    "a": "seu_lobatos:void_essence",
+    "b": "#seu_lobatos:knife"
+  },
+  "result": {
+    "id": "seu_lobatos:black_knife",
+    "count": 1
+  }
+}

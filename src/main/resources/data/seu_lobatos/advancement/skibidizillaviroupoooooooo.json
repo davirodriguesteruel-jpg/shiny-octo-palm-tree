@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:extintor_de_incendio"
+    },
+    "title": {
+      "translate": "advancements.skibidizillaviroupoooooooo.title"
+    },
+    "description": {
+      "translate": "advancements.skibidizillaviroupoooooooo.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "skibidizillaviroupoooooooo_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:it_came_from_the_toilet"
+}

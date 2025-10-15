@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "seu_lobatos:bioma_dental",
+  "spawners": {
+    "type": "seu_lobatos:jose_totoy",
+    "weight": 20,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

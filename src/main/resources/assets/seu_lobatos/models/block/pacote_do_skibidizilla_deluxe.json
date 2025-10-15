@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/skibidizilla_pack_deluxe_top",
+    "up": "seu_lobatos:block/skibidizilla_pack_deluxe_top",
+    "north": "seu_lobatos:block/skibidizilla_pack_deluxe_side",
+    "east": "seu_lobatos:block/skibidizilla_pack_deluxe_side",
+    "south": "seu_lobatos:block/skibidizilla_pack_deluxe_side",
+    "west": "seu_lobatos:block/skibidizilla_pack_deluxe_side",
+    "particle": "seu_lobatos:block/skibidizilla_pack_deluxe_top"
+  },
+  "render_type": "solid"
+}

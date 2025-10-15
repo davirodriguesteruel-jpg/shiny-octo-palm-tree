@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "bdb",
+    "ebf"
+  ],
+  "key": {
+    "a": "minecraft:emerald",
+    "b": "seu_lobatos:time_fragment",
+    "c": "minecraft:netherite_ingot",
+    "d": "minecraft:clock",
+    "e": "minecraft:gold_ingot",
+    "f": "minecraft:diamond"
+  },
+  "result": {
+    "id": "seu_lobatos:time_stop_clock_temp",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "seu_lobatos:block/skibidium_ore_new",
+    "particle": "seu_lobatos:block/skibidium_ore_new"
+  },
+  "render_type": "solid"
+}

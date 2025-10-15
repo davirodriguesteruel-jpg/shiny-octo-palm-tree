@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/waste_drum_bottom",
+    "up": "seu_lobatos:block/waste_drum_top",
+    "north": "seu_lobatos:block/waste_drum",
+    "east": "seu_lobatos:block/waste_drum",
+    "south": "seu_lobatos:block/waste_drum",
+    "west": "seu_lobatos:block/waste_drum",
+    "particle": "seu_lobatos:block/waste_drum_bottom"
+  },
+  "render_type": "solid"
+}

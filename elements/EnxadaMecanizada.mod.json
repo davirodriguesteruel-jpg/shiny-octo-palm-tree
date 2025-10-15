@@ -1,0 +1,45 @@
+{
+  "_fv": 79,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Hoe",
+    "renderType": 0,
+    "blockingRenderType": 0,
+    "texture": "enxada_lobatal_mecanizada",
+    "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
+    "name": "Enxada Mecanizada",
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "creativeTabs": [
+      {
+        "value": "CUSTOM:ToolsSeuLobatos"
+      }
+    ],
+    "efficiency": 2000.0,
+    "attackSpeed": 7.0,
+    "enchantability": 200,
+    "damageVsEntity": 500.0,
+    "usageCount": 0,
+    "glowCondition": {
+      "fixedValue": true
+    },
+    "repairItems": [
+      {
+        "value": "CUSTOM:Lobatalingot"
+      }
+    ],
+    "immuneToFire": true,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onRightClickedInAir": {
+      "name": "EnxadaLobatalRightclicked"
+    },
+    "onRightClickedOnBlock": {
+      "name": "EnxadaMecanizadaRightclickedOnBlock"
+    }
+  }
+}

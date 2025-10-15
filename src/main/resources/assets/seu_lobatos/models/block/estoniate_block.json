@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "seu_lobatos:block/estoniate_ore_block",
+    "particle": "seu_lobatos:block/estoniate_ore_block"
+  },
+  "render_type": "solid"
+}

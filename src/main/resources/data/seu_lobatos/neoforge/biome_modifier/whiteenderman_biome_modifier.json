@@ -1,0 +1,18 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "seu_lobatos:estoniasnowy",
+    "snowy_slopes",
+    "snowy_beach",
+    "snowy_plains",
+    "snowy_taiga",
+    "frozen_peaks",
+    "ice_spikes"
+  ],
+  "spawners": {
+    "type": "seu_lobatos:whiteenderman",
+    "weight": 10,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}

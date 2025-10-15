@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "R",
+    "keyBindingName": "fake reload key",
+    "keyBindingCategoryKey": "misc",
+    "onKeyPressed": {
+      "name": "PistolrealoadOnKeyPressed"
+    }
+  }
+}

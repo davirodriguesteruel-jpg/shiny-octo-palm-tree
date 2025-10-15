@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "seu_lobatos:bioma_sugador",
+  "features": "seu_lobatos:deltas_do_bioma_sugador",
+  "step": "surface_structures"
+}

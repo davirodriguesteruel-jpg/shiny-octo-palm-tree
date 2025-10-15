@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:seulobatoscontido"
+    },
+    "title": {
+      "translate": "advancements.selaradv.title"
+    },
+    "description": {
+      "translate": "advancements.selaradv.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "selaradv_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:o_terceiro_apocalipse_lobatal"
+}

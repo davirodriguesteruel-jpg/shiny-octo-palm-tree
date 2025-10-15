@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#minecraft:logs",
+    "#seu_lobatos:knife"
+  ],
+  "result": {
+    "id": "seu_lobatos:borracha",
+    "count": 1
+  }
+}

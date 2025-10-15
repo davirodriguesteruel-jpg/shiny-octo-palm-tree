@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Farmlandingot"
+      },
+      {
+        "value": "Blocks.DIRT"
+      },
+      {
+        "value": "CUSTOM:Farmlandingot"
+      },
+      {
+        "value": "CUSTOM:Farmlandingot"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Farmlandingot"
+      },
+      {
+        "value": "CUSTOM:Farmlandingot"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Farmlandingot"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Farmlandarmor.legs"
+    },
+    "name": "farmlandarmorrecipe_3",
+    "namespace": "mod"
+  }
+}

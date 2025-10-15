@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "seu_lobatos:nuclearwaste",
+  "features": "seu_lobatos:uraniumore",
+  "step": "underground_ores"
+}

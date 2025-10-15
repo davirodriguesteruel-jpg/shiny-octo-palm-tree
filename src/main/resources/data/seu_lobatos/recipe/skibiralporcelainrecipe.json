@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:skibidi_dimension",
+    "seu_lobatos:porcelain_block"
+  ],
+  "result": {
+    "id": "seu_lobatos:skibiralporcelainblock",
+    "count": 1
+  }
+}

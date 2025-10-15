@@ -1,0 +1,61 @@
+{
+  "_fv": 79,
+  "_type": "fluid",
+  "definition": {
+    "name": "Liquido Super toxico, ultra irradiado, muito corrosivo, bem musgoso bastante viscoso e ultra-resistente",
+    "bucketName": "Balde de Liquido Super toxico, ultra irradiado, muito corrosivo, bem musgoso bastante viscoso e ultra-resistente",
+    "textureStill": "super_toxico",
+    "textureFlowing": "liquido2_flow",
+    "textureRenderOverlay": "",
+    "hasFog": false,
+    "fogStartDistance": {
+      "fixedValue": 0.0
+    },
+    "fogEndDistance": {
+      "fixedValue": 48.0
+    },
+    "tintType": "No tint",
+    "canMultiply": true,
+    "flowRate": 5,
+    "levelDecrease": 1,
+    "slopeFindDistance": 4,
+    "spawnParticles": true,
+    "dripParticle": {
+      "value": "CLOUD"
+    },
+    "flowStrength": 1.0,
+    "luminosity": 100,
+    "density": 15000,
+    "viscosity": 1500,
+    "temperature": 100000,
+    "type": "LAVA",
+    "generateBucket": true,
+    "textureBucket": "supertoxico",
+    "creativeTabs": [
+      {
+        "value": "CUSTOM:ItemsSeuLobatos"
+      }
+    ],
+    "emptySound": {
+      "value": "entity.wither.death"
+    },
+    "rarity": "EPIC",
+    "specialInformation": {
+      "fixedValue": [
+        "Isso e muito muito malefico!!!!"
+      ]
+    },
+    "resistance": 1200.0,
+    "luminance": 0,
+    "lightOpacity": 1,
+    "emissiveRendering": true,
+    "tickRate": 0,
+    "ignitedByLava": false,
+    "flammability": 0,
+    "fireSpreadSpeed": 0,
+    "colorOnMap": "DEFAULT",
+    "onEntityCollides": {
+      "name": "LiquidoSupertoxicoMobplayerCollidesBlock"
+    }
+  }
+}

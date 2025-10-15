@@ -1,0 +1,8 @@
+{
+  "parent": "block/button_inventory",
+  "textures": {
+    "particle": "seu_lobatos:block/oak_planks_burnt",
+    "texture": "seu_lobatos:block/oak_planks_burnt"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:trueespadalobatal"
+    },
+    "title": {
+      "translate": "advancements.acefalo_superior.title"
+    },
+    "description": {
+      "translate": "advancements.acefalo_superior.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "acefalo_superior_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:maluco"
+}

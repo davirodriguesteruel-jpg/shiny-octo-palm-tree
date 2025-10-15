@@ -1,0 +1,42 @@
+{
+  "_fv": 79,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Sword",
+    "renderType": 0,
+    "blockingRenderType": 0,
+    "texture": "nuclear_sword_franjas",
+    "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
+    "name": "Espada §aNuclear §rdo franjinha",
+    "specialInformation": {
+      "fixedValue": [
+        "Essa espada tem o poder suficiente para rivalizar a espada lobatal"
+      ]
+    },
+    "creativeTabs": [],
+    "efficiency": 4.0,
+    "attackSpeed": 1.8,
+    "enchantability": 1,
+    "damageVsEntity": 100000.0,
+    "usageCount": 100000,
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "repairItems": [],
+    "immuneToFire": true,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onRightClickedInAir": {
+      "name": "NuclearswordfranjasRightclicked"
+    },
+    "onRightClickedOnBlock": {
+      "name": "EspadadofranjinhamodosuperliquidoRightclickedOnBlock"
+    },
+    "onEntityHitWith": {
+      "name": "NuclearswordfranjasLivingEntityIsHitWithTool"
+    }
+  }
+}

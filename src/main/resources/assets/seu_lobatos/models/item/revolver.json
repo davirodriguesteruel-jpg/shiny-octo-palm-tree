@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/revolver",
+  "textures": {
+    "0": "seu_lobatos:block/revolver",
+    "particle": "seu_lobatos:item/medkit"
+  }
+}

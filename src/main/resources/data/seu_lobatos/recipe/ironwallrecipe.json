@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:iron_block",
+    "b": "minecraft:diorite_wall"
+  },
+  "result": {
+    "id": "seu_lobatos:ironwall",
+    "count": 1
+  }
+}

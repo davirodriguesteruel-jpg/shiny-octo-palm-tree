@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:subspace_sword"
+    },
+    "title": {
+      "translate": "advancements.consertador_subspacial.title"
+    },
+    "description": {
+      "translate": "advancements.consertador_subspacial.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "consertador_subspacial_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:tenha_seu_tempo"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bbb",
+    "aaa"
+  ],
+  "key": {
+    "a": "seu_lobatos:steelingot",
+    "b": "minecraft:iron_bars"
+  },
+  "result": {
+    "id": "seu_lobatos:cage",
+    "count": 1
+  }
+}

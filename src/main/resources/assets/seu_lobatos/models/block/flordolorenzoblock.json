@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "seu_lobatos:block/flor_do_lorenzo_block",
+    "particle": "seu_lobatos:block/flor_do_lorenzo_block"
+  },
+  "render_type": "solid"
+}

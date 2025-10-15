@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "damagetype",
+  "definition": {
+    "exhaustion": 0.1,
+    "scaling": "never",
+    "effects": "hurt",
+    "normalDeathMessage": "%1$s teve seus timpanos estourados por um som extremamente alto",
+    "itemDeathMessage": "%1$s teve seus timpanos estourados por um som extremamente alto emitido por %2$s usado %3$s",
+    "playerDeathMessage": "%1$s teve seus timpanos estourados por um som extremamente alto enquanto tentava escapar %2$s"
+  }
+}

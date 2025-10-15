@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:medkit",
+    "seu_lobatos:reversecard"
+  ],
+  "result": {
+    "id": "seu_lobatos:reverse_medkit",
+    "count": 1
+  }
+}

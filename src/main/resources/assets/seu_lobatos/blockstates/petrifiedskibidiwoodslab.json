@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "seu_lobatos:block/petrifiedskibidiwoodslab"
+    },
+    "type=top": {
+      "model": "seu_lobatos:block/petrifiedskibidiwoodslab_top"
+    },
+    "type=double": {
+      "model": "seu_lobatos:block/petrifiedskibidiwoodslab_full"
+    }
+  }
+}

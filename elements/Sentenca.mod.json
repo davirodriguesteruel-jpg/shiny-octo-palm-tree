@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "damagetype",
+  "definition": {
+    "exhaustion": 0.1,
+    "scaling": "never",
+    "effects": "thorns",
+    "normalDeathMessage": "%1$s Foi Senteciado a morte",
+    "itemDeathMessage": "%1$sFoi Senteciado por %2$s usando%3$s",
+    "playerDeathMessage": "%1$s Foi Senteciado a morte tentando escapar de %2$s"
+  }
+}

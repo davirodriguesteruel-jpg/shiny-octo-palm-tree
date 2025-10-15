@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "2": "stone_on_a_stick"
+      },
+      "name": "default"
+    }
+  }
+}

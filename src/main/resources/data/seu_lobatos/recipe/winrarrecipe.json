@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bab",
+    " a "
+  ],
+  "key": {
+    "a": "minecraft:book",
+    "b": "minecraft:leather"
+  },
+  "result": {
+    "id": "seu_lobatos:winrarblock",
+    "count": 1
+  }
+}

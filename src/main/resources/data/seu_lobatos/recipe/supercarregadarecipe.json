@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "seu_lobatos:macalobatal",
+    "b": "seu_lobatos:lobatalingot",
+    "c": "seu_lobatos:espada_lobatal"
+  },
+  "result": {
+    "id": "seu_lobatos:espadalobatalsupercarregada",
+    "count": 1
+  }
+}

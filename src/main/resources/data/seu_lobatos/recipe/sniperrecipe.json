@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    "bd "
+  ],
+  "key": {
+    "a": "minecraft:spyglass",
+    "b": "minecraft:iron_ingot",
+    "c": "minecraft:quartz",
+    "d": "seu_lobatos:mag"
+  },
+  "result": {
+    "id": "seu_lobatos:sniper",
+    "count": 1
+  }
+}

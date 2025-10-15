@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab"
+  ],
+  "key": {
+    "a": "seu_lobatos:queimada_com_fogo_e_com_laser_slab",
+    "b": "minecraft:cobblestone"
+  },
+  "result": {
+    "id": "seu_lobatos:pqcfec_lslab",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    " b ",
+    "bcb"
+  ],
+  "key": {
+    "a": "seu_lobatos:liquido_radiotivo_e_irradiado_bucket",
+    "b": "seu_lobatos:compressediron",
+    "c": "minecraft:chain"
+  },
+  "result": {
+    "id": "seu_lobatos:soro_de_liquido",
+    "count": 1
+  }
+}

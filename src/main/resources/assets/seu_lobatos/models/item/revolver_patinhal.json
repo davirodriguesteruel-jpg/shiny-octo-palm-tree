@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/revolverpatinhal",
+  "textures": {
+    "0": "seu_lobatos:block/revolver_patinhal",
+    "particle": "seu_lobatos:item/100dollars"
+  }
+}

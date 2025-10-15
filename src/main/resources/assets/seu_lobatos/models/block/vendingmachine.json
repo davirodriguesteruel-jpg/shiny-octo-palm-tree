@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/vending_machine",
+  "textures": {
+    "all": "seu_lobatos:block/vending_machine",
+    "particle": "seu_lobatos:block/vending_machine",
+    "0": "seu_lobatos:block/vending_machine"
+  },
+  "render_type": "solid"
+}

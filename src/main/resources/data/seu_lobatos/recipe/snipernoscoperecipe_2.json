@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "ac "
+  ],
+  "key": {
+    "a": "minecraft:iron_ingot",
+    "b": "minecraft:quartz",
+    "c": "seu_lobatos:mag"
+  },
+  "result": {
+    "id": "seu_lobatos:snipernoscope",
+    "count": 1
+  }
+}

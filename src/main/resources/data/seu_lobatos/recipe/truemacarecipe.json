@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:poweredapple",
+    "seu_lobatos:umporcentopoderlobatal"
+  ],
+  "result": {
+    "id": "seu_lobatos:truemacalobatal",
+    "count": 1
+  }
+}

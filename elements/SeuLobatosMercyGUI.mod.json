@@ -1,0 +1,86 @@
+{
+  "_fv": 79,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 210,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": true,
+    "components": [
+      {
+        "type": "label",
+        "data": {
+          "name": "label_seu_lobatos_esta_te_dando_piedad",
+          "text": {
+            "fixedValue": "Seu Lobatos esta te oferecendo piedade!"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 113,
+          "y": 50,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_voce_aceita",
+          "text": {
+            "fixedValue": "Voce Aceita?"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 179,
+          "y": 65,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_sim",
+          "text": "Sim.",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "PiedadeLobatalSim"
+          },
+          "width": 46,
+          "height": 20,
+          "x": 131,
+          "y": 125,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_nah_id_win",
+          "text": "Nah, id win",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "PiedadeLobatalNahIdWin"
+          },
+          "width": 82,
+          "height": 20,
+          "x": 222,
+          "y": 125,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

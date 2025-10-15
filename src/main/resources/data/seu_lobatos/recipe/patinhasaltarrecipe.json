@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    " b ",
+    "bbb"
+  ],
+  "key": {
+    "a": "minecraft:emerald_block",
+    "b": "minecraft:emerald"
+  },
+  "result": {
+    "id": "seu_lobatos:patinhasaltar",
+    "count": 1
+  }
+}

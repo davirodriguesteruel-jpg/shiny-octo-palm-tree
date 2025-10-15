@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/coarse_dirt",
+    "up": "seu_lobatos:block/super_liquido_grass_top",
+    "north": "seu_lobatos:block/super_liquido_grass_side",
+    "east": "seu_lobatos:block/super_liquido_grass_side",
+    "south": "seu_lobatos:block/super_liquido_grass_side",
+    "west": "seu_lobatos:block/super_liquido_grass_side",
+    "particle": "seu_lobatos:block/coarse_dirt"
+  },
+  "render_type": "solid"
+}

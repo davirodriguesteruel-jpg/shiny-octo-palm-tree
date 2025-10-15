@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "seu_lobatos:blocks/doorsfloor_1door",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "seu_lobatos:doorsfloor_1door",
+          "conditions": [
+            {
+              "block": "seu_lobatos:doorsfloor_1door",
+              "condition": "minecraft:block_state_property",
+              "properties": {
+                "half": "lower"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

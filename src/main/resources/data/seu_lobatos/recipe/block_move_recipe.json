@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    " d "
+  ],
+  "key": {
+    "a": "seu_lobatos:dripstoneshield",
+    "b": "minecraft:shield",
+    "c": "seu_lobatos:shieldbottle",
+    "d": "seu_lobatos:riot_shield"
+  },
+  "result": {
+    "id": "seu_lobatos:parry_item",
+    "count": 1
+  }
+}

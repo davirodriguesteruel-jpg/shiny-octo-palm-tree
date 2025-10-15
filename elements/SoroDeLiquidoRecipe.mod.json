@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:LiquidoRadiotivoEIrradiado.bucket"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Compressediron"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Compressediron"
+      },
+      {
+        "value": "Blocks.CHAIN"
+      },
+      {
+        "value": "CUSTOM:Compressediron"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:SoroDeLiquido"
+    },
+    "name": "soro_de_liquido_recipe",
+    "namespace": "mod"
+  }
+}

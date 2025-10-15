@@ -1,0 +1,22 @@
+{
+  "_fv": 79,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Potion of Liquido Toxico, Irradiado, Corrosivo, Musgoso, Viscoso e Super-Resistente",
+    "splashName": "Lingering Potion of Liquido Toxico, Irradiado, Corrosivo, Musgoso, Viscoso e Super-Resistente",
+    "lingeringName": "Lingering Potion of Liquido Toxico, Irradiado, Corrosivo, Musgoso, Viscoso e Super-Resistente",
+    "arrowName": "Arrow of Liquido Toxico, Irradiado, Corrosivo, Musgoso, Viscoso e Super-Resistente",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:IRRADIACAO"
+        },
+        "duration": 3600,
+        "infinite": false,
+        "amplifier": 100,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

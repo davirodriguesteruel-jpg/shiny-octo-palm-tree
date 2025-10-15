@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/chocolate_altar",
+  "textures": {
+    "all": "seu_lobatos:block/frangus_altar",
+    "particle": "minecraft:block/redstone_block",
+    "3": "seu_lobatos:block/frangus_altar"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:tigrinhopedra"
+    },
+    "title": {
+      "translate": "advancements.nao_seja_scammado.title"
+    },
+    "description": {
+      "translate": "advancements.nao_seja_scammado.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "nao_seja_scammado_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:jackpotdimension"
+      }
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

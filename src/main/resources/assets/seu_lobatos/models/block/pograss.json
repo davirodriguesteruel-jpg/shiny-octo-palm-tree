@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/coarse_dirt",
+    "up": "seu_lobatos:block/grass_block_top",
+    "north": "seu_lobatos:block/po_grass",
+    "east": "seu_lobatos:block/po_grass",
+    "south": "seu_lobatos:block/po_grass",
+    "west": "seu_lobatos:block/po_grass",
+    "particle": "seu_lobatos:block/coarse_dirt"
+  },
+  "render_type": "solid"
+}

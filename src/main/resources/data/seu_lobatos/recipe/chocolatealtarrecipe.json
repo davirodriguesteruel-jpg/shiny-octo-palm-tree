@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    " b ",
+    "bbb"
+  ],
+  "key": {
+    "a": "seu_lobatos:chocolateblock",
+    "b": "seu_lobatos:feastables"
+  },
+  "result": {
+    "id": "seu_lobatos:chocolatealtar",
+    "count": 1
+  }
+}

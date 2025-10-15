@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/seek_blob",
+  "textures": {
+    "all": "seu_lobatos:block/seek_blob_1",
+    "particle": "seu_lobatos:block/just_black_screen",
+    "0": "seu_lobatos:block/seek_blob_1"
+  },
+  "render_type": "solid"
+}

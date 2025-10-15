@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "damagetype",
+  "definition": {
+    "exhaustion": 0.1,
+    "scaling": "never",
+    "effects": "hurt",
+    "normalDeathMessage": "%1$s foi obliterado por joão",
+    "itemDeathMessage": "%1$s foi obliterado foi %2$s",
+    "playerDeathMessage": "%1$s foi obliterado por joão enquanto tentava escapar %2$s"
+  }
+}

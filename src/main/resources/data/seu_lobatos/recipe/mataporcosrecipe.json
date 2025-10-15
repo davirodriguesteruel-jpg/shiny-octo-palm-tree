@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:antimatteria",
+    "seu_lobatos:liquidoball",
+    "minecraft:porkchop",
+    "seu_lobatos:bastaoextraleite",
+    "seu_lobatos:coke",
+    "seu_lobatos:waterbottle_ip",
+    "seu_lobatos:fazol",
+    "seu_lobatos:shotgun",
+    "seu_lobatos:fantaskibiral"
+  ],
+  "result": {
+    "id": "seu_lobatos:mataporcos",
+    "count": 1
+  }
+}

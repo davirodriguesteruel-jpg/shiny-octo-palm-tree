@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:AniversaryCake"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:EssensiaLobatal"
+      },
+      {
+        "value": "CUSTOM:AProfeciaDisco"
+      },
+      {
+        "value": "CUSTOM:Mod"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:TimeFragment"
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:OrigemDisc"
+    },
+    "name": "origem_disc_recipe",
+    "namespace": "mod"
+  }
+}

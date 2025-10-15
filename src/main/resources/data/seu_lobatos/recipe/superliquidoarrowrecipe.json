@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "ab"
+  ],
+  "key": {
+    "a": "seu_lobatos:broken_arrow",
+    "b": "seu_lobatos:liquido_supertoxico_bucket"
+  },
+  "result": {
+    "id": "seu_lobatos:broken_arrow_super_liquido",
+    "count": 3
+  }
+}

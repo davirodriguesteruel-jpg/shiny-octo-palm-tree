@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab"
+  ],
+  "key": {
+    "a": "seu_lobatos:airstrike",
+    "b": "seu_lobatos:thermoppenhimer"
+  },
+  "result": {
+    "id": "seu_lobatos:taticalthermonuke",
+    "count": 1
+  }
+}

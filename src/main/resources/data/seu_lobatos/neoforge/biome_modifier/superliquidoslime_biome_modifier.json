@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "seu_lobatos:superliquidobiome",
+  "spawners": {
+    "type": "seu_lobatos:superliquidoslime",
+    "weight": 30,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}

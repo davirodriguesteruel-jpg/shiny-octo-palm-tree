@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "seu_lobatos:block/search_light_egg"
+    },
+    "facing=east": {
+      "model": "seu_lobatos:block/search_light_egg",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "seu_lobatos:block/search_light_egg",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "seu_lobatos:block/search_light_egg",
+      "y": 270
+    }
+  }
+}

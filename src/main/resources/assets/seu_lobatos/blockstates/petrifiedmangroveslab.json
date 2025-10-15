@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "seu_lobatos:block/petrifiedmangroveslab"
+    },
+    "type=top": {
+      "model": "seu_lobatos:block/petrifiedmangroveslab_top"
+    },
+    "type=double": {
+      "model": "seu_lobatos:block/petrifiedmangroveslab_full"
+    }
+  }
+}

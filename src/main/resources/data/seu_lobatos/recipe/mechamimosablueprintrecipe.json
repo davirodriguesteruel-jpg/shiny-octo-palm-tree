@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:redstone",
+    "minecraft:paper",
+    "minecraft:beef",
+    "seu_lobatos:lapis",
+    "minecraft:blue_dye"
+  ],
+  "result": {
+    "id": "seu_lobatos:mechamimosablueprint",
+    "count": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:dnaskibidizilla"
+    },
+    "title": {
+      "translate": "advancements.fusao.title"
+    },
+    "description": {
+      "translate": "advancements.fusao.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "fusao_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:obixoficobiped"
+}

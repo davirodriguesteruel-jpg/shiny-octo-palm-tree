@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.seu_lobatos.chicken_jockey_echant"
+  },
+  "supported_items": "#minecraft:swords",
+  "weight": 10,
+  "max_level": 1,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 6,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 1,
+  "slots": [
+    "mainhand"
+  ],
+  "exclusive_set": "seu_lobatos:curseofthereversecard"
+}

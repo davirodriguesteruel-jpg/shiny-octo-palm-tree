@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "b b",
+    " b "
+  ],
+  "key": {
+    "a": "minecraft:diamond",
+    "b": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "seu_lobatos:bryanficador",
+    "count": 1
+  }
+}

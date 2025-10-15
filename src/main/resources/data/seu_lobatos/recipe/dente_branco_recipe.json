@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:dente",
+    "minecraft:brush"
+  ],
+  "result": {
+    "id": "seu_lobatos:dental_dimension",
+    "count": 1
+  }
+}

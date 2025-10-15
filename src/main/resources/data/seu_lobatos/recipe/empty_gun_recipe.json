@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:processo",
+    "seu_lobatos:toyknife",
+    "seu_lobatos:revolver"
+  ],
+  "result": {
+    "id": "seu_lobatos:emptygunundertal",
+    "count": 1
+  }
+}

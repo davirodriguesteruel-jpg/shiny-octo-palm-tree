@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    "ada"
+  ],
+  "key": {
+    "a": "seu_lobatos:compressediron",
+    "b": "seu_lobatos:chiplobatal",
+    "c": "minecraft:comparator",
+    "d": "minecraft:magma_block"
+  },
+  "result": {
+    "id": "seu_lobatos:factory",
+    "count": 1
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:LiquidoRadiotivoEIrradiado.bucket"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Uranium"
+      },
+      {
+        "value": "CUSTOM:SkibidiumSword"
+      },
+      {
+        "value": "Items.NETHERITE_INGOT"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "Items.DIAMOND"
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:NuclearChargedSkibidiumSword"
+    },
+    "name": "nuclear_charged_swordrecipe",
+    "namespace": "mod"
+  }
+}

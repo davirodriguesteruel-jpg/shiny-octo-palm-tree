@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "seu_lobatos:block/petrefiedwarpedslab"
+    },
+    "type=top": {
+      "model": "seu_lobatos:block/petrefiedwarpedslab_top"
+    },
+    "type=double": {
+      "model": "seu_lobatos:block/petrefiedwarpedslab_full"
+    }
+  }
+}

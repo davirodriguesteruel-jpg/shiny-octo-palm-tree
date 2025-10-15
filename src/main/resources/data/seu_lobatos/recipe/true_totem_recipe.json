@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "seu_lobatos:macalobatal",
+    "b": "seu_lobatos:umporcentopoderlobatal",
+    "c": "seu_lobatos:totemdoseulobatos"
+  },
+  "result": {
+    "id": "seu_lobatos:true_totem_lobatal",
+    "count": 1
+  }
+}

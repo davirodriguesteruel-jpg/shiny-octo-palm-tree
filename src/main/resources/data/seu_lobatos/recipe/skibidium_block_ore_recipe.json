@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:skibidium_block"
+  ],
+  "result": {
+    "id": "seu_lobatos:skibidium_ingot",
+    "count": 9
+  }
+}

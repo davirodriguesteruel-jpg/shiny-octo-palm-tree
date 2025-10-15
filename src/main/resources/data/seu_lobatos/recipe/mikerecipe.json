@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab ",
+    "cde",
+    " f "
+  ],
+  "key": {
+    "a": "seu_lobatos:superbonder",
+    "b": "seu_lobatos:olhomike",
+    "c": "seu_lobatos:bracosmike",
+    "d": "seu_lobatos:corpomike",
+    "e": "seu_lobatos:bocamike",
+    "f": "seu_lobatos:pernasmike"
+  },
+  "result": {
+    "id": "seu_lobatos:mike",
+    "count": 1
+  }
+}

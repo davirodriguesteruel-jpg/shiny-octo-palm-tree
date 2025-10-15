@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:brown_dye"
+  ],
+  "result": {
+    "id": "seu_lobatos:papelao",
+    "count": 1
+  }
+}

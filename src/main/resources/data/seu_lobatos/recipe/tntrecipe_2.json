@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": "seu_lobatos:dynamite_stick"
+  },
+  "result": {
+    "id": "minecraft:tnt",
+    "count": 1
+  }
+}

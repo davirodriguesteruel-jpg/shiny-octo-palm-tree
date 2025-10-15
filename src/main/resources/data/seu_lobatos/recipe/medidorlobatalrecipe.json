@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aca"
+  ],
+  "key": {
+    "a": "minecraft:iron_ingot",
+    "b": "minecraft:redstone_torch",
+    "c": "minecraft:redstone",
+    "d": "seu_lobatos:enxada_lobatal"
+  },
+  "result": {
+    "id": "seu_lobatos:medidorlobatal",
+    "count": 1
+  }
+}

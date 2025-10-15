@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:antimatteria"
+    },
+    "title": {
+      "translate": "advancements.deuerrado.title"
+    },
+    "description": {
+      "translate": "advancements.deuerrado.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "deuerrado_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:villageracelerar"
+}

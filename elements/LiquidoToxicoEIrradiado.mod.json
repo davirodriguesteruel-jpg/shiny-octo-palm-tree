@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "damagetype",
+  "definition": {
+    "exhaustion": 0.1,
+    "scaling": "always",
+    "effects": "drowning",
+    "normalDeathMessage": "%1$s Morreu por causa de um liquido Toxico, Irradiado, Corrosivo, Viscoso, Musgento e Super Resistente",
+    "itemDeathMessage": "%1$s Foi morto por %2$s Usando um liquido Toxico, Irradiado e Corrosivo",
+    "playerDeathMessage": "%1$s Morreu por causa de um liquido Toxico, Irradiado e Corrosivo"
+  }
+}

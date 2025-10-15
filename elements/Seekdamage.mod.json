@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "damagetype",
+  "definition": {
+    "exhaustion": 0.1,
+    "scaling": "never",
+    "effects": "hurt",
+    "normalDeathMessage": "%1$s foi absorvido por seek",
+    "itemDeathMessage": "%1$s foi absorvido por %2$s usando %3$s",
+    "playerDeathMessage": "%1$s foi absorvido por seek enquanto tentava escapar %2$s"
+  }
+}

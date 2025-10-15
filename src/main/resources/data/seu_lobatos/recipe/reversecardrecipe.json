@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "seu_lobatos:superessence",
+    "minecraft:paper",
+    "minecraft:yellow_dye"
+  ],
+  "result": {
+    "id": "seu_lobatos:reversecard",
+    "count": 1
+  }
+}

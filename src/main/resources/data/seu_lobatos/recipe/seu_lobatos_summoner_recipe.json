@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aba",
+    " a "
+  ],
+  "key": {
+    "a": "seu_lobatos:porcelain_block",
+    "b": "minecraft:diamond_hoe"
+  },
+  "result": {
+    "id": "seu_lobatos:seu_lobatos_summoner",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/benevolente_bloco2",
+    "up": "seu_lobatos:block/benevolente_bloco2",
+    "north": "seu_lobatos:block/benevolente_bloco1",
+    "east": "seu_lobatos:block/benevolente_bloco1",
+    "south": "seu_lobatos:block/benevolente_bloco1",
+    "west": "seu_lobatos:block/benevolente_bloco1",
+    "particle": "seu_lobatos:block/benevolente_bloco2"
+  },
+  "render_type": "solid"
+}

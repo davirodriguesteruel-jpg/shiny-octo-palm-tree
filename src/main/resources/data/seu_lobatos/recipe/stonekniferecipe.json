@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "minecraft:cobblestone",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "seu_lobatos:stoneknife",
+    "count": 1
+  }
+}

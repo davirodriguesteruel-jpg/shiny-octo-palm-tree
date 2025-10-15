@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "seu_lobatos:block/oakplankswall"
+    },
+    "facing=east": {
+      "model": "seu_lobatos:block/oakplankswall",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "seu_lobatos:block/oakplankswall",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "seu_lobatos:block/oakplankswall",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "seu_lobatos:block/oakplankswall",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "seu_lobatos:block/oakplankswall",
+      "x": 90
+    }
+  }
+}

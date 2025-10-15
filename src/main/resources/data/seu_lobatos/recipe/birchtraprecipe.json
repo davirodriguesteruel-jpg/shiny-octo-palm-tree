@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bbb"
+  ],
+  "key": {
+    "a": "minecraft:birch_log",
+    "b": "minecraft:birch_planks"
+  },
+  "result": {
+    "id": "seu_lobatos:birchtrap",
+    "count": 1
+  }
+}

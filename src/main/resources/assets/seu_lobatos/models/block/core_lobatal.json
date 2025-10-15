@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/block_of_iron",
+    "up": "seu_lobatos:block/block_of_iron",
+    "north": "seu_lobatos:block/core_texture_iron_lobatal",
+    "east": "seu_lobatos:block/core_lobatal2",
+    "south": "seu_lobatos:block/core_lobatal2",
+    "west": "seu_lobatos:block/core_lobatal2",
+    "particle": "seu_lobatos:block/block_of_iron"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "block/door_top_left",
+  "textures": {
+    "particle": "seu_lobatos:block/floor_2_door2",
+    "bottom": "seu_lobatos:block/floor_2_door2",
+    "top": "seu_lobatos:block/floor_2_door1"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:PorcelainBlock"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:PorcelainBlock"
+      },
+      {
+        "value": "Items.DIAMOND_HOE"
+      },
+      {
+        "value": "CUSTOM:PorcelainBlock"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:PorcelainBlock"
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:SeuLobatosSummoner"
+    },
+    "name": "seu_lobatos_summoner_recipe",
+    "namespace": "mod"
+  }
+}

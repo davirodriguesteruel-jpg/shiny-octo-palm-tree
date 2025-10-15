@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "seu_lobatos:blocks/skibidi_wood_stairs",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "seu_lobatos:skibidi_wood_stairs"
+        }
+      ]
+    }
+  ]
+}

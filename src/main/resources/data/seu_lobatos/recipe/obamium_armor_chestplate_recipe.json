@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "a a",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "seu_lobatos:obamium_ingot"
+  },
+  "result": {
+    "id": "seu_lobatos:obamium_armor_chestplate",
+    "count": 1
+  }
+}

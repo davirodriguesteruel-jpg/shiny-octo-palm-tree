@@ -1,0 +1,27 @@
+{
+  "_fv": 79,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Ultra Irradiação",
+    "icon": "slamank",
+    "color": {
+      "value": -10027162,
+      "falpha": 0.0
+    },
+    "onAddedSound": {
+      "value": ""
+    },
+    "isInstant": false,
+    "mobEffectCategory": "HARMFUL",
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onActiveTick": {
+      "name": "UltrairradiacaoOnEffectActiveTick"
+    },
+    "onExpired": {
+      "name": "UltraIrradiacaoEffectExpires"
+    }
+  }
+}

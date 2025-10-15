@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "maquina_de_sacar_dinheiro"
+      },
+      "name": "default"
+    }
+  }
+}

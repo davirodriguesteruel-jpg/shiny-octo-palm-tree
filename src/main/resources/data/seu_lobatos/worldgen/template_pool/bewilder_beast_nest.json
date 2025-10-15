@@ -1,0 +1,29 @@
+{
+  "name": "seu_lobatos:bewilder_beast_nest",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "seu_lobatos:bewilderbeast_nest",
+        "projection": "rigid",
+        "processors": {
+          "processors": [
+            {
+              "processor_type": "minecraft:block_ignore",
+              "blocks": [
+                {
+                  "Name": "minecraft:structure_block"
+                },
+                {
+                  "Name": "minecraft:sandstone"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

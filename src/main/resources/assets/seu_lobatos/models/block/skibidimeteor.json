@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/toilet",
+  "textures": {
+    "all": "seu_lobatos:block/skibidi_toilet_or_creeper_top_v2",
+    "particle": "minecraft:block/quartz_block_side",
+    "3": "seu_lobatos:block/texture"
+  },
+  "render_type": "solid"
+}

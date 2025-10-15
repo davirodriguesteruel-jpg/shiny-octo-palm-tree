@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/seek_eye",
+  "textures": {
+    "all": "seu_lobatos:block/seek_eye",
+    "particle": "seu_lobatos:block/just_black_screen",
+    "0": "seu_lobatos:block/seek_eye"
+  },
+  "render_type": "cutout_mipped"
+}

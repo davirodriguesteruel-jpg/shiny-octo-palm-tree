@@ -1,0 +1,82 @@
+{
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"2": "extintor"
+	},
+	"elements": [
+		{
+			"from": [6, 0, 6],
+			"to": [10, 16, 10],
+			"rotation": {"angle": 0, "axis": "y", "origin": [6, 0, 6]},
+			"faces": {
+				"north": {"uv": [0, 0, 2, 8], "texture": "#2"},
+				"east": {"uv": [2, 0, 4, 8], "texture": "#2"},
+				"south": {"uv": [4, 0, 6, 8], "texture": "#2"},
+				"west": {"uv": [6, 0, 8, 8], "texture": "#2"},
+				"up": {"uv": [2, 10, 0, 8], "texture": "#2"},
+				"down": {"uv": [2, 8, 0, 10], "texture": "#2"}
+			}
+		},
+		{
+			"from": [7, 16, 7],
+			"to": [9, 22, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 16, 7]},
+			"faces": {
+				"north": {"uv": [8, 0, 9, 3], "texture": "#2"},
+				"east": {"uv": [8, 0, 9, 3], "texture": "#2"},
+				"south": {"uv": [8, 0, 9, 3], "texture": "#2"},
+				"west": {"uv": [8, 0, 9, 3], "texture": "#2"},
+				"up": {"uv": [3, 9, 2, 8], "texture": "#2"},
+				"down": {"uv": [4, 8, 3, 9], "texture": "#2"}
+			}
+		},
+		{
+			"from": [7, 21, 2],
+			"to": [9, 23, 8],
+			"rotation": {"angle": -22.5, "axis": "x", "origin": [7, 21, 8]},
+			"faces": {
+				"north": {"uv": [2, 8, 3, 9], "texture": "#2"},
+				"east": {"uv": [8, 0, 9, 3], "texture": "#2"},
+				"south": {"uv": [2, 8, 3, 9], "texture": "#2"},
+				"west": {"uv": [8, 0, 9, 3], "texture": "#2"},
+				"up": {"uv": [9, 3, 8, 0], "texture": "#2"},
+				"down": {"uv": [9, 0, 8, 3], "texture": "#2"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 0, 2.5],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [3, 94, -17],
+			"translation": [-6, 4.5, 11.25],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"firstperson_righthand": {
+			"translation": [11.25, -8.5, -8.75]
+		},
+		"firstperson_lefthand": {
+			"translation": [11.25, -8.5, -8.75]
+		},
+		"ground": {
+			"translation": [-2.5, 28.5, 0.75],
+			"scale": [4, 4, 4]
+		},
+		"gui": {
+			"rotation": [30, 136, 0],
+			"translation": [0, -0.75, 0],
+			"scale": [0.59, 0.6, 0.6]
+		},
+		"head": {
+			"translation": [0, 9.5, 0],
+			"scale": [1, 4, 1]
+		},
+		"fixed": {
+			"rotation": [94, 42, 0],
+			"translation": [0.5, 18.5, 14.5]
+		}
+	}
+}

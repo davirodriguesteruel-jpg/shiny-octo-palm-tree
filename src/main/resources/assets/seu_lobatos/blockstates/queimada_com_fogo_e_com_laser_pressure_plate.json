@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "seu_lobatos:block/queimada_com_fogo_e_com_laser_pressure_plate"
+    },
+    "powered=true": {
+      "model": "seu_lobatos:block/queimada_com_fogo_e_com_laser_pressure_plate_down"
+    }
+  }
+}

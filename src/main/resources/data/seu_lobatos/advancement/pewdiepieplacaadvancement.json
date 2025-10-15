@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:pewdiepieplaca"
+    },
+    "title": {
+      "translate": "advancements.pewdiepieplacaadvancement.title"
+    },
+    "description": {
+      "translate": "advancements.pewdiepieplacaadvancement.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "pewdiepieplacaadvancement_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:pewdiepieplaca"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:iknowyour_ip"
+}

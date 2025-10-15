@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "seu_lobatos:blocks/crash_block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "seu_lobatos:crash_block"
+        }
+      ]
+    }
+  ]
+}

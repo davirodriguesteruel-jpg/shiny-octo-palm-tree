@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_ingot",
+    "minecraft:iron_sword",
+    "#seu_lobatos:heads"
+  ],
+  "result": {
+    "id": "seu_lobatos:decapitator",
+    "count": 1
+  }
+}

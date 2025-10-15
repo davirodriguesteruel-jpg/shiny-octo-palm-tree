@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "minecraft:block/tnt_bottom",
+    "bottom": "minecraft:block/tnt_bottom",
+    "top": "minecraft:block/tnt_top",
+    "side": "minecraft:block/tnt_side"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/villager_launcher_empty",
+  "textures": {
+    "6": "seu_lobatos:block/villager_launcher_empty",
+    "particle": "seu_lobatos:item/null_texture"
+  }
+}

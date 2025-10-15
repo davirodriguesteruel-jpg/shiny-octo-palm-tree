@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/searchlightegg2",
+  "textures": {
+    "all": "seu_lobatos:block/searchlightegg",
+    "particle": "seu_lobatos:block/searchlightegg",
+    "0": "seu_lobatos:block/searchlightegg"
+  },
+  "render_type": "solid"
+}

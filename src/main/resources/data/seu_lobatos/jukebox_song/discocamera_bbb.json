@@ -1,0 +1,8 @@
+{
+  "comparator_output": 0,
+  "description": {
+    "translate": "item.seu_lobatos.discocamera_bbb.desc"
+  },
+  "length_in_seconds": 250,
+  "sound_event": "seu_lobatos:camerabbb_musica"
+}

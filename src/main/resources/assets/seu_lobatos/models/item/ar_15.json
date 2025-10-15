@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/ma",
+  "textures": {
+    "8": "seu_lobatos:block/ma_texture",
+    "particle": "seu_lobatos:item/ar"
+  }
+}

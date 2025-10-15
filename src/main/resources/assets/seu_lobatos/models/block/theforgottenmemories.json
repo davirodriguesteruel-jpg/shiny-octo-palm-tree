@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/just_black_screen",
+    "up": "seu_lobatos:block/just_black_screen",
+    "north": "seu_lobatos:block/just_black_screen",
+    "east": "seu_lobatos:block/just_black_screen",
+    "south": "seu_lobatos:block/just_black_screen",
+    "west": "seu_lobatos:block/just_black_screen",
+    "particle": "seu_lobatos:block/just_black_screen"
+  },
+  "render_type": "solid"
+}

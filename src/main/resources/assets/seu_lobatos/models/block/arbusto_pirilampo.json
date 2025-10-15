@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "seu_lobatos:block/firefly_bush",
+    "particle": "seu_lobatos:block/firefly_bush"
+  },
+  "render_type": "cutout_mipped"
+}

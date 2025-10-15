@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/chocolate_altar",
+  "textures": {
+    "all": "seu_lobatos:block/patinhas_altar",
+    "particle": "minecraft:block/emerald_block",
+    "3": "seu_lobatos:block/patinhas_altar"
+  },
+  "render_type": "solid"
+}

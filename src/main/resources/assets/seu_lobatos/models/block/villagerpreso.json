@@ -1,0 +1,9 @@
+{
+  "parent": "seu_lobatos:custom/villagero_preso",
+  "textures": {
+    "all": "seu_lobatos:block/villagero_preso",
+    "particle": "seu_lobatos:block/anvil",
+    "4": "seu_lobatos:block/villagero_preso"
+  },
+  "render_type": "solid"
+}

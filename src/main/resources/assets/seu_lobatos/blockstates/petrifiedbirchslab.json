@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "seu_lobatos:block/petrifiedbirchslab"
+    },
+    "type=top": {
+      "model": "seu_lobatos:block/petrifiedbirchslab_top"
+    },
+    "type=double": {
+      "model": "seu_lobatos:block/petrifiedbirchslab_full"
+    }
+  }
+}

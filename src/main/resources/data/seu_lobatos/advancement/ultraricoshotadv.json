@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:marksman_revolver"
+    },
+    "title": {
+      "translate": "advancements.ultraricoshotadv.title"
+    },
+    "description": {
+      "translate": "advancements.ultraricoshotadv.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ultraricoshotadv_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:ricoshot_adv"
+}

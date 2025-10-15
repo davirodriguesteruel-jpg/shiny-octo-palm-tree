@@ -1,0 +1,8 @@
+{
+  "parent": "seu_lobatos:custom/pistol",
+  "textures": {
+    "0": "seu_lobatos:block/pistol_texture",
+    "missing": "seu_lobatos:block/",
+    "particle": "seu_lobatos:item/shotgunactual"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "seu_lobatos:skibidi_biome",
+    "seu_lobatos:bioma_sugador",
+    "seu_lobatos:biome_patinhas",
+    "seu_lobatos:fazenda_do_lobatos",
+    "seu_lobatos:liquidobiome",
+    "seu_lobatos:superliquidobiome"
+  ],
+  "features": "seu_lobatos:skibidium_ore",
+  "step": "underground_ores"
+}

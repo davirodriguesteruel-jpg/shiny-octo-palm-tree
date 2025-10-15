@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "def",
+    "ghi"
+  ],
+  "key": {
+    "a": "minecraft:cookie",
+    "b": "seu_lobatos:liquidoball",
+    "c": "seu_lobatos:liquidoestranho",
+    "d": "minecraft:dead_bush",
+    "e": "seu_lobatos:tupperware",
+    "f": "seu_lobatos:superbonder",
+    "g": "seu_lobatos:pedranorim",
+    "h": "seu_lobatos:kfc",
+    "i": "seu_lobatos:rawcrab"
+  },
+  "result": {
+    "id": "seu_lobatos:sopinha",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    "d d"
+  ],
+  "key": {
+    "a": "minecraft:iron_ingot",
+    "b": "minecraft:packed_ice",
+    "c": "minecraft:ice",
+    "d": "seu_lobatos:steelingot"
+  },
+  "result": {
+    "id": "seu_lobatos:geladeira",
+    "count": 1
+  }
+}

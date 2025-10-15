@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    " b ",
+    "bbb"
+  ],
+  "key": {
+    "a": "seu_lobatos:po",
+    "b": "seu_lobatos:poitem"
+  },
+  "result": {
+    "id": "seu_lobatos:poaltar",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "_fv": 79,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Potion of Liquido Super toxico, ultra irradiado, muito corrosivo, bem musgoso bastante viscoso e ultra-resistente",
+    "splashName": "Splash Potion of Liquido Super toxico, ultra irradiado, muito corrosivo, bem musgoso bastante viscoso e ultra-resistente",
+    "lingeringName": "Lingering Potion of Liquido Super toxico, ultra irradiado, muito corrosivo, bem musgoso bastante viscoso e ultra-resistente",
+    "arrowName": "Arrow of Liquido Super toxico, ultra irradiado, muito corrosivo, bem musgoso bastante viscoso e ultra-resistente",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Superirradiacao"
+        },
+        "duration": 1000,
+        "infinite": false,
+        "amplifier": 100,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

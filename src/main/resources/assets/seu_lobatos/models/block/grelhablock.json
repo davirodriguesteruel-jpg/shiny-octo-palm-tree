@@ -1,0 +1,11 @@
+{
+  "parent": "seu_lobatos:custom/griddy",
+  "textures": {
+    "all": "seu_lobatos:block/seulobatossummoner",
+    "particle": "seu_lobatos:block/seulobatossummoner",
+    "0": "seu_lobatos:block/chain",
+    "1": "seu_lobatos:block/anvil",
+    "missing": "seu_lobatos:block/"
+  },
+  "render_type": "solid"
+}

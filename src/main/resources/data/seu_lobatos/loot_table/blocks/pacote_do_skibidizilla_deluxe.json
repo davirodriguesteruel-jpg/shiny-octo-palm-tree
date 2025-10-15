@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "seu_lobatos:blocks/pacote_do_skibidizilla_deluxe",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "seu_lobatos:pacote_do_skibidizilla_deluxe"
+        }
+      ]
+    }
+  ]
+}

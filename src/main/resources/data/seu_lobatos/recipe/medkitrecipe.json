@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aba",
+    " a "
+  ],
+  "key": {
+    "a": "minecraft:iron_ingot",
+    "b": "minecraft:golden_apple"
+  },
+  "result": {
+    "id": "seu_lobatos:medkit",
+    "count": 1
+  }
+}

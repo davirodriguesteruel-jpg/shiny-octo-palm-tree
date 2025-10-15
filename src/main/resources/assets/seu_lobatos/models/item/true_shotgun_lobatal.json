@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/finaltrueshotguneuacho",
+  "textures": {
+    "1": "seu_lobatos:block/trueshotgun2",
+    "particle": "seu_lobatos:item/shotgunactual"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "b"
+  ],
+  "key": {
+    "a": "seu_lobatos:bullet",
+    "b": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "seu_lobatos:mag",
+    "count": 1
+  }
+}

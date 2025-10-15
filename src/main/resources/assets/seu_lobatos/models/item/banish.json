@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/crucifix",
+  "textures": {
+    "2": "seu_lobatos:block/crucifix",
+    "particle": "seu_lobatos:item/placeholer"
+  }
+}

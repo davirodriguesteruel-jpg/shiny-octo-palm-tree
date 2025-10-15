@@ -1,0 +1,144 @@
+{
+  "_fv": 79,
+  "_type": "biome",
+  "definition": {
+    "name": "Biome Patinhas",
+    "groundBlock": {
+      "value": "Blocks.EMERALD_BLOCK"
+    },
+    "undergroundBlock": {
+      "value": "Blocks.GOLD_BLOCK"
+    },
+    "underwaterBlock": {
+      "value": "Blocks.DIAMOND_BLOCK"
+    },
+    "airColor": {
+      "value": -16711917,
+      "falpha": 0.0
+    },
+    "fogColor": {
+      "value": -16711917,
+      "falpha": 0.0
+    },
+    "grassColor": {
+      "value": -2031872,
+      "falpha": 0.0
+    },
+    "foliageColor": {
+      "value": -16711900,
+      "falpha": 0.0
+    },
+    "waterColor": {
+      "value": -2031872,
+      "falpha": 0.0
+    },
+    "waterFogColor": {
+      "value": -16711900,
+      "falpha": 0.0
+    },
+    "ambientSound": {
+      "value": ""
+    },
+    "additionsSound": {
+      "value": "CUSTOM:cash"
+    },
+    "music": {
+      "value": ""
+    },
+    "moodSound": {
+      "value": ""
+    },
+    "moodSoundDelay": 6000,
+    "spawnParticles": true,
+    "particleToSpawn": {
+      "value": "ENCHANTMENT_TABLE"
+    },
+    "particlesProbability": 0.5,
+    "rainingPossibility": 0.5,
+    "temperature": 0.5,
+    "spawnBiome": false,
+    "spawnInCaves": false,
+    "spawnBiomeNether": false,
+    "genTemperature": {
+      "min": -0.8,
+      "max": 0.7
+    },
+    "genHumidity": {
+      "min": -0.7,
+      "max": 0.5
+    },
+    "genContinentalness": {
+      "min": 0.3,
+      "max": 1.0
+    },
+    "genErosion": {
+      "min": -0.5,
+      "max": 0.5
+    },
+    "genWeirdness": {
+      "min": -1.0,
+      "max": 1.0
+    },
+    "treesPerChunk": 5,
+    "vanillaTreeType": "Mega spruce trees",
+    "treeType": 1,
+    "minHeight": 7,
+    "treeStem": {
+      "value": "Blocks.GOLD_BLOCK"
+    },
+    "treeBranch": {
+      "value": "Blocks.EMERALD_BLOCK"
+    },
+    "treeVines": {
+      "value": "Blocks.DIAMOND_BLOCK"
+    },
+    "treeFruits": {
+      "value": "Blocks.NETHERITE_BLOCK"
+    },
+    "defaultFeatures": [
+      "Caves",
+      "Ores",
+      "FrozenTopLayer"
+    ],
+    "spawnStronghold": true,
+    "spawnMineshaft": true,
+    "spawnMineshaftMesa": true,
+    "spawnPillagerOutpost": true,
+    "villageType": "plains",
+    "spawnWoodlandMansion": true,
+    "spawnJungleTemple": true,
+    "spawnDesertPyramid": true,
+    "spawnSwampHut": true,
+    "spawnIgloo": true,
+    "spawnOceanMonument": true,
+    "spawnShipwreck": true,
+    "spawnShipwreckBeached": true,
+    "spawnBuriedTreasure": true,
+    "oceanRuinType": "WARM",
+    "spawnNetherBridge": true,
+    "spawnNetherFossil": true,
+    "spawnBastionRemnant": true,
+    "spawnEndCity": true,
+    "spawnRuinedPortal": "DESERT",
+    "spawnEntries": [
+      {
+        "entity": {
+          "value": "CUSTOM:Patinhas"
+        },
+        "minGroup": 4,
+        "maxGroup": 4,
+        "weight": 60,
+        "spawnType": "monster"
+      },
+      {
+        "entity": {
+          "value": "CUSTOM:TioPatinhas"
+        },
+        "minGroup": 1,
+        "maxGroup": 1,
+        "weight": 20,
+        "spawnType": "monster"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:white_candle",
+    "seu_lobatos:mod",
+    "minecraft:cake"
+  ],
+  "result": {
+    "id": "seu_lobatos:aniversary_cake",
+    "count": 1
+  }
+}

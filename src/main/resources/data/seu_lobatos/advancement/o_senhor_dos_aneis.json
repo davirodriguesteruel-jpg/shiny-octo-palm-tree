@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:bryanficador"
+    },
+    "title": {
+      "translate": "advancements.o_senhor_dos_aneis.title"
+    },
+    "description": {
+      "translate": "advancements.o_senhor_dos_aneis.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "o_senhor_dos_aneis_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

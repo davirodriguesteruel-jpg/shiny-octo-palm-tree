@@ -1,0 +1,7 @@
+{
+  "parent": "seu_lobatos:custom/marksmanrevolver",
+  "textures": {
+    "0": "seu_lobatos:block/sharpshooterrevolver",
+    "particle": "seu_lobatos:item/empty_gun_item2"
+  }
+}

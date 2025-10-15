@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:broken_arrow_super_liquido"
+    },
+    "title": {
+      "translate": "advancements.afiado_e_irradiado.title"
+    },
+    "description": {
+      "translate": "advancements.afiado_e_irradiado.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "afiado_e_irradiado_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "seu_lobatos:broken_arrow_super_liquido"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "seu_lobatos:afiado_e_carregado"
+}

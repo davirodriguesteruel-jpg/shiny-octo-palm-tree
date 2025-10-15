@@ -1,0 +1,16 @@
+{
+  "_fv": 79,
+  "_type": "villagerprofession",
+  "definition": {
+    "displayName": "Rarest Profession",
+    "pointOfInterest": {
+      "value": "Blocks.DEEPSLATE_EMERALD_ORE"
+    },
+    "actionSound": {
+      "value": "CUSTOM:canmanidle"
+    },
+    "hat": "Full",
+    "professionTextureFile": "rarest_profession.png",
+    "zombifiedProfessionTextureFile": "rarest_profession.png"
+  }
+}

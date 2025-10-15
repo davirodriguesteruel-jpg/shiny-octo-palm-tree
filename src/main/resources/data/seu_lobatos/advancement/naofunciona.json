@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:chiplobatal"
+    },
+    "title": {
+      "translate": "advancements.naofunciona.title"
+    },
+    "description": {
+      "translate": "advancements.naofunciona.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "naofunciona_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:mecanizadopatinhasadvancement"
+}

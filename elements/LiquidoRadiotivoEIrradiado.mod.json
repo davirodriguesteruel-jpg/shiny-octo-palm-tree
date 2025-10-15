@@ -1,0 +1,61 @@
+{
+  "_fv": 79,
+  "_type": "fluid",
+  "definition": {
+    "name": "Liquido Toxico,Irradiado e Corrosivo",
+    "bucketName": "Balde de Liquido Toxico, Irradiado, Corrosivo, Musgoso, Viscoso e Super Resistente",
+    "textureStill": "waterradioativastill",
+    "textureFlowing": "liquidoradioatvoyes",
+    "textureRenderOverlay": "",
+    "hasFog": false,
+    "fogStartDistance": {
+      "fixedValue": 0.0
+    },
+    "fogEndDistance": {
+      "fixedValue": 48.0
+    },
+    "tintType": "No tint",
+    "canMultiply": true,
+    "flowRate": 5,
+    "levelDecrease": 1,
+    "slopeFindDistance": 4,
+    "spawnParticles": true,
+    "dripParticle": {
+      "value": "CLOUD"
+    },
+    "flowStrength": 1.0,
+    "luminosity": 15,
+    "density": 1000,
+    "viscosity": 1000,
+    "temperature": 300,
+    "type": "LAVA",
+    "generateBucket": true,
+    "textureBucket": "baldo_radioativo_e_irradiado",
+    "creativeTabs": [
+      {
+        "value": "CUSTOM:ItemsSeuLobatos"
+      }
+    ],
+    "emptySound": {
+      "value": "entity.wither.death"
+    },
+    "rarity": "EPIC",
+    "specialInformation": {
+      "fixedValue": [
+        "Isso e muito malefico!!!!"
+      ]
+    },
+    "resistance": 100.0,
+    "luminance": 0,
+    "lightOpacity": 1,
+    "emissiveRendering": false,
+    "tickRate": 0,
+    "ignitedByLava": false,
+    "flammability": 0,
+    "fireSpreadSpeed": 0,
+    "colorOnMap": "DEFAULT",
+    "onEntityCollides": {
+      "name": "LiquidoRadiotivoEIrradiadoMobplayerCollidesBlock"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "seu_lobatos:block/actual_stone",
+    "up": "seu_lobatos:block/tigrinho_block_texture",
+    "north": "seu_lobatos:block/stone",
+    "east": "seu_lobatos:block/stone",
+    "south": "seu_lobatos:block/stone",
+    "west": "seu_lobatos:block/stone",
+    "particle": "seu_lobatos:block/actual_stone"
+  },
+  "render_type": "solid"
+}

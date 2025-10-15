@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:passaporte"
+    },
+    "title": {
+      "translate": "advancements.paismedieval.title"
+    },
+    "description": {
+      "translate": "advancements.paismedieval.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "paismedieval_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "seu_lobatos:estonia"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 1000
+  },
+  "parent": "seu_lobatos:paraestonia"
+}

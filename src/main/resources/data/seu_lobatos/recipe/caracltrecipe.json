@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "seu_lobatos:qcc",
+    "b": "minecraft:egg"
+  },
+  "result": {
+    "id": "seu_lobatos:caraclt_spawn_egg",
+    "count": 1
+  }
+}

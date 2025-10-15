@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Universe"
+      },
+      {
+        "value": "CUSTOM:Lobatalingot"
+      },
+      {
+        "value": "CUSTOM:VoidEssence"
+      },
+      {
+        "value": "CUSTOM:Lobatalingot"
+      },
+      {
+        "value": "CUSTOM:SealingPrison"
+      },
+      {
+        "value": "CUSTOM:Lobatalingot"
+      },
+      {
+        "value": "CUSTOM:Universe"
+      },
+      {
+        "value": "CUSTOM:Lobatalingot"
+      },
+      {
+        "value": "CUSTOM:Universe"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:VoidPrison"
+    },
+    "name": "void_prison_recipe",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:dragon_breath",
+    "minecraft:book",
+    "seu_lobatos:void_essence"
+  ],
+  "result": {
+    "id": "seu_lobatos:howtotrainyournigerdragon",
+    "count": 1
+  }
+}

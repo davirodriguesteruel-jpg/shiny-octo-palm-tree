@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld_rod",
+  "textures": {
+    "layer0": "seu_lobatos:item/rod_of_the_depths"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "seu_lobatos:liquido_supertoxico_bucket"
+    },
+    "title": {
+      "translate": "advancements.maisdoqueummedico.title"
+    },
+    "description": {
+      "translate": "advancements.maisdoqueummedico.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "maisdoqueummedico_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "seu_lobatos:seu_lobatos_yes"
+}

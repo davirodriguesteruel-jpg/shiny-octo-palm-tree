@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a ",
+    "bc"
+  ],
+  "key": {
+    "a": "minecraft:cobblestone",
+    "b": "minecraft:stick",
+    "c": "seu_lobatos:fitacrepe"
+  },
+  "result": {
+    "id": "seu_lobatos:stoneonastick",
+    "count": 1
+  }
+}
